@@ -7910,8 +7910,22 @@
   },
   "p_comb": 0.6824,
   "tg_msg_id": 563,
-  "outcome": "",
-  "legs_hit": ""
+  "outcome": "win",
+  "legs_hit": "3/3",
+  "leg_results": {
+   "558512": {
+    "score": "4-0",
+    "hit": true
+   },
+   "565871": {
+    "score": "0-4",
+    "hit": true
+   },
+   "564766": {
+    "score": "1-5",
+    "hit": true
+   }
+  }
  },
  {
   "id": "2026-11-29-mix",
