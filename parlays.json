@@ -8337,5 +8337,737 @@
     "hit": true
    }
   }
+ },
+ {
+  "id": "2026-12-02-aman",
+  "date": "2026-12-02",
+  "kind": "aman",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 564855,
+    "kickoff_utc": "2026-12-02T18:00:00Z",
+    "competition": "Primera Division",
+    "home": "Real Sociedad de Fútbol",
+    "away": "Real Madrid CF",
+    "home_s": "Real Sociedad",
+    "away_s": "Real Madrid",
+    "market": "over15",
+    "pick": "over15",
+    "p": 87.36161238084536,
+    "ai": true,
+    "base": 77.1
+   },
+   {
+    "match_id": 564857,
+    "kickoff_utc": "2026-12-02T20:30:00Z",
+    "competition": "Primera Division",
+    "home": "FC Barcelona",
+    "away": "Club Atlético de Madrid",
+    "home_s": "Barça",
+    "away_s": "Atleti",
+    "market": "over15",
+    "pick": "over15",
+    "p": 87.1759190076423,
+    "ai": true,
+    "base": 77.1
+   },
+   {
+    "match_id": 560665,
+    "kickoff_utc": "2026-12-02T19:30:00Z",
+    "competition": "Premier League",
+    "home": "Chelsea FC",
+    "away": "Crystal Palace FC",
+    "home_s": "Chelsea",
+    "away_s": "Crystal Palace",
+    "market": "over15",
+    "pick": "over15",
+    "p": 84.44771654527489,
+    "ai": true,
+    "base": 78.5
+   }
+  ],
+  "notes": {
+   "564855": {
+    "home_rank": "#6 (22 poin, selisih gol -2)",
+    "away_rank": "#3 (33 poin, selisih gol 21)",
+    "home_form": [
+     "Real Sociedad 2-1 Levante",
+     "Athletic 2-1 Real Sociedad",
+     "Real Sociedad 1-0 Rayo Vallecano",
+     "Santander 3-2 Real Sociedad",
+     "Real Sociedad 2-4 Sevilla FC"
+    ],
+    "away_form": [
+     "PAE AEK 2-3 Real Madrid",
+     "Valencia 0-3 Real Madrid",
+     "Real Madrid 2-1 Celta",
+     "Real Madrid 5-1 PSV",
+     "Real Madrid 1-2 Alavés"
+    ],
+    "p": [
+     23,
+     25,
+     52
+    ],
+    "g": [
+     25,
+     30,
+     45
+    ],
+    "summary": "Real Madrid sedikit diunggulkan berkat posisi klasemen dan kualitas individu yang superior, meskipun Real Sociedad berpotensi memberikan perlawanan ketat di kandang. Pertandingan diprediksi berjalan ketat dengan kemungkinan kemenangan tipis bagi tim tamu.",
+    "factors": [
+     "Real Madrid memiliki keunggulan kualitas skuad dan posisi klasemen yang jauh lebih baik (#3 banding #6).",
+     "Real Sociedad bermain di kandang sendiri namun inkonsisten dalam 5 laga terakhir.",
+     "Selisih gol Real Madrid (+21) menunjukkan produktivitas tinggi dibandingkan Real Sociedad (-2)."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain resmi terbaru belum diketahui.",
+     "Real Madrid baru saja menelan kekalahan mengejutkan dari Alavés di laga domestik.",
+     "Faktor kelelahan akibat jadwal padat dan kompetisi Eropa tidak dapat diverifikasi."
+    ],
+    "e": [
+     18.4,
+     19.9,
+     61.7
+    ],
+    "s": [
+     20.5,
+     20.0,
+     59.6
+    ],
+    "x": [
+     22.6,
+     20.0,
+     57.4
+    ],
+    "gb": [
+     77.1,
+     52.6,
+     28.7,
+     57.0
+    ],
+    "goals": {
+     "lam_h": 1.4,
+     "lam_a": 2.2,
+     "o15": 87.4,
+     "o25": 69.6,
+     "o35": 48.3,
+     "btts": 66.3
+    },
+    "top": [
+     [
+      "1-2",
+      9.3
+     ],
+     [
+      "1-1",
+      8.3
+     ],
+     [
+      "1-3",
+      7.0
+     ]
+    ]
+   },
+   "564857": {
+    "home_rank": "#1 (39 poin, selisih gol 40)",
+    "away_rank": "#2 (34 poin, selisih gol 17)",
+    "home_form": [
+     "Barça 3-0 Aston Villa",
+     "Atleti 1-2 Barça",
+     "Barça 3-2 Villarreal",
+     "Sabah FK 1-4 Barça",
+     "Deportivo 1-5 Barça"
+    ],
+    "away_form": [
+     "Atleti 0-2 Bayern",
+     "Atleti 1-2 Barça",
+     "Getafe 0-3 Atleti",
+     "Atleti 2-0 Viking",
+     "Elche 2-3 Atleti"
+    ],
+    "p": [
+     60,
+     22,
+     18
+    ],
+    "g": [
+     55,
+     25,
+     20
+    ],
+    "summary": "FC Barcelona berada di posisi yang lebih diunggulkan sebagai pemuncak klasemen dan memiliki tren positif di lini serang. Atletico Madrid tetap menjadi ancaman sebagai pesaing langsung di peringkat kedua, namun bermain tandang di Camp Nou akan menjadi ujian berat. Pertandingan diprediksi ketat dengan kemenangan tipis bagi tuan rumah.",
+    "factors": [
+     "Barcelona memimpin klasemen La Liga dengan keunggulan 5 poin atas Atletico Madrid.",
+     "Barcelona menunjukkan performa lini serang yang sangat tajam dalam 5 laga terakhir.",
+     "Barcelona baru saja mengalahkan Atletico Madrid dalam pertemuan domestik baru-baru ini."
+    ],
+    "risks": [
+     "Informasi cedera pemain terkini dari kedua tim tidak diketahui.",
+     "Susunan pemain resmi (lineup) belum dirilis saat analisis ini dibuat.",
+     "Atletico Madrid memiliki motivasi tinggi untuk memangkas selisih poin di puncak klasemen."
+    ],
+    "e": [
+     65.8,
+     18.4,
+     15.7
+    ],
+    "s": [
+     65.7,
+     18.2,
+     16.0
+    ],
+    "x": [
+     65.6,
+     18.0,
+     16.4
+    ],
+    "gb": [
+     77.1,
+     52.6,
+     28.7,
+     57.0
+    ],
+    "goals": {
+     "lam_h": 2.4,
+     "lam_a": 1.1,
+     "o15": 87.2,
+     "o25": 69.3,
+     "o35": 47.9,
+     "btts": 62.2
+    },
+    "top": [
+     [
+      "2-1",
+      9.5
+     ],
+     [
+      "2-0",
+      8.3
+     ],
+     [
+      "1-1",
+      7.8
+     ]
+    ]
+   },
+   "560665": {
+    "home_rank": "#11 (16 poin, selisih gol -1)",
+    "away_rank": "#20 (7 poin, selisih gol -16)",
+    "home_form": [
+     "Chelsea 0-2 Tottenham",
+     "Chelsea 2-0 Man United",
+     "Sunderland 1-0 Chelsea",
+     "Chelsea 1-4 Leeds United",
+     "Nottingham 3-2 Chelsea"
+    ],
+    "away_form": [
+     "Crystal Palace 0-2 Newcastle",
+     "Tottenham 2-0 Crystal Palace",
+     "Crystal Palace 1-3 Liverpool",
+     "Coventry City 3-2 Crystal Palace",
+     "Crystal Palace 2-3 Hull City"
+    ],
+    "p": [
+     57,
+     23,
+     20
+    ],
+    "g": [
+     55,
+     25,
+     20
+    ],
+    "summary": "Chelsea diunggulkan untuk meraih kemenangan tipis atas Crystal Palace berkat keunggulan posisi klasemen dan status sebagai tuan rumah. Namun, inkonsistensi performa kedua tim di laga-laga sebelumnya membuka peluang terjadinya kejutan atau hasil imbang.",
+    "factors": [
+     "Chelsea memiliki keunggulan posisi di klasemen (#11) dibandingkan Crystal Palace yang berada di dasar klasemen (#20).",
+     "Performa kedua tim dalam 5 laga terakhir sama-sama kurang konsisten dengan banyak kekalahan.",
+     "Chelsea bertindak sebagai tuan rumah yang memberikan keuntungan psikologis meski performa kandang fluktuatif."
+    ],
+    "risks": [
+     "Informasi cedera pemain dan susunan pemain (lineup) terbaru belum diketahui.",
+     "Form inkonsisten Chelsea membuat hasil pertandingan sulit diprediksi dengan pasti.",
+     "Crystal Palace berpotensi tampil habis-habisan untuk keluar dari zona degradasi."
+    ],
+    "e": [
+     59.3,
+     20.8,
+     20.0
+    ],
+    "s": [
+     60.5,
+     20.3,
+     19.2
+    ],
+    "x": [
+     61.8,
+     19.8,
+     18.5
+    ],
+    "gb": [
+     78.5,
+     52.6,
+     30.5,
+     53.2
+    ],
+    "goals": {
+     "lam_h": 2.2,
+     "lam_a": 1.1,
+     "o15": 84.4,
+     "o25": 64.6,
+     "o35": 42.5,
+     "btts": 60.1
+    },
+    "top": [
+     [
+      "2-1",
+      9.8
+     ],
+     [
+      "1-1",
+      8.9
+     ],
+     [
+      "2-0",
+      8.7
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.6431,
+  "tg_msg_id": 626,
+  "outcome": "",
+  "legs_hit": ""
+ },
+ {
+  "id": "2026-12-02-mix",
+  "date": "2026-12-02",
+  "kind": "mix",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 564855,
+    "kickoff_utc": "2026-12-02T18:00:00Z",
+    "competition": "Primera Division",
+    "home": "Real Sociedad de Fútbol",
+    "away": "Real Madrid CF",
+    "home_s": "Real Sociedad",
+    "away_s": "Real Madrid",
+    "market": "over15",
+    "pick": "over15",
+    "p": 87.36161238084536,
+    "ai": true,
+    "base": 77.1
+   },
+   {
+    "match_id": 560670,
+    "kickoff_utc": "2026-12-02T20:15:00Z",
+    "competition": "Premier League",
+    "home": "Newcastle United FC",
+    "away": "Manchester United FC",
+    "home_s": "Newcastle",
+    "away_s": "Man United",
+    "market": "over15",
+    "pick": "over15",
+    "p": 83.7409068958471,
+    "ai": true,
+    "base": 78.5
+   },
+   {
+    "match_id": 560667,
+    "kickoff_utc": "2026-12-02T20:15:00Z",
+    "competition": "Premier League",
+    "home": "Brentford FC",
+    "away": "Arsenal FC",
+    "home_s": "Brentford",
+    "away_s": "Arsenal",
+    "market": "under35",
+    "pick": "under35",
+    "p": 80.38676487514897,
+    "ai": true,
+    "base": 69.5
+   },
+   {
+    "match_id": 560664,
+    "kickoff_utc": "2026-12-02T19:30:00Z",
+    "competition": "Premier League",
+    "home": "Hull City AFC",
+    "away": "Nottingham Forest FC",
+    "home_s": "Hull City",
+    "away_s": "Nottingham",
+    "market": "under35",
+    "pick": "under35",
+    "p": 77.92917299086692,
+    "ai": true,
+    "base": 69.5
+   },
+   {
+    "match_id": 560663,
+    "kickoff_utc": "2026-12-02T19:30:00Z",
+    "competition": "Premier League",
+    "home": "Liverpool FC",
+    "away": "Sunderland AFC",
+    "home_s": "Liverpool",
+    "away_s": "Sunderland",
+    "market": "1x2",
+    "pick": "home",
+    "p": 69.0,
+    "ai": true
+   }
+  ],
+  "notes": {
+   "564855": {
+    "home_rank": "#6 (22 poin, selisih gol -2)",
+    "away_rank": "#3 (33 poin, selisih gol 21)",
+    "home_form": [
+     "Real Sociedad 2-1 Levante",
+     "Athletic 2-1 Real Sociedad",
+     "Real Sociedad 1-0 Rayo Vallecano",
+     "Santander 3-2 Real Sociedad",
+     "Real Sociedad 2-4 Sevilla FC"
+    ],
+    "away_form": [
+     "PAE AEK 2-3 Real Madrid",
+     "Valencia 0-3 Real Madrid",
+     "Real Madrid 2-1 Celta",
+     "Real Madrid 5-1 PSV",
+     "Real Madrid 1-2 Alavés"
+    ],
+    "p": [
+     23,
+     25,
+     52
+    ],
+    "g": [
+     25,
+     30,
+     45
+    ],
+    "summary": "Real Madrid sedikit diunggulkan berkat posisi klasemen dan kualitas individu yang superior, meskipun Real Sociedad berpotensi memberikan perlawanan ketat di kandang. Pertandingan diprediksi berjalan ketat dengan kemungkinan kemenangan tipis bagi tim tamu.",
+    "factors": [
+     "Real Madrid memiliki keunggulan kualitas skuad dan posisi klasemen yang jauh lebih baik (#3 banding #6).",
+     "Real Sociedad bermain di kandang sendiri namun inkonsisten dalam 5 laga terakhir.",
+     "Selisih gol Real Madrid (+21) menunjukkan produktivitas tinggi dibandingkan Real Sociedad (-2)."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain resmi terbaru belum diketahui.",
+     "Real Madrid baru saja menelan kekalahan mengejutkan dari Alavés di laga domestik.",
+     "Faktor kelelahan akibat jadwal padat dan kompetisi Eropa tidak dapat diverifikasi."
+    ],
+    "e": [
+     18.4,
+     19.9,
+     61.7
+    ],
+    "s": [
+     20.5,
+     20.0,
+     59.6
+    ],
+    "x": [
+     22.6,
+     20.0,
+     57.4
+    ],
+    "gb": [
+     77.1,
+     52.6,
+     28.7,
+     57.0
+    ],
+    "goals": {
+     "lam_h": 1.4,
+     "lam_a": 2.2,
+     "o15": 87.4,
+     "o25": 69.6,
+     "o35": 48.3,
+     "btts": 66.3
+    },
+    "top": [
+     [
+      "1-2",
+      9.3
+     ],
+     [
+      "1-1",
+      8.3
+     ],
+     [
+      "1-3",
+      7.0
+     ]
+    ]
+   },
+   "560670": {
+    "home_rank": "#12 (16 poin, selisih gol -2)",
+    "away_rank": "#19 (8 poin, selisih gol -13)",
+    "home_form": [
+     "Crystal Palace 0-2 Newcastle",
+     "Newcastle 0-1 Everton",
+     "Fulham 1-1 Newcastle",
+     "Newcastle 2-2 Arsenal",
+     "Brighton Hove 0-1 Newcastle"
+    ],
+    "away_form": [
+     "Man United 3-2 Roma",
+     "Man United 4-4 Aston Villa",
+     "Liverpool 4-0 Man United",
+     "Sporting CP 2-2 Man United",
+     "Man United 0-4 Brentford"
+    ],
+    "e": [
+     50.5,
+     23.6,
+     25.9
+    ],
+    "s": [
+     50.0,
+     23.0,
+     27.0
+    ],
+    "x": [
+     49.5,
+     22.4,
+     28.1
+    ],
+    "gb": [
+     78.5,
+     52.6,
+     30.5,
+     53.2
+    ],
+    "goals": {
+     "lam_h": 1.9,
+     "lam_a": 1.4,
+     "o15": 83.7,
+     "o25": 63.4,
+     "o35": 41.2,
+     "btts": 63.5
+    },
+    "top": [
+     [
+      "1-1",
+      9.9
+     ],
+     [
+      "2-1",
+      9.4
+     ],
+     [
+      "1-0",
+      7.2
+     ]
+    ]
+   },
+   "560667": {
+    "home_rank": "#6 (20 poin, selisih gol 13)",
+    "away_rank": "#1 (29 poin, selisih gol 10)",
+    "home_form": [
+     "Hull City 1-1 Brentford",
+     "Brentford 2-0 Nottingham",
+     "Brighton Hove 2-0 Brentford",
+     "Brentford 4-0 Everton",
+     "Man United 0-4 Brentford"
+    ],
+    "away_form": [
+     "Slavia Praha 1-2 Arsenal",
+     "Arsenal 1-0 Hull City",
+     "Newcastle 2-2 Arsenal",
+     "Arsenal 1-1 Dortmund",
+     "Arsenal 2-2 Man City"
+    ],
+    "e": [
+     27.2,
+     24.2,
+     48.6
+    ],
+    "s": [
+     27.6,
+     26.1,
+     46.3
+    ],
+    "x": [
+     28.0,
+     28.0,
+     44.0
+    ],
+    "gb": [
+     78.5,
+     52.6,
+     30.5,
+     53.2
+    ],
+    "goals": {
+     "lam_h": 1.0,
+     "lam_a": 1.3,
+     "o15": 66.4,
+     "o25": 39.8,
+     "o35": 19.6,
+     "btts": 45.4
+    },
+    "top": [
+     [
+      "0-1",
+      13.3
+     ],
+     [
+      "1-1",
+      13.0
+     ],
+     [
+      "0-0",
+      10.3
+     ]
+    ]
+   },
+   "560664": {
+    "home_rank": "#9 (17 poin, selisih gol 3)",
+    "away_rank": "#15 (12 poin, selisih gol -5)",
+    "home_form": [
+     "Hull City 1-1 Brentford",
+     "Hull City 2-2 Ipswich Town",
+     "Arsenal 1-0 Hull City",
+     "Hull City 2-0 Brighton Hove",
+     "Crystal Palace 2-3 Hull City"
+    ],
+    "away_form": [
+     "Ipswich Town 1-1 Nottingham",
+     "Brentford 2-0 Nottingham",
+     "Nottingham 3-1 Man City",
+     "Bournemouth 2-0 Nottingham",
+     "Nottingham 3-2 Chelsea"
+    ],
+    "e": [
+     53.1,
+     22.8,
+     24.1
+    ],
+    "s": [
+     52.1,
+     24.5,
+     23.4
+    ],
+    "x": [
+     51.0,
+     26.2,
+     22.8
+    ],
+    "gb": [
+     78.5,
+     52.6,
+     30.5,
+     53.2
+    ],
+    "goals": {
+     "lam_h": 1.5,
+     "lam_a": 0.9,
+     "o15": 69.1,
+     "o25": 43.0,
+     "o35": 22.1,
+     "btts": 46.1
+    },
+    "top": [
+     [
+      "1-0",
+      13.6
+     ],
+     [
+      "1-1",
+      12.3
+     ],
+     [
+      "2-0",
+      10.2
+     ]
+    ]
+   },
+   "560663": {
+    "home_rank": "#4 (22 poin, selisih gol 8)",
+    "away_rank": "#18 (9 poin, selisih gol -11)",
+    "home_form": [
+     "Fenerbahçe 3-2 Liverpool",
+     "Crystal Palace 1-3 Liverpool",
+     "Liverpool 4-0 Man United",
+     "Club Brugge 0-3 Liverpool",
+     "Everton 1-1 Liverpool"
+    ],
+    "away_form": [
+     "Sunderland 0-0 Leeds United",
+     "Coventry City 3-1 Sunderland",
+     "Sunderland 1-0 Chelsea",
+     "Aston Villa 0-0 Sunderland",
+     "Sunderland 0-2 Tottenham"
+    ],
+    "p": [
+     69,
+     19,
+     12
+    ],
+    "g": [
+     70,
+     20,
+     10
+    ],
+    "summary": "Liverpool FC sangat diunggulkan untuk meraih kemenangan atas Sunderland AFC berdasarkan perbedaan kualitas skuad dan posisi klasemen yang kontras. Namun, faktor kebugaran dan strategi bertahan lawan tetap menjadi variabel yang harus diwaspadai tuan rumah.",
+    "factors": [
+     "Liverpool berada di peringkat ke-4 klasemen dengan performa kandang dan tren positif yang meyakinkan.",
+     "Sunderland berada di zona degradasi (peringkat ke-18) dengan produktivitas gol yang rendah.",
+     "Keunggulan kualitas skuad dan pengalaman bertanding secara signifikan berpihak pada Liverpool."
+    ],
+    "risks": [
+     "Informasi cedera pemain terkini dan susunan pemain resmi belum diketahui.",
+     "Potensi kelelahan Liverpool akibat padatnya jadwal kompetisi domestik dan Eropa.",
+     "Sunderland mungkin akan mengandalkan strategi bertahan total untuk mencuri poin."
+    ],
+    "e": [
+     71.6,
+     16.3,
+     12.1
+    ],
+    "s": [
+     68.0,
+     18.8,
+     13.3
+    ],
+    "x": [
+     64.3,
+     21.2,
+     14.4
+    ],
+    "gb": [
+     78.5,
+     52.6,
+     30.5,
+     53.2
+    ],
+    "goals": {
+     "lam_h": 1.9,
+     "lam_a": 0.8,
+     "o15": 75.0,
+     "o25": 50.5,
+     "o35": 28.5,
+     "btts": 46.0
+    },
+    "top": [
+     [
+      "1-0",
+      13.0
+     ],
+     [
+      "2-0",
+      12.4
+     ],
+     [
+      "1-1",
+      10.1
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.3162,
+  "tg_msg_id": 626,
+  "outcome": "",
+  "legs_hit": ""
  }
 ]
