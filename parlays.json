@@ -9421,5 +9421,675 @@
     "hit": false
    }
   }
+ },
+ {
+  "id": "2026-12-05-aman",
+  "date": "2026-12-05",
+  "kind": "aman",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 565879,
+    "kickoff_utc": "2026-12-05T14:30:00Z",
+    "competition": "Bundesliga",
+    "home": "RB Leipzig",
+    "away": "1. FSV Mainz 05",
+    "home_s": "RB Leipzig",
+    "away_s": "Mainz",
+    "market": "over15",
+    "pick": "over15",
+    "p": 89.89231774441558,
+    "ai": true,
+    "base": 81.8
+   },
+   {
+    "match_id": 558501,
+    "kickoff_utc": "2026-12-05T17:00:00Z",
+    "competition": "Serie A",
+    "home": "Frosinone Calcio",
+    "away": "FC Internazionale Milano",
+    "home_s": "Frosinone",
+    "away_s": "Inter",
+    "market": "over15",
+    "pick": "over15",
+    "p": 88.6496047095066,
+    "ai": true,
+    "base": 75.4
+   },
+   {
+    "match_id": 565877,
+    "kickoff_utc": "2026-12-05T14:30:00Z",
+    "competition": "Bundesliga",
+    "home": "Bayer 04 Leverkusen",
+    "away": "Borussia Mönchengladbach",
+    "home_s": "Leverkusen",
+    "away_s": "M'gladbach",
+    "market": "over15",
+    "pick": "over15",
+    "p": 87.41787825974839,
+    "ai": true,
+    "base": 81.8
+   }
+  ],
+  "notes": {
+   "565879": {
+    "home_rank": "#4 (22 poin, selisih gol 18)",
+    "away_rank": "#12 (13 poin, selisih gol -2)",
+    "home_form": [
+     "RB Leipzig 2-3 Man City",
+     "RB Leipzig 5-2 Augsburg",
+     "Union Berlin 1-5 RB Leipzig",
+     "RB Leipzig 3-1 RC Lens",
+     "Freiburg 2-2 RB Leipzig"
+    ],
+    "away_form": [
+     "Mainz 2-3 Bremen",
+     "Elversberg 4-1 Mainz",
+     "Mainz 1-2 Bayern",
+     "Augsburg 3-1 Mainz",
+     "Mainz 2-1 Union Berlin"
+    ],
+    "p": [
+     66,
+     19,
+     15
+    ],
+    "g": [
+     65,
+     20,
+     15
+    ],
+    "summary": "RB Leipzig diunggulkan untuk meraih kemenangan di kandang atas Mainz 05 berkat performa superior dan posisi klasemen yang jauh lebih baik. Namun, ketidakpastian kondisi skuad dan potensi kejutan tetap menjadi faktor risiko yang perlu diwaspadai.",
+    "factors": [
+     "RB Leipzig berada di posisi ke-4 klasemen dengan performa lini serang yang sangat produktif.",
+     "Mainz 05 tertahan di posisi ke-12 dan sedang dalam tren negatif setelah menderita beberapa kekalahan di laga terakhir.",
+     "Keunggulan sebagai tuan rumah memberikan Leipzig probabilitas menang yang jauh lebih tinggi."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain (lineup) terbaru tidak diketahui.",
+     "Faktor kelelahan akibat jadwal padat belum dapat diverifikasi sepenuhnya.",
+     "Mainch 05 berpotensi memberikan kejutan jika Leipzig meremehkan lawan."
+    ],
+    "e": [
+     65.7,
+     18.5,
+     15.8
+    ],
+    "s": [
+     66.6,
+     17.7,
+     15.8
+    ],
+    "x": [
+     67.5,
+     16.8,
+     15.7
+    ],
+    "gb": [
+     81.8,
+     65.8,
+     46.0,
+     60.3
+    ],
+    "goals": {
+     "lam_h": 2.6,
+     "lam_a": 1.2,
+     "o15": 89.9,
+     "o25": 74.3,
+     "o35": 54.2,
+     "btts": 65.8
+    },
+    "top": [
+     [
+      "2-1",
+      8.9
+     ],
+     [
+      "3-1",
+      7.9
+     ],
+     [
+      "2-0",
+      7.2
+     ]
+    ]
+   },
+   "558501": {
+    "home_rank": "#6 (23 poin, selisih gol 8)",
+    "away_rank": "#3 (32 poin, selisih gol 19)",
+    "home_form": [
+     "Frosinone 5-1 Lecce",
+     "Frosinone 2-0 Torino",
+     "Cagliari 1-0 Frosinone",
+     "Milan 5-1 Frosinone",
+     "Frosinone 3-0 Parma"
+    ],
+    "away_form": [
+     "Feyenoord 0-3 Inter",
+     "Inter 2-0 Como 1907",
+     "Atalanta 4-4 Inter",
+     "Inter 2-0 Stuttgart",
+     "Inter 4-0 Genoa"
+    ],
+    "e": [
+     26.0,
+     23.7,
+     50.3
+    ],
+    "s": [
+     27.6,
+     22.3,
+     50.2
+    ],
+    "x": [
+     29.1,
+     20.8,
+     50.0
+    ],
+    "gb": [
+     75.4,
+     51.4,
+     25.9,
+     48.6
+    ],
+    "goals": {
+     "lam_h": 1.6,
+     "lam_a": 2.1,
+     "o15": 88.6,
+     "o25": 72.0,
+     "o35": 51.2,
+     "btts": 70.3
+    },
+    "top": [
+     [
+      "1-2",
+      8.7
+     ],
+     [
+      "1-1",
+      8.2
+     ],
+     [
+      "2-2",
+      7.0
+     ]
+    ]
+   },
+   "565877": {
+    "home_rank": "#5 (22 poin, selisih gol 8)",
+    "away_rank": "#18 (5 poin, selisih gol -14)",
+    "home_form": [
+     "Hoffenheim 3-0 Leverkusen",
+     "Leverkusen 2-4 Stuttgart",
+     "1. FC Köln 1-2 Leverkusen",
+     "Leverkusen 4-0 SC Paderborn",
+     "Dortmund 1-2 Leverkusen"
+    ],
+    "away_form": [
+     "Stuttgart 2-3 M'gladbach",
+     "M'gladbach 0-0 SC Paderborn",
+     "HSV 3-1 M'gladbach",
+     "M'gladbach 0-1 Dortmund",
+     "Bremen 3-3 M'gladbach"
+    ],
+    "p": [
+     71,
+     18,
+     11
+    ],
+    "g": [
+     70,
+     20,
+     10
+    ],
+    "summary": "Bayer Leverkusen jauh diunggulkan untuk memenangkan pertandingan kandang ini mengingat perbedaan kualitas dan posisi klasemen yang sangat kontras dengan Borussia Mönchengladbach. Namun, inkonsistensi kecil pada beberapa laga terakhir Leverkusen tetap menjadi catatan kewaspadaan.",
+    "factors": [
+     "Leverkusen berada di posisi ke-5 dengan performa yang jauh lebih stabil dibandingkan Gladbach.",
+     "Gladbach terpuruk di dasar klasemen (#18) dengan hanya meraih 5 poin dari beberapa laga terakhir.",
+     "Secara historis dan kualitas skuad, Leverkusen sangat diunggulkan saat bermain di kandang."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain (lineup) terbaru tidak diketahui.",
+     "Form Leverkusen sempat diwarnai kekalahan mengejutkan seperti saat melawan Stuttgart.",
+     "Performa tandang Gladbach sulit diprediksi meski mereka berjuang keluar dari zona degradasi."
+    ],
+    "e": [
+     70.7,
+     16.6,
+     12.7
+    ],
+    "s": [
+     70.9,
+     16.4,
+     12.7
+    ],
+    "x": [
+     71.1,
+     16.2,
+     12.6
+    ],
+    "gb": [
+     81.8,
+     65.8,
+     46.0,
+     60.3
+    ],
+    "goals": {
+     "lam_h": 2.6,
+     "lam_a": 1.0,
+     "o15": 87.4,
+     "o25": 69.7,
+     "o35": 48.4,
+     "btts": 58.9
+    },
+    "top": [
+     [
+      "2-1",
+      9.3
+     ],
+     [
+      "2-0",
+      9.1
+     ],
+     [
+      "3-1",
+      8.0
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.6966,
+  "tg_msg_id": 675,
+  "outcome": "",
+  "legs_hit": ""
+ },
+ {
+  "id": "2026-12-05-mix",
+  "date": "2026-12-05",
+  "kind": "mix",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 558501,
+    "kickoff_utc": "2026-12-05T17:00:00Z",
+    "competition": "Serie A",
+    "home": "Frosinone Calcio",
+    "away": "FC Internazionale Milano",
+    "home_s": "Frosinone",
+    "away_s": "Inter",
+    "market": "over15",
+    "pick": "over15",
+    "p": 88.6496047095066,
+    "ai": true,
+    "base": 75.4
+   },
+   {
+    "match_id": 564772,
+    "kickoff_utc": "2026-12-05T13:00:00Z",
+    "competition": "Primera Division",
+    "home": "Real Racing Club de Santander",
+    "away": "RC Deportivo La Coruña",
+    "home_s": "Santander",
+    "away_s": "Deportivo",
+    "market": "over15",
+    "pick": "over15",
+    "p": 87.13186556697913,
+    "ai": true,
+    "base": 77.3
+   },
+   {
+    "match_id": 564776,
+    "kickoff_utc": "2026-12-05T17:30:00Z",
+    "competition": "Primera Division",
+    "home": "Villarreal CF",
+    "away": "Real Sociedad de Fútbol",
+    "home_s": "Villarreal",
+    "away_s": "Real Sociedad",
+    "market": "over15",
+    "pick": "over15",
+    "p": 87.08446165210053,
+    "ai": true,
+    "base": 77.3
+   },
+   {
+    "match_id": 558507,
+    "kickoff_utc": "2026-12-05T14:00:00Z",
+    "competition": "Serie A",
+    "home": "AC Monza",
+    "away": "Como 1907",
+    "home_s": "Monza",
+    "away_s": "Como 1907",
+    "market": "over15",
+    "pick": "over15",
+    "p": 86.74391714454327,
+    "ai": true,
+    "base": 75.4
+   },
+   {
+    "match_id": 560673,
+    "kickoff_utc": "2026-12-05T15:00:00Z",
+    "competition": "Premier League",
+    "home": "Manchester United FC",
+    "away": "Coventry City FC",
+    "home_s": "Man United",
+    "away_s": "Coventry City",
+    "market": "over15",
+    "pick": "over15",
+    "p": 85.1338919856846,
+    "ai": true,
+    "base": 78.8
+   }
+  ],
+  "notes": {
+   "558501": {
+    "home_rank": "#6 (23 poin, selisih gol 8)",
+    "away_rank": "#3 (32 poin, selisih gol 19)",
+    "home_form": [
+     "Frosinone 5-1 Lecce",
+     "Frosinone 2-0 Torino",
+     "Cagliari 1-0 Frosinone",
+     "Milan 5-1 Frosinone",
+     "Frosinone 3-0 Parma"
+    ],
+    "away_form": [
+     "Feyenoord 0-3 Inter",
+     "Inter 2-0 Como 1907",
+     "Atalanta 4-4 Inter",
+     "Inter 2-0 Stuttgart",
+     "Inter 4-0 Genoa"
+    ],
+    "e": [
+     26.0,
+     23.7,
+     50.3
+    ],
+    "s": [
+     27.6,
+     22.3,
+     50.2
+    ],
+    "x": [
+     29.1,
+     20.8,
+     50.0
+    ],
+    "gb": [
+     75.4,
+     51.4,
+     25.9,
+     48.6
+    ],
+    "goals": {
+     "lam_h": 1.6,
+     "lam_a": 2.1,
+     "o15": 88.6,
+     "o25": 72.0,
+     "o35": 51.2,
+     "btts": 70.3
+    },
+    "top": [
+     [
+      "1-2",
+      8.7
+     ],
+     [
+      "1-1",
+      8.2
+     ],
+     [
+      "2-2",
+      7.0
+     ]
+    ]
+   },
+   "564772": {
+    "home_rank": "#8 (20 poin, selisih gol -10)",
+    "away_rank": "#13 (15 poin, selisih gol -5)",
+    "home_form": [
+     "Santander 2-1 Espanyol",
+     "Santander 0-3 Real Madrid",
+     "Málaga 1-2 Santander",
+     "Santander 3-2 Real Sociedad",
+     "Levante 1-3 Santander"
+    ],
+    "away_form": [
+     "Atleti 1-0 Deportivo",
+     "Deportivo 2-1 Osasuna",
+     "Espanyol 0-0 Deportivo",
+     "Alavés 3-1 Deportivo",
+     "Deportivo 1-5 Barça"
+    ],
+    "e": [
+     49.4,
+     24.0,
+     26.6
+    ],
+    "s": [
+     46.8,
+     22.9,
+     30.3
+    ],
+    "x": [
+     44.2,
+     21.9,
+     33.9
+    ],
+    "gb": [
+     77.3,
+     53.0,
+     29.1,
+     57.1
+    ],
+    "goals": {
+     "lam_h": 1.9,
+     "lam_a": 1.7,
+     "o15": 87.1,
+     "o25": 69.2,
+     "o35": 47.8,
+     "btts": 69.0
+    },
+    "top": [
+     [
+      "1-1",
+      8.9
+     ],
+     [
+      "2-1",
+      8.5
+     ],
+     [
+      "1-2",
+      7.4
+     ]
+    ]
+   },
+   "564776": {
+    "home_rank": "#10 (18 poin, selisih gol 2)",
+    "away_rank": "#6 (22 poin, selisih gol -6)",
+    "home_form": [
+     "Villarreal 0-6 PSG",
+     "Villarreal 2-0 Getafe",
+     "Barça 3-2 Villarreal",
+     "Slavia Praha 0-1 Villarreal",
+     "Celta 1-2 Villarreal"
+    ],
+    "away_form": [
+     "Athletic 2-1 Real Sociedad",
+     "Real Sociedad 1-0 Rayo Vallecano",
+     "Santander 3-2 Real Sociedad",
+     "Real Sociedad 2-4 Sevilla FC",
+     "Real Sociedad 0-4 Real Madrid"
+    ],
+    "e": [
+     55.5,
+     22.0,
+     22.5
+    ],
+    "s": [
+     54.8,
+     21.4,
+     23.8
+    ],
+    "x": [
+     54.2,
+     20.7,
+     25.1
+    ],
+    "gb": [
+     77.3,
+     53.0,
+     29.1,
+     57.1
+    ],
+    "goals": {
+     "lam_h": 2.1,
+     "lam_a": 1.4,
+     "o15": 87.1,
+     "o25": 69.1,
+     "o35": 47.7,
+     "btts": 66.9
+    },
+    "top": [
+     [
+      "2-1",
+      9.2
+     ],
+     [
+      "1-1",
+      8.6
+     ],
+     [
+      "3-1",
+      6.6
+     ]
+    ]
+   },
+   "558507": {
+    "home_rank": "#14 (10 poin, selisih gol -9)",
+    "away_rank": "#5 (29 poin, selisih gol 13)",
+    "home_form": [
+     "Monza 1-4 Napoli",
+     "Bologna 2-1 Monza",
+     "Monza 0-1 Atalanta",
+     "Monza 3-0 Fiorentina",
+     "Roma 4-0 Monza"
+    ],
+    "away_form": [
+     "RC Lens 1-9 Como 1907",
+     "Inter 2-0 Como 1907",
+     "Como 1907 2-0 Cagliari",
+     "Como 1907 1-0 PAE AEK",
+     "Como 1907 3-0 Juventus"
+    ],
+    "e": [
+     18.7,
+     20.1,
+     61.1
+    ],
+    "s": [
+     16.0,
+     18.4,
+     65.5
+    ],
+    "x": [
+     13.3,
+     16.8,
+     69.9
+    ],
+    "gb": [
+     75.4,
+     51.4,
+     25.9,
+     48.6
+    ],
+    "goals": {
+     "lam_h": 1.0,
+     "lam_a": 2.5,
+     "o15": 86.7,
+     "o25": 68.5,
+     "o35": 47.0,
+     "btts": 58.7
+    },
+    "top": [
+     [
+      "1-2",
+      9.4
+     ],
+     [
+      "0-2",
+      9.3
+     ],
+     [
+      "1-3",
+      7.9
+     ]
+    ]
+   },
+   "560673": {
+    "home_rank": "#19 (8 poin, selisih gol -14)",
+    "away_rank": "#14 (15 poin, selisih gol -9)",
+    "home_form": [
+     "Man United 4-4 Aston Villa",
+     "Liverpool 4-0 Man United",
+     "Sporting CP 2-2 Man United",
+     "Man United 0-4 Brentford",
+     "Newcastle 2-1 Man United"
+    ],
+    "away_form": [
+     "Coventry City 3-1 Sunderland",
+     "Everton 3-1 Coventry City",
+     "Coventry City 3-2 Crystal Palace",
+     "Leeds United 3-0 Coventry City",
+     "Coventry City 2-0 Ipswich Town"
+    ],
+    "e": [
+     50.4,
+     23.7,
+     26.0
+    ],
+    "s": [
+     54.0,
+     22.1,
+     23.9
+    ],
+    "x": [
+     57.5,
+     20.6,
+     21.8
+    ],
+    "gb": [
+     78.8,
+     52.3,
+     29.7,
+     53.9
+    ],
+    "goals": {
+     "lam_h": 2.1,
+     "lam_a": 1.3,
+     "o15": 85.1,
+     "o25": 65.7,
+     "o35": 43.8,
+     "btts": 62.9
+    },
+    "top": [
+     [
+      "2-1",
+      9.7
+     ],
+     [
+      "1-1",
+      9.0
+     ],
+     [
+      "2-0",
+      7.7
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.4967,
+  "tg_msg_id": 675,
+  "outcome": "",
+  "legs_hit": ""
  }
 ]
