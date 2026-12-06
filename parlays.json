@@ -10127,5 +10127,633 @@
     "hit": true
    }
   }
+ },
+ {
+  "id": "2026-12-06-aman",
+  "date": "2026-12-06",
+  "kind": "aman",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 564774,
+    "kickoff_utc": "2026-12-06T17:30:00Z",
+    "competition": "Primera Division",
+    "home": "Getafe CF",
+    "away": "Valencia CF",
+    "home_s": "Getafe",
+    "away_s": "Valencia",
+    "market": "under35",
+    "pick": "under35",
+    "p": 89.38127395715566,
+    "ai": true,
+    "base": 70.7
+   },
+   {
+    "match_id": 559608,
+    "kickoff_utc": "2026-12-06T16:15:00Z",
+    "competition": "Ligue 1",
+    "home": "Stade Rennais FC 1901",
+    "away": "Stade Brestois 29",
+    "home_s": "Stade Rennais",
+    "away_s": "Brest",
+    "market": "over15",
+    "pick": "over15",
+    "p": 85.02481042762984,
+    "ai": true,
+    "base": 75.8
+   },
+   {
+    "match_id": 559607,
+    "kickoff_utc": "2026-12-06T19:45:00Z",
+    "competition": "Ligue 1",
+    "home": "Olympique de Marseille",
+    "away": "OGC Nice",
+    "home_s": "Marseille",
+    "away_s": "Nice",
+    "market": "over15",
+    "pick": "over15",
+    "p": 84.52900471666476,
+    "ai": true,
+    "base": 75.8
+   }
+  ],
+  "notes": {
+   "564774": {
+    "home_rank": "#17 (13 poin, selisih gol -13)",
+    "away_rank": "#16 (13 poin, selisih gol -11)",
+    "home_form": [
+     "Athletic 4-0 Getafe",
+     "Getafe 3-1 Sevilla FC",
+     "Villarreal 2-0 Getafe",
+     "Getafe 0-3 Atleti",
+     "Espanyol 0-0 Getafe"
+    ],
+    "away_form": [
+     "Valencia 1-2 Villarreal",
+     "Elche 0-1 Valencia",
+     "Valencia 0-3 Real Madrid",
+     "Rayo Vallecano 0-1 Valencia",
+     "Valencia 1-1 Osasuna"
+    ],
+    "e": [
+     44.1,
+     25.6,
+     30.3
+    ],
+    "s": [
+     40.9,
+     29.3,
+     29.8
+    ],
+    "x": [
+     37.8,
+     32.9,
+     29.3
+    ],
+    "gb": [
+     77.5,
+     53.6,
+     29.3,
+     57.6
+    ],
+    "goals": {
+     "lam_h": 1.0,
+     "lam_a": 0.8,
+     "o15": 53.2,
+     "o25": 26.5,
+     "o35": 10.6,
+     "btts": 34.6
+    },
+    "top": [
+     [
+      "0-0",
+      16.8
+     ],
+     [
+      "1-0",
+      16.3
+     ],
+     [
+      "0-1",
+      13.7
+     ]
+    ]
+   },
+   "559608": {
+    "home_rank": "#12 (17 poin, selisih gol -1)",
+    "away_rank": "#6 (21 poin, selisih gol 8)",
+    "home_form": [
+     "Stade Rennais 3-0 Strasbourg",
+     "Nice 5-2 Stade Rennais",
+     "Stade Rennais 1-2 Lille",
+     "Lorient 1-1 Stade Rennais",
+     "Toulouse 3-2 Stade Rennais"
+    ],
+    "away_form": [
+     "Brest 1-2 Nice",
+     "Lorient 0-2 Brest",
+     "Brest 2-0 Olympique Lyon",
+     "Strasbourg 0-1 Brest",
+     "Brest 1-0 Paris FC"
+    ],
+    "e": [
+     47.2,
+     24.7,
+     28.1
+    ],
+    "s": [
+     46.9,
+     23.5,
+     29.6
+    ],
+    "x": [
+     46.5,
+     22.4,
+     31.1
+    ],
+    "gb": [
+     75.8,
+     53.5,
+     33.4,
+     54.2
+    ],
+    "goals": {
+     "lam_h": 1.9,
+     "lam_a": 1.5,
+     "o15": 85.0,
+     "o25": 65.5,
+     "o35": 43.6,
+     "btts": 65.8
+    },
+    "top": [
+     [
+      "1-1",
+      9.6
+     ],
+     [
+      "2-1",
+      9.0
+     ],
+     [
+      "1-2",
+      7.2
+     ]
+    ]
+   },
+   "559607": {
+    "home_rank": "#5 (21 poin, selisih gol 9)",
+    "away_rank": "#7 (20 poin, selisih gol 5)",
+    "home_form": [
+     "Marseille 4-3 Le Havre",
+     "Marseille 2-0 Toulouse",
+     "RC Lens 1-2 Marseille",
+     "Marseille 2-3 Le Mans",
+     "Auxerre 0-2 Marseille"
+    ],
+    "away_form": [
+     "Brest 1-2 Nice",
+     "Nice 5-2 Stade Rennais",
+     "Angers SCO 0-2 Nice",
+     "Nice 2-3 PSG",
+     "Nice 4-1 Troyes"
+    ],
+    "e": [
+     55.6,
+     22.0,
+     22.4
+    ],
+    "s": [
+     57.7,
+     21.1,
+     21.2
+    ],
+    "x": [
+     59.8,
+     20.3,
+     20.0
+    ],
+    "gb": [
+     75.8,
+     53.5,
+     33.4,
+     54.2
+    ],
+    "goals": {
+     "lam_h": 2.2,
+     "lam_a": 1.2,
+     "o15": 84.5,
+     "o25": 64.7,
+     "o35": 42.7,
+     "btts": 61.1
+    },
+    "top": [
+     [
+      "2-1",
+      9.8
+     ],
+     [
+      "1-1",
+      9.1
+     ],
+     [
+      "2-0",
+      8.3
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.6424,
+  "tg_msg_id": 735,
+  "outcome": "",
+  "legs_hit": ""
+ },
+ {
+  "id": "2026-12-06-mix",
+  "date": "2026-12-06",
+  "kind": "mix",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 564774,
+    "kickoff_utc": "2026-12-06T17:30:00Z",
+    "competition": "Primera Division",
+    "home": "Getafe CF",
+    "away": "Valencia CF",
+    "home_s": "Getafe",
+    "away_s": "Valencia",
+    "market": "under35",
+    "pick": "under35",
+    "p": 89.38127395715566,
+    "ai": true,
+    "base": 70.7
+   },
+   {
+    "match_id": 559608,
+    "kickoff_utc": "2026-12-06T16:15:00Z",
+    "competition": "Ligue 1",
+    "home": "Stade Rennais FC 1901",
+    "away": "Stade Brestois 29",
+    "home_s": "Stade Rennais",
+    "away_s": "Brest",
+    "market": "over15",
+    "pick": "over15",
+    "p": 85.02481042762984,
+    "ai": true,
+    "base": 75.8
+   },
+   {
+    "match_id": 559607,
+    "kickoff_utc": "2026-12-06T19:45:00Z",
+    "competition": "Ligue 1",
+    "home": "Olympique de Marseille",
+    "away": "OGC Nice",
+    "home_s": "Marseille",
+    "away_s": "Nice",
+    "market": "over15",
+    "pick": "over15",
+    "p": 84.52900471666476,
+    "ai": true,
+    "base": 75.8
+   },
+   {
+    "match_id": 560672,
+    "kickoff_utc": "2026-12-06T16:30:00Z",
+    "competition": "Premier League",
+    "home": "Tottenham Hotspur FC",
+    "away": "Arsenal FC",
+    "home_s": "Tottenham",
+    "away_s": "Arsenal",
+    "market": "under35",
+    "pick": "under35",
+    "p": 83.53654686791731,
+    "ai": true,
+    "base": 70.3
+   },
+   {
+    "match_id": 560681,
+    "kickoff_utc": "2026-12-06T14:00:00Z",
+    "competition": "Premier League",
+    "home": "Everton FC",
+    "away": "Fulham FC",
+    "home_s": "Everton",
+    "away_s": "Fulham",
+    "market": "under35",
+    "pick": "under35",
+    "p": 80.41628935010976,
+    "ai": true,
+    "base": 70.3
+   }
+  ],
+  "notes": {
+   "564774": {
+    "home_rank": "#17 (13 poin, selisih gol -13)",
+    "away_rank": "#16 (13 poin, selisih gol -11)",
+    "home_form": [
+     "Athletic 4-0 Getafe",
+     "Getafe 3-1 Sevilla FC",
+     "Villarreal 2-0 Getafe",
+     "Getafe 0-3 Atleti",
+     "Espanyol 0-0 Getafe"
+    ],
+    "away_form": [
+     "Valencia 1-2 Villarreal",
+     "Elche 0-1 Valencia",
+     "Valencia 0-3 Real Madrid",
+     "Rayo Vallecano 0-1 Valencia",
+     "Valencia 1-1 Osasuna"
+    ],
+    "e": [
+     44.1,
+     25.6,
+     30.3
+    ],
+    "s": [
+     40.9,
+     29.3,
+     29.8
+    ],
+    "x": [
+     37.8,
+     32.9,
+     29.3
+    ],
+    "gb": [
+     77.5,
+     53.6,
+     29.3,
+     57.6
+    ],
+    "goals": {
+     "lam_h": 1.0,
+     "lam_a": 0.8,
+     "o15": 53.2,
+     "o25": 26.5,
+     "o35": 10.6,
+     "btts": 34.6
+    },
+    "top": [
+     [
+      "0-0",
+      16.8
+     ],
+     [
+      "1-0",
+      16.3
+     ],
+     [
+      "0-1",
+      13.7
+     ]
+    ]
+   },
+   "559608": {
+    "home_rank": "#12 (17 poin, selisih gol -1)",
+    "away_rank": "#6 (21 poin, selisih gol 8)",
+    "home_form": [
+     "Stade Rennais 3-0 Strasbourg",
+     "Nice 5-2 Stade Rennais",
+     "Stade Rennais 1-2 Lille",
+     "Lorient 1-1 Stade Rennais",
+     "Toulouse 3-2 Stade Rennais"
+    ],
+    "away_form": [
+     "Brest 1-2 Nice",
+     "Lorient 0-2 Brest",
+     "Brest 2-0 Olympique Lyon",
+     "Strasbourg 0-1 Brest",
+     "Brest 1-0 Paris FC"
+    ],
+    "e": [
+     47.2,
+     24.7,
+     28.1
+    ],
+    "s": [
+     46.9,
+     23.5,
+     29.6
+    ],
+    "x": [
+     46.5,
+     22.4,
+     31.1
+    ],
+    "gb": [
+     75.8,
+     53.5,
+     33.4,
+     54.2
+    ],
+    "goals": {
+     "lam_h": 1.9,
+     "lam_a": 1.5,
+     "o15": 85.0,
+     "o25": 65.5,
+     "o35": 43.6,
+     "btts": 65.8
+    },
+    "top": [
+     [
+      "1-1",
+      9.6
+     ],
+     [
+      "2-1",
+      9.0
+     ],
+     [
+      "1-2",
+      7.2
+     ]
+    ]
+   },
+   "559607": {
+    "home_rank": "#5 (21 poin, selisih gol 9)",
+    "away_rank": "#7 (20 poin, selisih gol 5)",
+    "home_form": [
+     "Marseille 4-3 Le Havre",
+     "Marseille 2-0 Toulouse",
+     "RC Lens 1-2 Marseille",
+     "Marseille 2-3 Le Mans",
+     "Auxerre 0-2 Marseille"
+    ],
+    "away_form": [
+     "Brest 1-2 Nice",
+     "Nice 5-2 Stade Rennais",
+     "Angers SCO 0-2 Nice",
+     "Nice 2-3 PSG",
+     "Nice 4-1 Troyes"
+    ],
+    "e": [
+     55.6,
+     22.0,
+     22.4
+    ],
+    "s": [
+     57.7,
+     21.1,
+     21.2
+    ],
+    "x": [
+     59.8,
+     20.3,
+     20.0
+    ],
+    "gb": [
+     75.8,
+     53.5,
+     33.4,
+     54.2
+    ],
+    "goals": {
+     "lam_h": 2.2,
+     "lam_a": 1.2,
+     "o15": 84.5,
+     "o25": 64.7,
+     "o35": 42.7,
+     "btts": 61.1
+    },
+    "top": [
+     [
+      "2-1",
+      9.8
+     ],
+     [
+      "1-1",
+      9.1
+     ],
+     [
+      "2-0",
+      8.3
+     ]
+    ]
+   },
+   "560672": {
+    "home_rank": "#10 (19 poin, selisih gol 3)",
+    "away_rank": "#1 (30 poin, selisih gol 10)",
+    "home_form": [
+     "Tottenham 2-0 Crystal Palace",
+     "Leeds United 1-0 Tottenham",
+     "Tottenham 2-0 Ipswich Town",
+     "Sunderland 0-2 Tottenham",
+     "Tottenham 1-1 Fulham"
+    ],
+    "away_form": [
+     "Arsenal 1-0 Hull City",
+     "Newcastle 2-2 Arsenal",
+     "Arsenal 1-1 Dortmund",
+     "Arsenal 2-2 Man City",
+     "Brentford 1-1 Arsenal"
+    ],
+    "e": [
+     21.8,
+     21.7,
+     56.5
+    ],
+    "s": [
+     22.2,
+     25.1,
+     52.8
+    ],
+    "x": [
+     22.5,
+     28.4,
+     49.0
+    ],
+    "gb": [
+     78.9,
+     52.4,
+     29.7,
+     54.0
+    ],
+    "goals": {
+     "lam_h": 0.8,
+     "lam_a": 1.3,
+     "o15": 62.5,
+     "o25": 35.5,
+     "o35": 16.5,
+     "btts": 40.2
+    },
+    "top": [
+     [
+      "0-1",
+      15.9
+     ],
+     [
+      "1-1",
+      12.7
+     ],
+     [
+      "0-0",
+      12.0
+     ]
+    ]
+   },
+   "560681": {
+    "home_rank": "#13 (17 poin, selisih gol -3)",
+    "away_rank": "#16 (12 poin, selisih gol -3)",
+    "home_form": [
+     "Newcastle 0-1 Everton",
+     "Everton 3-1 Coventry City",
+     "Brentford 4-0 Everton",
+     "Everton 1-1 Liverpool",
+     "Aston Villa 2-1 Everton"
+    ],
+    "away_form": [
+     "Aston Villa 1-1 Fulham",
+     "Fulham 1-1 Newcastle",
+     "Man City 1-1 Fulham",
+     "Fulham 1-2 Bournemouth",
+     "Tottenham 1-1 Fulham"
+    ],
+    "e": [
+     47.7,
+     24.5,
+     27.8
+    ],
+    "s": [
+     45.4,
+     26.3,
+     28.3
+    ],
+    "x": [
+     43.1,
+     28.2,
+     28.7
+    ],
+    "gb": [
+     78.9,
+     52.4,
+     29.7,
+     54.0
+    ],
+    "goals": {
+     "lam_h": 1.3,
+     "lam_a": 1.0,
+     "o15": 66.4,
+     "o25": 39.8,
+     "o35": 19.6,
+     "btts": 45.5
+    },
+    "top": [
+     [
+      "1-0",
+      13.2
+     ],
+     [
+      "1-1",
+      13.1
+     ],
+     [
+      "0-0",
+      10.3
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.4315,
+  "tg_msg_id": 735,
+  "outcome": "",
+  "legs_hit": ""
  }
 ]
