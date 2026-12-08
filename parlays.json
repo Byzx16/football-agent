@@ -10791,5 +10791,672 @@
     "hit": false
    }
   }
+ },
+ {
+  "id": "2026-12-08-ucl-aman",
+  "date": "2026-12-08",
+  "kind": "aman",
+  "scope": "ucl",
+  "legs": [
+   {
+    "match_id": 575415,
+    "kickoff_utc": "2026-12-08T20:00:00Z",
+    "competition": "UEFA Champions League",
+    "home": "FC Barcelona",
+    "away": "Manchester City FC",
+    "home_s": "Barça",
+    "away_s": "Man City",
+    "market": "over15",
+    "pick": "over15",
+    "p": 95.7231564885525,
+    "ai": true,
+    "base": 84.0
+   },
+   {
+    "match_id": 575417,
+    "kickoff_utc": "2026-12-08T20:00:00Z",
+    "competition": "UEFA Champions League",
+    "home": "FC Bayern München",
+    "away": "SK Slavia Praha",
+    "home_s": "Bayern",
+    "away_s": "Slavia Praha",
+    "market": "over15",
+    "pick": "over15",
+    "p": 95.09107627948511,
+    "ai": true,
+    "base": 84.0
+   },
+   {
+    "match_id": 575420,
+    "kickoff_utc": "2026-12-08T20:00:00Z",
+    "competition": "UEFA Champions League",
+    "home": "Manchester United FC",
+    "away": "RB Leipzig",
+    "home_s": "Man United",
+    "away_s": "RB Leipzig",
+    "market": "over15",
+    "pick": "over15",
+    "p": 94.31922383011732,
+    "ai": true,
+    "base": 84.0
+   }
+  ],
+  "notes": {
+   "575415": {
+    "home_rank": "#4 (12 poin, selisih gol 11)",
+    "away_rank": "#8 (10 poin, selisih gol 5)",
+    "home_form": [
+     "Barça 3-2 Villarreal",
+     "Sabah FK 1-4 Barça",
+     "Deportivo 1-5 Barça",
+     "Barça 2-1 Atleti",
+     "Barça 4-1 Celta"
+    ],
+    "away_form": [
+     "Man City 1-1 Fulham",
+     "Man City 2-2 Napoli",
+     "Arsenal 2-2 Man City",
+     "Man City 2-0 Leeds United",
+     "Brentford 1-1 Man City"
+    ],
+    "p": [
+     69,
+     16,
+     15
+    ],
+    "e": [
+     66.6,
+     18.2,
+     15.3
+    ],
+    "s": [
+     68.3,
+     16.2,
+     15.4
+    ],
+    "x": [
+     70.1,
+     14.2,
+     15.6
+    ],
+    "gb": [
+     84.0,
+     67.5,
+     49.9,
+     58.3
+    ],
+    "goals": {
+     "lam_h": 3.3,
+     "lam_a": 1.6,
+     "o15": 95.7,
+     "o25": 87.0,
+     "o35": 72.5,
+     "btts": 77.4
+    },
+    "top": [
+     [
+      "3-1",
+      7.1
+     ],
+     [
+      "2-1",
+      6.4
+     ],
+     [
+      "4-1",
+      5.8
+     ]
+    ]
+   },
+   "575417": {
+    "home_rank": "#15 (8 poin, selisih gol 6)",
+    "away_rank": "#35 (1 poin, selisih gol -5)",
+    "home_form": [
+     "Mainz 1-2 Bayern",
+     "Bayern 1-1 1. FC Köln",
+     "Lille 2-1 Bayern",
+     "HSV 0-0 Bayern",
+     "Bayern 1-0 SC Paderborn"
+    ],
+    "away_form": [
+     "Slavia Praha 2-3 RC Lens",
+     "Sabah FK 2-0 Slavia Praha",
+     "Fenerbahçe 2-2 Slavia Praha",
+     "Slavia Praha 1-2 Arsenal",
+     "Slavia Praha 0-1 Villarreal"
+    ],
+    "p": [
+     88,
+     8,
+     4
+    ],
+    "e": [
+     83.1,
+     11.4,
+     5.5
+    ],
+    "s": [
+     87.7,
+     8.4,
+     3.9
+    ],
+    "x": [
+     92.3,
+     5.3,
+     2.3
+    ],
+    "gb": [
+     84.0,
+     67.5,
+     49.9,
+     58.3
+    ],
+    "goals": {
+     "lam_h": 4.1,
+     "lam_a": 0.7,
+     "o15": 95.1,
+     "o25": 85.4,
+     "o35": 70.0,
+     "btts": 47.8
+    },
+    "top": [
+     [
+      "4-0",
+      10.1
+     ],
+     [
+      "3-0",
+      9.8
+     ],
+     [
+      "5-0",
+      8.3
+     ]
+    ]
+   },
+   "575420": {
+    "home_rank": "#19 (7 poin, selisih gol 0)",
+    "away_rank": "#23 (6 poin, selisih gol -4)",
+    "home_form": [
+     "Liverpool 4-0 Man United",
+     "Sporting CP 2-2 Man United",
+     "Man United 0-4 Brentford",
+     "Newcastle 2-1 Man United",
+     "Man United 3-1 Coventry City"
+    ],
+    "away_form": [
+     "RB Leipzig 5-2 Augsburg",
+     "Union Berlin 1-5 RB Leipzig",
+     "RB Leipzig 3-1 RC Lens",
+     "Freiburg 2-2 RB Leipzig",
+     "RB Leipzig 1-3 Mainz"
+    ],
+    "p": [
+     37,
+     23,
+     40
+    ],
+    "e": [
+     35.4,
+     27.8,
+     36.8
+    ],
+    "s": [
+     37.3,
+     23.5,
+     39.2
+    ],
+    "x": [
+     39.2,
+     19.2,
+     41.6
+    ],
+    "gb": [
+     84.0,
+     67.5,
+     49.9,
+     58.3
+    ],
+    "goals": {
+     "lam_h": 2.3,
+     "lam_a": 2.3,
+     "o15": 94.3,
+     "o25": 83.6,
+     "o35": 67.2,
+     "btts": 80.8
+    },
+    "top": [
+     [
+      "2-2",
+      7.0
+     ],
+     [
+      "1-2",
+      6.2
+     ],
+     [
+      "2-1",
+      6.1
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.8585,
+  "tg_msg_id": 784,
+  "outcome": "",
+  "legs_hit": ""
+ },
+ {
+  "id": "2026-12-08-ucl-mix",
+  "date": "2026-12-08",
+  "kind": "mix",
+  "scope": "ucl",
+  "legs": [
+   {
+    "match_id": 575420,
+    "kickoff_utc": "2026-12-08T20:00:00Z",
+    "competition": "UEFA Champions League",
+    "home": "Manchester United FC",
+    "away": "RB Leipzig",
+    "home_s": "Man United",
+    "away_s": "RB Leipzig",
+    "market": "over15",
+    "pick": "over15",
+    "p": 94.31922383011732,
+    "ai": true,
+    "base": 84.0
+   },
+   {
+    "match_id": 575414,
+    "kickoff_utc": "2026-12-08T17:45:00Z",
+    "competition": "UEFA Champions League",
+    "home": "Viking FK",
+    "away": "Feyenoord Rotterdam",
+    "home_s": "Viking",
+    "away_s": "Feyenoord",
+    "market": "over15",
+    "pick": "over15",
+    "p": 90.80409354242501,
+    "ai": true,
+    "base": 84.0
+   },
+   {
+    "match_id": 575418,
+    "kickoff_utc": "2026-12-08T20:00:00Z",
+    "competition": "UEFA Champions League",
+    "home": "SSC Napoli",
+    "away": "Club Brugge KV",
+    "home_s": "Napoli",
+    "away_s": "Club Brugge",
+    "market": "over15",
+    "pick": "over15",
+    "p": 89.9477691476621,
+    "ai": true,
+    "base": 84.0
+   },
+   {
+    "match_id": 575419,
+    "kickoff_utc": "2026-12-08T20:00:00Z",
+    "competition": "UEFA Champions League",
+    "home": "AS Roma",
+    "away": "Sporting Clube de Portugal",
+    "home_s": "Roma",
+    "away_s": "Sporting CP",
+    "market": "over15",
+    "pick": "over15",
+    "p": 89.41826796700904,
+    "ai": true,
+    "base": 84.0
+   },
+   {
+    "match_id": 575417,
+    "kickoff_utc": "2026-12-08T20:00:00Z",
+    "competition": "UEFA Champions League",
+    "home": "FC Bayern München",
+    "away": "SK Slavia Praha",
+    "home_s": "Bayern",
+    "away_s": "Slavia Praha",
+    "market": "1x2",
+    "pick": "home",
+    "p": 88.0,
+    "ai": false
+   }
+  ],
+  "notes": {
+   "575420": {
+    "home_rank": "#19 (7 poin, selisih gol 0)",
+    "away_rank": "#23 (6 poin, selisih gol -4)",
+    "home_form": [
+     "Liverpool 4-0 Man United",
+     "Sporting CP 2-2 Man United",
+     "Man United 0-4 Brentford",
+     "Newcastle 2-1 Man United",
+     "Man United 3-1 Coventry City"
+    ],
+    "away_form": [
+     "RB Leipzig 5-2 Augsburg",
+     "Union Berlin 1-5 RB Leipzig",
+     "RB Leipzig 3-1 RC Lens",
+     "Freiburg 2-2 RB Leipzig",
+     "RB Leipzig 1-3 Mainz"
+    ],
+    "p": [
+     37,
+     23,
+     40
+    ],
+    "e": [
+     35.4,
+     27.8,
+     36.8
+    ],
+    "s": [
+     37.3,
+     23.5,
+     39.2
+    ],
+    "x": [
+     39.2,
+     19.2,
+     41.6
+    ],
+    "gb": [
+     84.0,
+     67.5,
+     49.9,
+     58.3
+    ],
+    "goals": {
+     "lam_h": 2.3,
+     "lam_a": 2.3,
+     "o15": 94.3,
+     "o25": 83.6,
+     "o35": 67.2,
+     "btts": 80.8
+    },
+    "top": [
+     [
+      "2-2",
+      7.0
+     ],
+     [
+      "1-2",
+      6.2
+     ],
+     [
+      "2-1",
+      6.1
+     ]
+    ]
+   },
+   "575414": {
+    "home_rank": "#27 (4 poin, selisih gol -3)",
+    "away_rank": "#32 (3 poin, selisih gol -8)",
+    "home_form": [
+     "Stuttgart 3-1 Viking",
+     "Viking 3-3 Bayern",
+     "Aston Villa 3-1 Viking",
+     "Viking 4-1 Sabah FK",
+     "Atleti 2-0 Viking"
+    ],
+    "away_form": [
+     "Heerenveen 5-3 Feyenoord",
+     "Feyenoord 2-3 Excelsior",
+     "Feyenoord 0-1 Porto",
+     "Feyenoord 1-1 Ajax",
+     "Willem II 1-0 Feyenoord"
+    ],
+    "p": [
+     36,
+     24,
+     40
+    ],
+    "e": [
+     37.0,
+     27.7,
+     35.3
+    ],
+    "s": [
+     35.8,
+     24.1,
+     40.1
+    ],
+    "x": [
+     34.5,
+     20.5,
+     45.0
+    ],
+    "gb": [
+     84.0,
+     67.5,
+     49.9,
+     58.3
+    ],
+    "goals": {
+     "lam_h": 1.9,
+     "lam_a": 2.1,
+     "o15": 90.8,
+     "o25": 76.1,
+     "o35": 56.6,
+     "btts": 74.5
+    },
+    "top": [
+     [
+      "1-2",
+      7.8
+     ],
+     [
+      "1-1",
+      7.3
+     ],
+     [
+      "2-2",
+      7.3
+     ]
+    ]
+   },
+   "575418": {
+    "home_rank": "#28 (4 poin, selisih gol -5)",
+    "away_rank": "#13 (9 poin, selisih gol 1)",
+    "home_form": [
+     "Napoli 1-1 Lazio",
+     "Napoli 1-0 Torino",
+     "Man City 2-2 Napoli",
+     "Sassuolo 0-0 Napoli",
+     "Napoli 0-1 Lecce"
+    ],
+    "away_form": [
+     "Club Brugge 2-3 Aston Villa",
+     "Inter 3-4 Club Brugge",
+     "Club Brugge 3-0 RC Lens",
+     "PSV 1-2 Club Brugge",
+     "Club Brugge 0-3 Liverpool"
+    ],
+    "p": [
+     53,
+     22,
+     25
+    ],
+    "e": [
+     49.1,
+     24.1,
+     26.8
+    ],
+    "s": [
+     53.3,
+     21.6,
+     25.0
+    ],
+    "x": [
+     57.5,
+     19.2,
+     23.2
+    ],
+    "gb": [
+     84.0,
+     67.5,
+     49.9,
+     58.3
+    ],
+    "goals": {
+     "lam_h": 2.4,
+     "lam_a": 1.5,
+     "o15": 89.9,
+     "o25": 74.4,
+     "o35": 54.3,
+     "btts": 70.4
+    },
+    "top": [
+     [
+      "2-1",
+      8.8
+     ],
+     [
+      "1-1",
+      7.3
+     ],
+     [
+      "3-1",
+      7.0
+     ]
+    ]
+   },
+   "575419": {
+    "home_rank": "#25 (5 poin, selisih gol 2)",
+    "away_rank": "#9 (10 poin, selisih gol 4)",
+    "home_form": [
+     "Roma 3-0 Sassuolo",
+     "Parma 1-5 Roma",
+     "PSG 2-2 Roma",
+     "Roma 4-0 Monza",
+     "Bologna 1-0 Roma"
+    ],
+    "away_form": [
+     "Shaktar 0-1 Sporting CP",
+     "Sporting CP 1-0 Moreirense",
+     "Sporting CP 2-2 Man United",
+     "Porto 2-0 Sporting CP",
+     "Sporting CP 3-2 Marítimo"
+    ],
+    "p": [
+     47,
+     23,
+     30
+    ],
+    "e": [
+     45.2,
+     25.3,
+     29.5
+    ],
+    "s": [
+     47.1,
+     23.0,
+     29.9
+    ],
+    "x": [
+     49.0,
+     20.7,
+     30.3
+    ],
+    "gb": [
+     84.0,
+     67.5,
+     49.9,
+     58.3
+    ],
+    "goals": {
+     "lam_h": 2.1,
+     "lam_a": 1.7,
+     "o15": 89.4,
+     "o25": 73.4,
+     "o35": 53.0,
+     "btts": 71.7
+    },
+    "top": [
+     [
+      "2-1",
+      8.5
+     ],
+     [
+      "1-1",
+      7.9
+     ],
+     [
+      "2-2",
+      7.1
+     ]
+    ]
+   },
+   "575417": {
+    "home_rank": "#15 (8 poin, selisih gol 6)",
+    "away_rank": "#35 (1 poin, selisih gol -5)",
+    "home_form": [
+     "Mainz 1-2 Bayern",
+     "Bayern 1-1 1. FC Köln",
+     "Lille 2-1 Bayern",
+     "HSV 0-0 Bayern",
+     "Bayern 1-0 SC Paderborn"
+    ],
+    "away_form": [
+     "Slavia Praha 2-3 RC Lens",
+     "Sabah FK 2-0 Slavia Praha",
+     "Fenerbahçe 2-2 Slavia Praha",
+     "Slavia Praha 1-2 Arsenal",
+     "Slavia Praha 0-1 Villarreal"
+    ],
+    "p": [
+     88,
+     8,
+     4
+    ],
+    "e": [
+     83.1,
+     11.4,
+     5.5
+    ],
+    "s": [
+     87.7,
+     8.4,
+     3.9
+    ],
+    "x": [
+     92.3,
+     5.3,
+     2.3
+    ],
+    "gb": [
+     84.0,
+     67.5,
+     49.9,
+     58.3
+    ],
+    "goals": {
+     "lam_h": 4.1,
+     "lam_a": 0.7,
+     "o15": 95.1,
+     "o25": 85.4,
+     "o35": 70.0,
+     "btts": 47.8
+    },
+    "top": [
+     [
+      "4-0",
+      10.1
+     ],
+     [
+      "3-0",
+      9.8
+     ],
+     [
+      "5-0",
+      8.3
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.6062,
+  "tg_msg_id": 784,
+  "outcome": "",
+  "legs_hit": ""
  }
 ]
