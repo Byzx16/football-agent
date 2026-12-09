@@ -11746,8 +11746,22 @@
   },
   "p_comb": 0.6215,
   "tg_msg_id": 813,
-  "outcome": "",
-  "legs_hit": ""
+  "outcome": "win",
+  "legs_hit": "3/3",
+  "leg_results": {
+   "575290": {
+    "score": "1-1",
+    "hit": true
+   },
+   "575317": {
+    "score": "2-2",
+    "hit": true
+   },
+   "575423": {
+    "score": "0-3",
+    "hit": true
+   }
+  }
  },
  {
   "id": "2026-12-09-ucl-mix",
@@ -12155,7 +12169,29 @@
   },
   "p_comb": 0.2274,
   "tg_msg_id": 813,
-  "outcome": "",
-  "legs_hit": ""
+  "outcome": "lose",
+  "legs_hit": "4/5",
+  "leg_results": {
+   "575317": {
+    "score": "2-2",
+    "hit": true
+   },
+   "575423": {
+    "score": "0-3",
+    "hit": true
+   },
+   "575315": {
+    "score": "4-0",
+    "hit": true
+   },
+   "575286": {
+    "score": "2-1",
+    "hit": true
+   },
+   "575422": {
+    "score": "0-0",
+    "hit": false
+   }
+  }
  }
 ]
