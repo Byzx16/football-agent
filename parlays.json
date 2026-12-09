@@ -11494,5 +11494,668 @@
     "hit": false
    }
   }
+ },
+ {
+  "id": "2026-12-09-ucl-aman",
+  "date": "2026-12-09",
+  "kind": "aman",
+  "scope": "ucl",
+  "legs": [
+   {
+    "match_id": 575290,
+    "kickoff_utc": "2026-12-09T20:00:00Z",
+    "competition": "UEFA Champions League",
+    "home": "PSV",
+    "away": "Club Atlético de Madrid",
+    "home_s": "PSV",
+    "away_s": "Atleti",
+    "market": "over15",
+    "pick": "over15",
+    "p": 92.09463430445291,
+    "ai": true,
+    "base": 84.2
+   },
+   {
+    "match_id": 575317,
+    "kickoff_utc": "2026-12-09T20:00:00Z",
+    "competition": "UEFA Champions League",
+    "home": "LASK Linz",
+    "away": "Fenerbahçe SK",
+    "home_s": "LASK",
+    "away_s": "Fenerbahçe",
+    "market": "over15",
+    "pick": "over15",
+    "p": 90.106266589664,
+    "ai": true,
+    "base": 84.2
+   },
+   {
+    "match_id": 575423,
+    "kickoff_utc": "2026-12-09T17:45:00Z",
+    "competition": "UEFA Champions League",
+    "home": "ŠK Slovan Bratislava",
+    "away": "FK Shakhtar Donetsk",
+    "home_s": "Sl. Bratislava",
+    "away_s": "Shaktar",
+    "market": "under35",
+    "pick": "under35",
+    "p": 74.89073174601197,
+    "ai": true,
+    "base": 50.4
+   }
+  ],
+  "notes": {
+   "575290": {
+    "home_rank": "#31 (4 poin, selisih gol -5)",
+    "away_rank": "#20 (7 poin, selisih gol 1)",
+    "home_form": [
+     "Cambuur 2-5 PSV",
+     "NEC 1-4 PSV",
+     "Real Madrid 5-1 PSV",
+     "PSV 4-0 Go Ahead",
+     "AZ 1-2 PSV"
+    ],
+    "away_form": [
+     "Getafe 0-3 Atleti",
+     "Atleti 2-0 Viking",
+     "Elche 2-3 Atleti",
+     "Barça 2-1 Atleti",
+     "Atleti 5-6 Real Betis"
+    ],
+    "p": [
+     59,
+     20,
+     21
+    ],
+    "e": [
+     55.2,
+     22.1,
+     22.7
+    ],
+    "s": [
+     58.7,
+     19.8,
+     21.5
+    ],
+    "x": [
+     62.1,
+     17.6,
+     20.3
+    ],
+    "gb": [
+     84.2,
+     67.4,
+     49.6,
+     59.7
+    ],
+    "goals": {
+     "lam_h": 2.7,
+     "lam_a": 1.5,
+     "o15": 92.1,
+     "o25": 78.8,
+     "o35": 60.1,
+     "btts": 72.6
+    },
+    "top": [
+     [
+      "2-1",
+      8.2
+     ],
+     [
+      "3-1",
+      7.3
+     ],
+     [
+      "2-2",
+      6.2
+     ]
+    ]
+   },
+   "575317": {
+    "home_rank": "#26 (6 poin, selisih gol 0)",
+    "away_rank": "#18 (8 poin, selisih gol -4)",
+    "home_form": [
+     "PAE AEK 1-0 LASK",
+     "LASK 3-6 Liverpool",
+     "Sporting CP 2-3 LASK",
+     "LASK 4-0 Sl. Bratislava",
+     "Bodø/Glimt 1-0 LASK"
+    ],
+    "away_form": [
+     "Fenerbahçe 1-1 Roma",
+     "Aston Villa 6-0 Fenerbahçe",
+     "Fenerbahçe 2-2 Slavia Praha",
+     "Fenerbahçe 3-2 Liverpool",
+     "Shaktar 0-1 Fenerbahçe"
+    ],
+    "p": [
+     53,
+     22,
+     25
+    ],
+    "e": [
+     45.5,
+     25.2,
+     29.3
+    ],
+    "s": [
+     53.4,
+     21.8,
+     24.8
+    ],
+    "x": [
+     61.4,
+     18.4,
+     20.3
+    ],
+    "gb": [
+     84.2,
+     67.4,
+     49.6,
+     59.7
+    ],
+    "goals": {
+     "lam_h": 2.5,
+     "lam_a": 1.4,
+     "o15": 90.1,
+     "o25": 74.7,
+     "o35": 54.7,
+     "btts": 69.3
+    },
+    "top": [
+     [
+      "2-1",
+      8.8
+     ],
+     [
+      "3-1",
+      7.4
+     ],
+     [
+      "1-1",
+      7.1
+     ]
+    ]
+   },
+   "575423": {
+    "home_rank": "#36 (0 poin, selisih gol -18)",
+    "away_rank": "#28 (4 poin, selisih gol -1)",
+    "home_form": [
+     "PSG 6-1 Sl. Bratislava",
+     "Sl. Bratislava 0-3 Stuttgart",
+     "Roma 4-0 Sl. Bratislava",
+     "LASK 4-0 Sl. Bratislava",
+     "Sl. Bratislava 0-2 Real Betis"
+    ],
+    "away_form": [
+     "PSV 1-1 Shaktar",
+     "Shaktar 3-1 PAE AEK",
+     "Inter 1-0 Shaktar",
+     "Shaktar 0-1 Sporting CP",
+     "Shaktar 0-1 Fenerbahçe"
+    ],
+    "p": [
+     28,
+     26,
+     46
+    ],
+    "e": [
+     37.9,
+     27.5,
+     34.7
+    ],
+    "s": [
+     28.4,
+     25.8,
+     45.9
+    ],
+    "x": [
+     18.9,
+     24.1,
+     57.1
+    ],
+    "gb": [
+     84.2,
+     67.4,
+     49.6,
+     59.7
+    ],
+    "goals": {
+     "lam_h": 0.9,
+     "lam_a": 1.7,
+     "o15": 72.1,
+     "o25": 46.7,
+     "o35": 25.1,
+     "btts": 46.8
+    },
+    "top": [
+     [
+      "0-1",
+      13.3
+     ],
+     [
+      "1-1",
+      11.4
+     ],
+     [
+      "0-2",
+      11.2
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.6215,
+  "tg_msg_id": 813,
+  "outcome": "",
+  "legs_hit": ""
+ },
+ {
+  "id": "2026-12-09-ucl-mix",
+  "date": "2026-12-09",
+  "kind": "mix",
+  "scope": "ucl",
+  "legs": [
+   {
+    "match_id": 575317,
+    "kickoff_utc": "2026-12-09T20:00:00Z",
+    "competition": "UEFA Champions League",
+    "home": "LASK Linz",
+    "away": "Fenerbahçe SK",
+    "home_s": "LASK",
+    "away_s": "Fenerbahçe",
+    "market": "over15",
+    "pick": "over15",
+    "p": 90.106266589664,
+    "ai": true,
+    "base": 84.2
+   },
+   {
+    "match_id": 575423,
+    "kickoff_utc": "2026-12-09T17:45:00Z",
+    "competition": "UEFA Champions League",
+    "home": "ŠK Slovan Bratislava",
+    "away": "FK Shakhtar Donetsk",
+    "home_s": "Sl. Bratislava",
+    "away_s": "Shaktar",
+    "market": "under35",
+    "pick": "under35",
+    "p": 74.89073174601197,
+    "ai": true,
+    "base": 50.4
+   },
+   {
+    "match_id": 575315,
+    "kickoff_utc": "2026-12-09T20:00:00Z",
+    "competition": "UEFA Champions League",
+    "home": "Racing Club de Lens",
+    "away": "FK Bodø/Glimt",
+    "home_s": "RC Lens",
+    "away_s": "Bodø/Glimt",
+    "market": "over25",
+    "pick": "over25",
+    "p": 72.9425230610794,
+    "ai": true,
+    "base": 67.4
+   },
+   {
+    "match_id": 575286,
+    "kickoff_utc": "2026-12-09T20:00:00Z",
+    "competition": "UEFA Champions League",
+    "home": "Borussia Dortmund",
+    "away": "FC Internazionale Milano",
+    "home_s": "Dortmund",
+    "away_s": "Inter",
+    "market": "btts",
+    "pick": "btts",
+    "p": 68.54962841622684,
+    "ai": true,
+    "base": 59.7
+   },
+   {
+    "match_id": 575422,
+    "kickoff_utc": "2026-12-09T17:45:00Z",
+    "competition": "UEFA Champions League",
+    "home": "Real Betis Balompié",
+    "away": "Como 1907",
+    "home_s": "Real Betis",
+    "away_s": "Como 1907",
+    "market": "btts",
+    "pick": "btts",
+    "p": 67.38315541321326,
+    "ai": true,
+    "base": 59.7
+   }
+  ],
+  "notes": {
+   "575317": {
+    "home_rank": "#26 (6 poin, selisih gol 0)",
+    "away_rank": "#18 (8 poin, selisih gol -4)",
+    "home_form": [
+     "PAE AEK 1-0 LASK",
+     "LASK 3-6 Liverpool",
+     "Sporting CP 2-3 LASK",
+     "LASK 4-0 Sl. Bratislava",
+     "Bodø/Glimt 1-0 LASK"
+    ],
+    "away_form": [
+     "Fenerbahçe 1-1 Roma",
+     "Aston Villa 6-0 Fenerbahçe",
+     "Fenerbahçe 2-2 Slavia Praha",
+     "Fenerbahçe 3-2 Liverpool",
+     "Shaktar 0-1 Fenerbahçe"
+    ],
+    "p": [
+     53,
+     22,
+     25
+    ],
+    "e": [
+     45.5,
+     25.2,
+     29.3
+    ],
+    "s": [
+     53.4,
+     21.8,
+     24.8
+    ],
+    "x": [
+     61.4,
+     18.4,
+     20.3
+    ],
+    "gb": [
+     84.2,
+     67.4,
+     49.6,
+     59.7
+    ],
+    "goals": {
+     "lam_h": 2.5,
+     "lam_a": 1.4,
+     "o15": 90.1,
+     "o25": 74.7,
+     "o35": 54.7,
+     "btts": 69.3
+    },
+    "top": [
+     [
+      "2-1",
+      8.8
+     ],
+     [
+      "3-1",
+      7.4
+     ],
+     [
+      "1-1",
+      7.1
+     ]
+    ]
+   },
+   "575423": {
+    "home_rank": "#36 (0 poin, selisih gol -18)",
+    "away_rank": "#28 (4 poin, selisih gol -1)",
+    "home_form": [
+     "PSG 6-1 Sl. Bratislava",
+     "Sl. Bratislava 0-3 Stuttgart",
+     "Roma 4-0 Sl. Bratislava",
+     "LASK 4-0 Sl. Bratislava",
+     "Sl. Bratislava 0-2 Real Betis"
+    ],
+    "away_form": [
+     "PSV 1-1 Shaktar",
+     "Shaktar 3-1 PAE AEK",
+     "Inter 1-0 Shaktar",
+     "Shaktar 0-1 Sporting CP",
+     "Shaktar 0-1 Fenerbahçe"
+    ],
+    "p": [
+     28,
+     26,
+     46
+    ],
+    "e": [
+     37.9,
+     27.5,
+     34.7
+    ],
+    "s": [
+     28.4,
+     25.8,
+     45.9
+    ],
+    "x": [
+     18.9,
+     24.1,
+     57.1
+    ],
+    "gb": [
+     84.2,
+     67.4,
+     49.6,
+     59.7
+    ],
+    "goals": {
+     "lam_h": 0.9,
+     "lam_a": 1.7,
+     "o15": 72.1,
+     "o25": 46.7,
+     "o35": 25.1,
+     "btts": 46.8
+    },
+    "top": [
+     [
+      "0-1",
+      13.3
+     ],
+     [
+      "1-1",
+      11.4
+     ],
+     [
+      "0-2",
+      11.2
+     ]
+    ]
+   },
+   "575315": {
+    "home_rank": "#35 (3 poin, selisih gol -14)",
+    "away_rank": "#24 (7 poin, selisih gol -4)",
+    "home_form": [
+     "RC Lens 1-2 Marseille",
+     "RC Lens 1-1 Toulouse",
+     "RB Leipzig 3-1 RC Lens",
+     "Angers SCO 2-5 RC Lens",
+     "RC Lens 0-1 Le Havre"
+    ],
+    "away_form": [
+     "Bayern 5-0 Bodø/Glimt",
+     "Bodø/Glimt 1-0 Dortmund",
+     "Napoli 4-3 Bodø/Glimt",
+     "Bodø/Glimt 0-0 Lille",
+     "Bodø/Glimt 1-0 LASK"
+    ],
+    "p": [
+     50,
+     23,
+     27
+    ],
+    "e": [
+     41.7,
+     26.3,
+     31.9
+    ],
+    "s": [
+     50.7,
+     22.7,
+     26.7
+    ],
+    "x": [
+     59.6,
+     19.0,
+     21.4
+    ],
+    "gb": [
+     84.2,
+     67.4,
+     49.6,
+     59.7
+    ],
+    "goals": {
+     "lam_h": 2.4,
+     "lam_a": 1.4,
+     "o15": 89.2,
+     "o25": 72.9,
+     "o35": 52.4,
+     "btts": 68.4
+    },
+    "top": [
+     [
+      "2-1",
+      9.0
+     ],
+     [
+      "1-1",
+      7.6
+     ],
+     [
+      "3-1",
+      7.2
+     ]
+    ]
+   },
+   "575286": {
+    "home_rank": "#11 (10 poin, selisih gol 2)",
+    "away_rank": "#13 (9 poin, selisih gol 4)",
+    "home_form": [
+     "Dortmund 2-1 Elversberg",
+     "M'gladbach 0-1 Dortmund",
+     "Arsenal 1-1 Dortmund",
+     "Dortmund 1-2 Leverkusen",
+     "Schalke 0-1 Dortmund"
+    ],
+    "away_form": [
+     "Inter 2-0 Como 1907",
+     "Atalanta 4-4 Inter",
+     "Inter 2-0 Stuttgart",
+     "Inter 4-0 Genoa",
+     "Frosinone 4-4 Inter"
+    ],
+    "p": [
+     41,
+     25,
+     34
+    ],
+    "e": [
+     39.2,
+     27.1,
+     33.7
+    ],
+    "s": [
+     41.4,
+     24.5,
+     34.1
+    ],
+    "x": [
+     43.5,
+     22.0,
+     34.4
+    ],
+    "gb": [
+     84.2,
+     67.4,
+     49.6,
+     59.7
+    ],
+    "goals": {
+     "lam_h": 1.9,
+     "lam_a": 1.7,
+     "o15": 86.8,
+     "o25": 68.6,
+     "o35": 47.1,
+     "btts": 68.5
+    },
+    "top": [
+     [
+      "1-1",
+      9.1
+     ],
+     [
+      "2-1",
+      8.5
+     ],
+     [
+      "1-2",
+      7.5
+     ]
+    ]
+   },
+   "575422": {
+    "home_rank": "#6 (12 poin, selisih gol 4)",
+    "away_rank": "#4 (12 poin, selisih gol 14)",
+    "home_form": [
+     "Elche 0-2 Real Betis",
+     "Sevilla FC 1-1 Real Betis",
+     "Sl. Bratislava 0-2 Real Betis",
+     "Real Betis 0-1 Rayo Vallecano",
+     "Atleti 5-6 Real Betis"
+    ],
+    "away_form": [
+     "Inter 2-0 Como 1907",
+     "Como 1907 2-0 Cagliari",
+     "Como 1907 1-0 PAE AEK",
+     "Como 1907 3-0 Juventus",
+     "Monza 2-0 Como 1907"
+    ],
+    "e": [
+     38.8,
+     27.2,
+     34.0
+    ],
+    "s": [
+     35.2,
+     24.6,
+     40.3
+    ],
+    "x": [
+     31.5,
+     22.0,
+     46.5
+    ],
+    "gb": [
+     84.2,
+     67.4,
+     49.6,
+     59.7
+    ],
+    "goals": {
+     "lam_h": 1.6,
+     "lam_a": 1.9,
+     "o15": 86.2,
+     "o25": 67.5,
+     "o35": 45.9,
+     "btts": 67.4
+    },
+    "top": [
+     [
+      "1-1",
+      9.2
+     ],
+     [
+      "1-2",
+      8.9
+     ],
+     [
+      "2-1",
+      7.2
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.2274,
+  "tg_msg_id": 813,
+  "outcome": "",
+  "legs_hit": ""
  }
 ]
