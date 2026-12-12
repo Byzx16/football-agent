@@ -12790,8 +12790,22 @@
   },
   "p_comb": 0.7061,
   "tg_msg_id": 858,
-  "outcome": "",
-  "legs_hit": ""
+  "outcome": "win",
+  "legs_hit": "3/3",
+  "leg_results": {
+   "564779": {
+    "score": "0-6",
+    "hit": true
+   },
+   "564785": {
+    "score": "1-1",
+    "hit": true
+   },
+   "560689": {
+    "score": "3-3",
+    "hit": true
+   }
+  }
  },
  {
   "id": "2026-12-12-mix",
