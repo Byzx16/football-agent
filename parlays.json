@@ -13238,5 +13238,675 @@
     "hit": true
    }
   }
+ },
+ {
+  "id": "2026-12-13-aman",
+  "date": "2026-12-13",
+  "kind": "aman",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 565891,
+    "kickoff_utc": "2026-12-13T16:30:00Z",
+    "competition": "Bundesliga",
+    "home": "TSG 1899 Hoffenheim",
+    "away": "FC Bayern München",
+    "home_s": "Hoffenheim",
+    "away_s": "Bayern",
+    "market": "over15",
+    "pick": "over15",
+    "p": 90.05353770056695,
+    "ai": true,
+    "base": 82.4
+   },
+   {
+    "match_id": 559600,
+    "kickoff_utc": "2026-12-13T16:15:00Z",
+    "competition": "Ligue 1",
+    "home": "Stade Rennais FC 1901",
+    "away": "AS Monaco FC",
+    "home_s": "Stade Rennais",
+    "away_s": "Monaco",
+    "market": "over15",
+    "pick": "over15",
+    "p": 87.38150668956109,
+    "ai": true,
+    "base": 75.5
+   },
+   {
+    "match_id": 558495,
+    "kickoff_utc": "2026-12-13T14:00:00Z",
+    "competition": "Serie A",
+    "home": "FC Internazionale Milano",
+    "away": "Torino FC",
+    "home_s": "Inter",
+    "away_s": "Torino",
+    "market": "over15",
+    "pick": "over15",
+    "p": 87.19935945816461,
+    "ai": true,
+    "base": 75.1
+   }
+  ],
+  "notes": {
+   "565891": {
+    "home_rank": "#15 (13 poin, selisih gol -6)",
+    "away_rank": "#2 (26 poin, selisih gol 21)",
+    "home_form": [
+     "Bremen 2-0 Hoffenheim",
+     "Hoffenheim 2-1 Schalke",
+     "Frankfurt 1-0 Hoffenheim",
+     "Hoffenheim 0-4 Augsburg",
+     "Freiburg 1-1 Hoffenheim"
+    ],
+    "away_form": [
+     "Bayern 1-1 1. FC Köln",
+     "Lille 2-1 Bayern",
+     "HSV 0-0 Bayern",
+     "Bayern 1-0 SC Paderborn",
+     "Bayern 3-5 Slavia Praha"
+    ],
+    "p": [
+     18,
+     20,
+     62
+    ],
+    "g": [
+     15,
+     20,
+     65
+    ],
+    "summary": "FC Bayern München diunggulkan untuk meraih kemenangan tandang atas TSG 1899 Hoffenheim berkat keunggulan kualitas dan posisi klasemen yang jauh lebih baik. Namun, inkonsistensi kedua tim akhir-akhir ini serta absennya data cedera terkini menjadi faktor risiko dalam pertandingan ini.",
+    "factors": [
+     "Bayern München memiliki kualitas skuad yang jauh superior dibandingkan Hoffenheim yang berada di papan bawah.",
+     "Hoffenheim tampil inkonsisten dalam 5 laga terakhir dengan catatan produktivitas gol yang rendah.",
+     "Secara historis dan kualitas, Bayern tetap diunggulkan meski performa terakhir mereka sedikit fluktuatif."
+    ],
+    "risks": [
+     "Informasi cedera pemain terkini dan susunan pemain resmi belum diketahui.",
+     "Performa Bayern dalam beberapa laga terakhir menunjukkan sedikit penurunan ketajaman.",
+     "Faktor kandang bisa memberikan motivasi ekstra bagi Hoffenheim untuk keluar dari zona bawah."
+    ],
+    "e": [
+     20.6,
+     21.1,
+     58.3
+    ],
+    "s": [
+     20.7,
+     19.8,
+     59.6
+    ],
+    "x": [
+     20.7,
+     18.5,
+     60.8
+    ],
+    "gb": [
+     82.4,
+     66.5,
+     46.6,
+     61.6
+    ],
+    "goals": {
+     "lam_h": 1.4,
+     "lam_a": 2.5,
+     "o15": 90.1,
+     "o25": 74.6,
+     "o35": 54.6,
+     "btts": 69.4
+    },
+    "top": [
+     [
+      "1-2",
+      8.8
+     ],
+     [
+      "1-3",
+      7.3
+     ],
+     [
+      "1-1",
+      7.1
+     ]
+    ]
+   },
+   "559600": {
+    "home_rank": "#10 (20 poin, selisih gol 0)",
+    "away_rank": "#5 (23 poin, selisih gol 5)",
+    "home_form": [
+     "Nice 5-2 Stade Rennais",
+     "Stade Rennais 1-2 Lille",
+     "Lorient 1-1 Stade Rennais",
+     "Toulouse 3-2 Stade Rennais",
+     "Stade Rennais 4-3 Brest"
+    ],
+    "away_form": [
+     "Paris FC 3-1 Monaco",
+     "Le Mans 1-1 Monaco",
+     "Monaco 1-1 Auxerre",
+     "Olympique Lyon 1-3 Monaco",
+     "Monaco 2-1 Angers SCO"
+    ],
+    "e": [
+     43.1,
+     25.9,
+     31.0
+    ],
+    "s": [
+     44.6,
+     23.8,
+     31.6
+    ],
+    "x": [
+     46.2,
+     21.6,
+     32.2
+    ],
+    "gb": [
+     75.5,
+     52.8,
+     32.7,
+     53.9
+    ],
+    "goals": {
+     "lam_h": 2.0,
+     "lam_a": 1.6,
+     "o15": 87.4,
+     "o25": 69.6,
+     "o35": 48.4,
+     "btts": 69.1
+    },
+    "top": [
+     [
+      "1-1",
+      8.8
+     ],
+     [
+      "2-1",
+      8.7
+     ],
+     [
+      "1-2",
+      7.1
+     ]
+    ]
+   },
+   "558495": {
+    "home_rank": "#3 (33 poin, selisih gol 19)",
+    "away_rank": "#13 (15 poin, selisih gol -4)",
+    "home_form": [
+     "Atalanta 4-4 Inter",
+     "Inter 2-0 Stuttgart",
+     "Inter 4-0 Genoa",
+     "Frosinone 4-4 Inter",
+     "Dortmund 2-1 Inter"
+    ],
+    "away_form": [
+     "Frosinone 2-0 Torino",
+     "Torino 1-1 Lecce",
+     "Napoli 1-0 Torino",
+     "Torino 1-2 Lazio",
+     "Genoa 2-2 Torino"
+    ],
+    "p": [
+     73,
+     17,
+     10
+    ],
+    "g": [
+     70,
+     20,
+     10
+    ],
+    "summary": "Inter Milan sangat diunggulkan untuk meraih tiga poin di kandang atas Torino yang sedang dalam tren negatif. Perbedaan kualitas skuad dan posisi klasemen menjadi penentu utama dalam laga ini.",
+    "factors": [
+     "Inter Milan berada di posisi ke-3 klasemen dengan performa superior dibandingkan Torino yang berada di peringkat ke-13.",
+     "Inter memiliki produktivitas gol yang tinggi meski lini belakang kadang rapuh (skor imbang 4-4 di beberapa laga terakhir).",
+     "Torino kesulitan meraih kemenangan dalam 5 laga terakhir mereka di berbagai ajang."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain resmi terbaru belum diketahui.",
+     "Jadwal padat Inter di kompetisi Eropa dapat memengaruhi kebugaran skuad.",
+     "Hasil imbang dengan skor tinggi seperti laga Inter sebelumnya menunjukkan potensi kejutan."
+    ],
+    "e": [
+     76.9,
+     14.2,
+     9.0
+    ],
+    "s": [
+     74.9,
+     14.9,
+     10.2
+    ],
+    "x": [
+     73.0,
+     15.6,
+     11.4
+    ],
+    "gb": [
+     75.1,
+     51.8,
+     26.6,
+     48.8
+    ],
+    "goals": {
+     "lam_h": 2.6,
+     "lam_a": 1.0,
+     "o15": 87.2,
+     "o25": 69.3,
+     "o35": 48.0,
+     "btts": 57.0
+    },
+    "top": [
+     [
+      "2-0",
+      9.6
+     ],
+     [
+      "2-1",
+      9.2
+     ],
+     [
+      "3-0",
+      8.4
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.6862,
+  "tg_msg_id": 911,
+  "outcome": "",
+  "legs_hit": ""
+ },
+ {
+  "id": "2026-12-13-mix",
+  "date": "2026-12-13",
+  "kind": "mix",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 559600,
+    "kickoff_utc": "2026-12-13T16:15:00Z",
+    "competition": "Ligue 1",
+    "home": "Stade Rennais FC 1901",
+    "away": "AS Monaco FC",
+    "home_s": "Stade Rennais",
+    "away_s": "Monaco",
+    "market": "over15",
+    "pick": "over15",
+    "p": 87.38150668956109,
+    "ai": true,
+    "base": 75.5
+   },
+   {
+    "match_id": 560683,
+    "kickoff_utc": "2026-12-13T19:00:00Z",
+    "competition": "Premier League",
+    "home": "Crystal Palace FC",
+    "away": "Manchester United FC",
+    "home_s": "Crystal Palace",
+    "away_s": "Man United",
+    "market": "over15",
+    "pick": "over15",
+    "p": 83.89005834530833,
+    "ai": true,
+    "base": 78.7
+   },
+   {
+    "match_id": 560682,
+    "kickoff_utc": "2026-12-13T14:00:00Z",
+    "competition": "Premier League",
+    "home": "Sunderland AFC",
+    "away": "Nottingham Forest FC",
+    "home_s": "Sunderland",
+    "away_s": "Nottingham",
+    "market": "under35",
+    "pick": "under35",
+    "p": 83.85628907399686,
+    "ai": true,
+    "base": 70.4
+   },
+   {
+    "match_id": 559601,
+    "kickoff_utc": "2026-12-13T14:00:00Z",
+    "competition": "Ligue 1",
+    "home": "FC Lorient",
+    "away": "Lille OSC",
+    "home_s": "Lorient",
+    "away_s": "Lille",
+    "market": "under35",
+    "pick": "under35",
+    "p": 83.73896232689316,
+    "ai": true,
+    "base": 67.3
+   },
+   {
+    "match_id": 558493,
+    "kickoff_utc": "2026-12-13T17:00:00Z",
+    "competition": "Serie A",
+    "home": "Parma Calcio 1913",
+    "away": "ACF Fiorentina",
+    "home_s": "Parma",
+    "away_s": "Fiorentina",
+    "market": "under35",
+    "pick": "under35",
+    "p": 79.76912141670002,
+    "ai": true,
+    "base": 73.4
+   }
+  ],
+  "notes": {
+   "559600": {
+    "home_rank": "#10 (20 poin, selisih gol 0)",
+    "away_rank": "#5 (23 poin, selisih gol 5)",
+    "home_form": [
+     "Nice 5-2 Stade Rennais",
+     "Stade Rennais 1-2 Lille",
+     "Lorient 1-1 Stade Rennais",
+     "Toulouse 3-2 Stade Rennais",
+     "Stade Rennais 4-3 Brest"
+    ],
+    "away_form": [
+     "Paris FC 3-1 Monaco",
+     "Le Mans 1-1 Monaco",
+     "Monaco 1-1 Auxerre",
+     "Olympique Lyon 1-3 Monaco",
+     "Monaco 2-1 Angers SCO"
+    ],
+    "e": [
+     43.1,
+     25.9,
+     31.0
+    ],
+    "s": [
+     44.6,
+     23.8,
+     31.6
+    ],
+    "x": [
+     46.2,
+     21.6,
+     32.2
+    ],
+    "gb": [
+     75.5,
+     52.8,
+     32.7,
+     53.9
+    ],
+    "goals": {
+     "lam_h": 2.0,
+     "lam_a": 1.6,
+     "o15": 87.4,
+     "o25": 69.6,
+     "o35": 48.4,
+     "btts": 69.1
+    },
+    "top": [
+     [
+      "1-1",
+      8.8
+     ],
+     [
+      "2-1",
+      8.7
+     ],
+     [
+      "1-2",
+      7.1
+     ]
+    ]
+   },
+   "560683": {
+    "home_rank": "#20 (8 poin, selisih gol -17)",
+    "away_rank": "#19 (11 poin, selisih gol -12)",
+    "home_form": [
+     "Crystal Palace 1-3 Liverpool",
+     "Coventry City 3-2 Crystal Palace",
+     "Crystal Palace 2-3 Hull City",
+     "Chelsea 2-1 Crystal Palace",
+     "Aston Villa 3-3 Crystal Palace"
+    ],
+    "away_form": [
+     "Sporting CP 2-2 Man United",
+     "Man United 0-4 Brentford",
+     "Newcastle 2-1 Man United",
+     "Man United 3-1 Coventry City",
+     "Man United 1-1 RB Leipzig"
+    ],
+    "e": [
+     31.8,
+     26.3,
+     42.0
+    ],
+    "s": [
+     33.2,
+     24.6,
+     42.2
+    ],
+    "x": [
+     34.5,
+     23.0,
+     42.5
+    ],
+    "gb": [
+     78.7,
+     52.2,
+     29.6,
+     53.7
+    ],
+    "goals": {
+     "lam_h": 1.5,
+     "lam_a": 1.7,
+     "o15": 83.9,
+     "o25": 63.6,
+     "o35": 41.5,
+     "btts": 64.8
+    },
+    "top": [
+     [
+      "1-1",
+      10.1
+     ],
+     [
+      "1-2",
+      8.7
+     ],
+     [
+      "2-1",
+      7.8
+     ]
+    ]
+   },
+   "560682": {
+    "home_rank": "#17 (12 poin, selisih gol -11)",
+    "away_rank": "#15 (14 poin, selisih gol -5)",
+    "home_form": [
+     "Sunderland 1-0 Chelsea",
+     "Aston Villa 0-0 Sunderland",
+     "Sunderland 0-2 Tottenham",
+     "Liverpool 2-1 Sunderland",
+     "Newcastle 0-1 Sunderland"
+    ],
+    "away_form": [
+     "Nottingham 3-1 Man City",
+     "Bournemouth 2-0 Nottingham",
+     "Nottingham 3-2 Chelsea",
+     "Hull City 1-1 Nottingham",
+     "Nottingham 0-0 Brighton Hove"
+    ],
+    "e": [
+     41.3,
+     26.5,
+     32.3
+    ],
+    "s": [
+     39.1,
+     28.2,
+     32.8
+    ],
+    "x": [
+     36.8,
+     29.9,
+     33.3
+    ],
+    "gb": [
+     78.7,
+     52.2,
+     29.6,
+     53.7
+    ],
+    "goals": {
+     "lam_h": 1.1,
+     "lam_a": 1.0,
+     "o15": 62.0,
+     "o25": 35.0,
+     "o35": 16.1,
+     "btts": 42.2
+    },
+    "top": [
+     [
+      "1-1",
+      13.5
+     ],
+     [
+      "1-0",
+      13.3
+     ],
+     [
+      "0-1",
+      12.4
+     ]
+    ]
+   },
+   "559601": {
+    "home_rank": "#11 (19 poin, selisih gol 1)",
+    "away_rank": "#6 (22 poin, selisih gol 5)",
+    "home_form": [
+     "Lorient 0-2 Brest",
+     "Le Havre 0-2 Lorient",
+     "Lorient 1-1 Stade Rennais",
+     "PSG 2-0 Lorient",
+     "Strasbourg 0-2 Lorient"
+    ],
+    "away_form": [
+     "Lille 0-1 Olympique Lyon",
+     "Lille 2-1 Bayern",
+     "Le Mans 2-1 Lille",
+     "Lille 1-1 Auxerre",
+     "Stuttgart 0-1 Lille"
+    ],
+    "e": [
+     41.5,
+     26.4,
+     32.1
+    ],
+    "s": [
+     38.9,
+     28.1,
+     33.0
+    ],
+    "x": [
+     36.3,
+     29.9,
+     33.8
+    ],
+    "gb": [
+     75.5,
+     52.8,
+     32.7,
+     53.9
+    ],
+    "goals": {
+     "lam_h": 1.1,
+     "lam_a": 1.0,
+     "o15": 62.2,
+     "o25": 35.2,
+     "o35": 16.3,
+     "btts": 42.4
+    },
+    "top": [
+     [
+      "1-1",
+      13.5
+     ],
+     [
+      "1-0",
+      13.1
+     ],
+     [
+      "0-1",
+      12.5
+     ]
+    ]
+   },
+   "558493": {
+    "home_rank": "#20 (8 poin, selisih gol -16)",
+    "away_rank": "#16 (12 poin, selisih gol -10)",
+    "home_form": [
+     "Atalanta 0-3 Parma",
+     "Parma 1-2 Bologna",
+     "Parma 1-5 Roma",
+     "Frosinone 3-0 Parma",
+     "Milan 1-0 Parma"
+    ],
+    "away_form": [
+     "Sassuolo 2-4 Fiorentina",
+     "Fiorentina 2-2 Juventus",
+     "Monza 3-0 Fiorentina",
+     "Udinese 1-0 Fiorentina",
+     "Fiorentina 3-1 Cagliari"
+    ],
+    "e": [
+     39.7,
+     26.9,
+     33.4
+    ],
+    "s": [
+     35.4,
+     27.5,
+     37.0
+    ],
+    "x": [
+     31.1,
+     28.1,
+     40.7
+    ],
+    "gb": [
+     75.1,
+     51.8,
+     26.6,
+     48.8
+    ],
+    "goals": {
+     "lam_h": 1.1,
+     "lam_a": 1.3,
+     "o15": 67.1,
+     "o25": 40.6,
+     "o35": 20.2,
+     "btts": 46.6
+    },
+    "top": [
+     [
+      "1-1",
+      13.2
+     ],
+     [
+      "0-1",
+      12.4
+     ],
+     [
+      "1-0",
+      10.5
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.4106,
+  "tg_msg_id": 911,
+  "outcome": "",
+  "legs_hit": ""
  }
 ]
