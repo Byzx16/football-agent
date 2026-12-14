@@ -13944,5 +13944,307 @@
     "hit": true
    }
   }
+ },
+ {
+  "id": "2026-12-14-aman",
+  "date": "2026-12-14",
+  "kind": "aman",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 558496,
+    "kickoff_utc": "2026-12-14T19:45:00Z",
+    "competition": "Serie A",
+    "home": "Juventus FC",
+    "away": "AC Monza",
+    "home_s": "Juventus",
+    "away_s": "Monza",
+    "market": "over15",
+    "pick": "over15",
+    "p": 85.25689130579708,
+    "ai": true,
+    "base": 75.1
+   },
+   {
+    "match_id": 564778,
+    "kickoff_utc": "2026-12-14T20:00:00Z",
+    "competition": "Primera Division",
+    "home": "RCD Espanyol de Barcelona",
+    "away": "RC Celta de Vigo",
+    "home_s": "Espanyol",
+    "away_s": "Celta",
+    "market": "under35",
+    "pick": "under35",
+    "p": 83.93187265277976,
+    "ai": true,
+    "base": 69.9
+   },
+   {
+    "match_id": 560684,
+    "kickoff_utc": "2026-12-14T20:00:00Z",
+    "competition": "Premier League",
+    "home": "Hull City AFC",
+    "away": "Tottenham Hotspur FC",
+    "home_s": "Hull City",
+    "away_s": "Tottenham",
+    "market": "under35",
+    "pick": "under35",
+    "p": 79.97350252031276,
+    "ai": true,
+    "base": 69.9
+   }
+  ],
+  "notes": {
+   "558496": {
+    "home_rank": "#7 (24 poin, selisih gol 8)",
+    "away_rank": "#14 (13 poin, selisih gol -7)",
+    "home_form": [
+     "Juventus 2-0 Napoli",
+     "Fiorentina 2-2 Juventus",
+     "Juventus 4-0 Venezia FC",
+     "Como 1907 3-0 Juventus",
+     "Juventus 4-0 Udinese"
+    ],
+    "away_form": [
+     "Bologna 2-1 Monza",
+     "Monza 0-1 Atalanta",
+     "Monza 3-0 Fiorentina",
+     "Roma 4-0 Monza",
+     "Monza 2-0 Como 1907"
+    ],
+    "p": [
+     64,
+     21,
+     15
+    ],
+    "g": [
+     65,
+     22,
+     13
+    ],
+    "summary": "Juventus FC diunggulkan untuk meraih kemenangan atas AC Monza berkat keunggulan posisi klasemen, performa kandang yang impresif, serta produktivitas gol yang solid. Monza harus tampil sangat disiplin jika ingin mencuri poin dari Turin di tengah inkonsistensi performa tandang mereka.",
+    "factors": [
+     "Juventus memiliki posisi klasemen yang jauh lebih baik (#7 berbanding #14) dan bertindak sebagai tuan rumah.",
+     "Performa kandang Juventus sangat meyakinkan dengan catatan kemenangan besar atas Venezia, Udinese, dan Napoli tanpa kebobolan.",
+     "AC Monza menunjukkan performa tandang yang tidak konsisten dan kerap kesulitan melawan tim papan atas seperti kekalahan telak dari Roma.",
+     "Selisih gol Juventus (+8) mencerminkan ketajaman lini serang dan solidnya pertahanan dibandingkan Monza (-7)."
+    ],
+    "risks": [
+     "Informasi terbaru mengenai kondisi cedera pemain kunci dari kedua tim tidak diketahui.",
+     "Susunan pemain resmi (lineup) belum dirilis sebelum pertandingan.",
+     "Faktor kelelahan akibat jadwal padat tidak dapat diverifikasi secara akurat."
+    ],
+    "e": [
+     62.1,
+     19.8,
+     18.1
+    ],
+    "s": [
+     63.2,
+     19.3,
+     17.5
+    ],
+    "x": [
+     64.3,
+     18.9,
+     16.8
+    ],
+    "gb": [
+     75.1,
+     51.8,
+     26.6,
+     49.1
+    ],
+    "goals": {
+     "lam_h": 2.3,
+     "lam_a": 1.1,
+     "o15": 85.3,
+     "o25": 65.9,
+     "o35": 44.1,
+     "btts": 59.9
+    },
+    "top": [
+     [
+      "2-1",
+      9.7
+     ],
+     [
+      "2-0",
+      8.9
+     ],
+     [
+      "1-1",
+      8.5
+     ]
+    ]
+   },
+   "564778": {
+    "home_rank": "#14 (17 poin, selisih gol 0)",
+    "away_rank": "#16 (13 poin, selisih gol -5)",
+    "home_form": [
+     "Villarreal 0-1 Espanyol",
+     "Espanyol 0-0 Deportivo",
+     "Athletic 0-1 Espanyol",
+     "Espanyol 0-0 Getafe",
+     "Alavés 2-2 Espanyol"
+    ],
+    "away_form": [
+     "Rayo Vallecano 3-0 Celta",
+     "Celta 0-0 Levante",
+     "Real Madrid 2-1 Celta",
+     "Celta 1-2 Villarreal",
+     "Barça 4-1 Celta"
+    ],
+    "p": [
+     42,
+     30,
+     28
+    ],
+    "g": [
+     40,
+     33,
+     27
+    ],
+    "summary": "Espanyol sedikit diunggulkan untuk meraih kemenangan tipis di kandang berdasarkan performa terakhir yang lebih stabil. Celta de Vigo harus bekerja ekstra keras mengingat tren negatif yang sedang mereka alami.",
+    "factors": [
+     "Espanyol berada di posisi #14 dengan 17 poin, unggul 4 angka atas Celta de Vigo.",
+     "Espanyol tidak terkalahkan dalam 5 laga terakhir meski sering meraih hasil imbang.",
+     "Celta de Vigo sedang dalam tren buruk tanpa kemenangan di laga-laga terakhirnya."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain terbaru belum diketahui.",
+     "Espanyol kerap kesulitan mencetak gol meski lini belakang cukup solid."
+    ],
+    "e": [
+     46.0,
+     25.0,
+     29.0
+    ],
+    "s": [
+     42.8,
+     27.4,
+     29.7
+    ],
+    "x": [
+     39.7,
+     29.8,
+     30.4
+    ],
+    "gb": [
+     78.2,
+     53.6,
+     30.1,
+     57.1
+    ],
+    "goals": {
+     "lam_h": 1.1,
+     "lam_a": 1.0,
+     "o15": 61.9,
+     "o25": 34.9,
+     "o35": 16.1,
+     "btts": 41.9
+    },
+    "top": [
+     [
+      "1-0",
+      14.0
+     ],
+     [
+      "1-1",
+      13.4
+     ],
+     [
+      "0-0",
+      12.3
+     ]
+    ]
+   },
+   "560684": {
+    "home_rank": "#11 (21 poin, selisih gol 5)",
+    "away_rank": "#12 (20 poin, selisih gol 3)",
+    "home_form": [
+     "Arsenal 1-0 Hull City",
+     "Hull City 2-0 Brighton Hove",
+     "Crystal Palace 2-3 Hull City",
+     "Hull City 1-1 Nottingham",
+     "Bournemouth 0-2 Hull City"
+    ],
+    "away_form": [
+     "Leeds United 1-0 Tottenham",
+     "Tottenham 2-0 Ipswich Town",
+     "Sunderland 0-2 Tottenham",
+     "Tottenham 1-1 Fulham",
+     "Tottenham 1-1 Arsenal"
+    ],
+    "p": [
+     43,
+     27,
+     30
+    ],
+    "g": [
+     38,
+     28,
+     34
+    ],
+    "summary": "Hull City sedikit diunggulkan karena bermain di kandang dan memiliki momentum performa yang sedikit lebih baik di beberapa laga terakhir. Namun, kekuatan kedua tim di papan tengah Premier League sangat ketat, membuat hasil imbang menjadi skenario yang sangat mungkin terjadi.",
+    "factors": [
+     "Hull City berada di posisi ke-11 dengan 21 poin, sedikit unggul tipis atas Tottenham di posisi ke-12.",
+     "Performa kandang dan tren 5 laga terakhir Hull City cukup positif (3 menang, 1 seri, 1 kalah).",
+     "Tottenham menunjukkan performa yang cukup stabil namun sering tertahan imbang dalam beberapa laga terakhir."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain (lineup) terbaru tidak diketahui.",
+     "Kondisi kebugaran pemain akibat jadwal padat belum dapat verifikasi.",
+     "Perbedaan tipis di klasemen menunjukkan kekuatan kedua tim yang hampir berimbang."
+    ],
+    "e": [
+     50.9,
+     23.5,
+     25.6
+    ],
+    "s": [
+     49.0,
+     25.5,
+     25.5
+    ],
+    "x": [
+     47.1,
+     27.5,
+     25.4
+    ],
+    "gb": [
+     79.1,
+     52.9,
+     30.1,
+     54.1
+    ],
+    "goals": {
+     "lam_h": 1.4,
+     "lam_a": 0.9,
+     "o15": 66.9,
+     "o25": 40.3,
+     "o35": 20.0,
+     "btts": 45.1
+    },
+    "top": [
+     [
+      "1-0",
+      13.8
+     ],
+     [
+      "1-1",
+      12.8
+     ],
+     [
+      "0-0",
+      10.0
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.5723,
+  "tg_msg_id": 960,
+  "outcome": "",
+  "legs_hit": ""
  }
 ]
