@@ -14260,5 +14260,308 @@
     "hit": true
    }
   }
+ },
+ {
+  "id": "2026-12-18-aman",
+  "date": "2026-12-18",
+  "kind": "aman",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 565894,
+    "kickoff_utc": "2026-12-18T19:30:00Z",
+    "competition": "Bundesliga",
+    "home": "FC Bayern München",
+    "away": "SV Werder Bremen",
+    "home_s": "Bayern",
+    "away_s": "Bremen",
+    "market": "over15",
+    "pick": "over15",
+    "p": 93.13714511535595,
+    "ai": true,
+    "base": 82.6
+   },
+   {
+    "match_id": 558482,
+    "kickoff_utc": "2026-12-18T17:30:00Z",
+    "competition": "Serie A",
+    "home": "Frosinone Calcio",
+    "away": "SS Lazio",
+    "home_s": "Frosinone",
+    "away_s": "Lazio",
+    "market": "over15",
+    "pick": "over15",
+    "p": 85.50168964521559,
+    "ai": true,
+    "base": 75.3
+   },
+   {
+    "match_id": 558486,
+    "kickoff_utc": "2026-12-18T19:45:00Z",
+    "competition": "Serie A",
+    "home": "US Lecce",
+    "away": "FC Internazionale Milano",
+    "home_s": "Lecce",
+    "away_s": "Inter",
+    "market": "over15",
+    "pick": "over15",
+    "p": 80.50544512049315,
+    "ai": true,
+    "base": 75.3
+   }
+  ],
+  "notes": {
+   "565894": {
+    "home_rank": "#4 (26 poin, selisih gol 19)",
+    "away_rank": "#7 (19 poin, selisih gol 2)",
+    "home_form": [
+     "Lille 2-1 Bayern",
+     "HSV 0-0 Bayern",
+     "Bayern 1-0 SC Paderborn",
+     "Bayern 3-5 Slavia Praha",
+     "Hoffenheim 3-1 Bayern"
+    ],
+    "away_form": [
+     "Stuttgart 1-0 Bremen",
+     "Bremen 4-0 HSV",
+     "Bremen 3-3 M'gladbach",
+     "Frankfurt 2-1 Bremen",
+     "Bremen 0-3 Leverkusen"
+    ],
+    "p": [
+     72,
+     16,
+     12
+    ],
+    "g": [
+     65,
+     20,
+     15
+    ],
+    "summary": "FC Bayern München diunggulkan untuk meraih kemenangan di kandang saat menghadapi SV Werder Bremen berdasarkan kualitas skuad dan posisi klasemen. Namun, inkonsistensi performa kedua tim dalam beberapa laga terakhir menyisakan ruang kejutan. Pertandingan diprediksi akan dikuasai oleh tuan rumah dengan skor akhir yang cukup meyakinkan.",
+    "factors": [
+     "Bayern München memiliki keunggulan bermain di kandang dan posisi klasemen yang lebih baik (#4 berbanding #7).",
+     "Secara historis dan kualitas skuad, Bayern jauh diunggulkan atas Werder Bremen.",
+     "Performa kedua tim dalam 5 laga terakhir sama-sama kurang konsisten."
+    ],
+    "risks": [
+     "Informasi cedera pemain dan susunan pemain (lineup) terbaru tidak diketahui.",
+     "Performa Bayern dalam beberapa laga terakhir menunjukkan kerentanan di lini pertahanan.",
+     "Faktor kelelahan dan jadwal padat di bulan Desember dapat mempengaruhi performa."
+    ],
+    "e": [
+     75.2,
+     14.9,
+     10.0
+    ],
+    "s": [
+     79.2,
+     12.5,
+     8.2
+    ],
+    "x": [
+     83.3,
+     10.2,
+     6.5
+    ],
+    "gb": [
+     82.6,
+     66.9,
+     46.9,
+     61.7
+    ],
+    "goals": {
+     "lam_h": 3.4,
+     "lam_a": 0.9,
+     "o15": 93.1,
+     "o25": 81.0,
+     "o35": 63.3,
+     "btts": 59.1
+    },
+    "top": [
+     [
+      "3-0",
+      8.5
+     ],
+     [
+      "3-1",
+      8.0
+     ],
+     [
+      "2-0",
+      7.5
+     ]
+    ]
+   },
+   "558482": {
+    "home_rank": "#6 (27 poin, selisih gol 9)",
+    "away_rank": "#1 (39 poin, selisih gol 21)",
+    "home_form": [
+     "Cagliari 1-0 Frosinone",
+     "Milan 5-1 Frosinone",
+     "Frosinone 3-0 Parma",
+     "Frosinone 4-4 Inter",
+     "Udinese 2-3 Frosinone"
+    ],
+    "away_form": [
+     "Napoli 1-1 Lazio",
+     "Lazio 3-0 Lecce",
+     "Torino 1-2 Lazio",
+     "Lazio 2-2 Atalanta",
+     "Lazio 2-1 Roma"
+    ],
+    "p": [
+     31,
+     28,
+     41
+    ],
+    "g": [
+     25,
+     30,
+     45
+    ],
+    "summary": "SS Lazio diunggulkan berkat konsistensi mereka di puncak klasemen Serie A, meskipun Frosinone menunjukkan potensi sebagai kuda hitam di kandang sendiri. Pertandingan diprediksi ketat dengan Lazio memiliki keunggulan tipis dalam kualitas skuad.",
+    "factors": [
+     "SS Lazio memimpin klasemen sementara Serie A dengan 39 poin dan performa tandang yang solid.",
+     "Frosinone berada di posisi ke-6 yang mengejutkan namun memiliki lini pertahanan yang cukup rapuh.",
+     "Lazio tidak terkalahkan dalam 5 laga terakhir di semua kompetisi.",
+     "Frosinone menunjukkan ketajaman butuh di lini serang tapi sering kebobolan banyak gol."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain (lineup) terbaru tidak diketahui.",
+     "Frosinone mampu memberi kejutan di kandang seperti saat menahan imbang Inter 4-4.",
+     "Faktor kelelahan akibat jadwal padat bulan Desember belum dapat diverifikasi."
+    ],
+    "e": [
+     34.8,
+     27.5,
+     37.6
+    ],
+    "s": [
+     36.1,
+     25.0,
+     38.9
+    ],
+    "x": [
+     37.4,
+     22.6,
+     40.1
+    ],
+    "gb": [
+     75.3,
+     52.1,
+     26.5,
+     49.1
+    ],
+    "goals": {
+     "lam_h": 1.7,
+     "lam_a": 1.7,
+     "o15": 85.5,
+     "o25": 66.3,
+     "o35": 44.5,
+     "btts": 67.0
+    },
+    "top": [
+     [
+      "1-1",
+      9.6
+     ],
+     [
+      "1-2",
+      8.3
+     ],
+     [
+      "2-1",
+      8.0
+     ]
+    ]
+   },
+   "558486": {
+    "home_rank": "#15 (13 poin, selisih gol -14)",
+    "away_rank": "#2 (34 poin, selisih gol 19)",
+    "home_form": [
+     "Torino 1-1 Lecce",
+     "Lazio 3-0 Lecce",
+     "Lecce 1-2 Atalanta",
+     "Napoli 0-1 Lecce",
+     "Lecce 0-1 Sassuolo"
+    ],
+    "away_form": [
+     "Inter 2-0 Stuttgart",
+     "Inter 4-0 Genoa",
+     "Frosinone 4-4 Inter",
+     "Dortmund 2-1 Inter",
+     "Inter 3-3 Torino"
+    ],
+    "p": [
+     15,
+     22,
+     63
+    ],
+    "g": [
+     15,
+     25,
+     60
+    ],
+    "summary": "Inter Milan sangat diunggulkan atas US Lecce berdasarkan posisi klasemen yang jauh lebih baik dan kualitas skuad yang superior. Meskipun Lecce bertindak sebagai tuan rumah, Inter diprediksi mampu mengamankan tiga poin meski harus dengan kemenangan disiplin.",
+    "factors": [
+     "Inter Milan berada di posisi ke-2 klasemen dengan performa superior dibandingkan Lecce yang berada di papan bawah (#15).",
+     "Lecce menunjukkan kesulitan mencetak gol dalam beberapa laga terakhir dengan selisih gol -14.",
+     "Inter memiliki lini serang yang sangat produktif meskipun catatan tandang terakhir mereka menunjukkan sedikit inkonsistensi."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain (lineup) terbaru tidak diketahui.",
+     "Faktor kelelahan jadwal padat Inter Milan tidak dapat dipastikan.",
+     "Potensi kejutan dari Lecce yang bermain di kandang sendiri."
+    ],
+    "e": [
+     15.4,
+     18.3,
+     66.4
+    ],
+    "s": [
+     14.2,
+     18.5,
+     67.3
+    ],
+    "x": [
+     13.0,
+     18.7,
+     68.3
+    ],
+    "gb": [
+     75.3,
+     52.1,
+     26.5,
+     49.1
+    ],
+    "goals": {
+     "lam_h": 0.8,
+     "lam_a": 2.2,
+     "o15": 80.5,
+     "o25": 58.3,
+     "o35": 35.9,
+     "btts": 50.4
+    },
+    "top": [
+     [
+      "0-2",
+      11.6
+     ],
+     [
+      "0-1",
+      10.6
+     ],
+     [
+      "1-2",
+      9.7
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.6411,
+  "tg_msg_id": 977,
+  "outcome": "",
+  "legs_hit": ""
  }
 ]
