@@ -14577,5 +14577,695 @@
     "hit": true
    }
   }
+ },
+ {
+  "id": "2026-12-19-aman",
+  "date": "2026-12-19",
+  "kind": "aman",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 564793,
+    "kickoff_utc": "2026-12-19T20:00:00Z",
+    "competition": "Primera Division",
+    "home": "FC Barcelona",
+    "away": "Real Sociedad de Fútbol",
+    "home_s": "Barça",
+    "away_s": "Real Sociedad",
+    "market": "over15",
+    "pick": "over15",
+    "p": 95.56496358981032,
+    "ai": true,
+    "base": 78.3
+   },
+   {
+    "match_id": 565896,
+    "kickoff_utc": "2026-12-19T14:30:00Z",
+    "competition": "Bundesliga",
+    "home": "Bayer 04 Leverkusen",
+    "away": "Eintracht Frankfurt",
+    "home_s": "Leverkusen",
+    "away_s": "Frankfurt",
+    "market": "over15",
+    "pick": "over15",
+    "p": 89.82736816182857,
+    "ai": true,
+    "base": 82.7
+   },
+   {
+    "match_id": 564797,
+    "kickoff_utc": "2026-12-19T13:00:00Z",
+    "competition": "Primera Division",
+    "home": "Sevilla FC",
+    "away": "Real Racing Club de Santander",
+    "home_s": "Sevilla FC",
+    "away_s": "Santander",
+    "market": "over15",
+    "pick": "over15",
+    "p": 88.6524019461379,
+    "ai": true,
+    "base": 78.3
+   }
+  ],
+  "notes": {
+   "564793": {
+    "home_rank": "#1 (48 poin, selisih gol 50)",
+    "away_rank": "#6 (25 poin, selisih gol -6)",
+    "home_form": [
+     "Deportivo 1-5 Barça",
+     "Barça 2-1 Atleti",
+     "Barça 4-1 Celta",
+     "Barça 2-1 Man City",
+     "Málaga 0-6 Barça"
+    ],
+    "away_form": [
+     "Santander 3-2 Real Sociedad",
+     "Real Sociedad 2-4 Sevilla FC",
+     "Real Sociedad 0-4 Real Madrid",
+     "Villarreal 3-1 Real Sociedad",
+     "Real Sociedad 2-0 Getafe"
+    ],
+    "p": [
+     80,
+     12,
+     8
+    ],
+    "g": [
+     75,
+     15,
+     10
+    ],
+    "summary": "FC Barcelona sangat diunggulkan dalam pertandingan ini berkat performa puncak dan dominasi mereka di puncak klasemen La Liga. Real Sociedad harus berjuang ekstra keras untuk mengatasi ketimpangan performa, terutama dengan tren buruk yang sedang mereka hadapi belakangan ini.",
+    "factors": [
+     "Barcelona memimpin klasemen dengan performa sangat dominan dan produktivitas gol yang tinggi.",
+     "Real Sociedad sedang berada dalam tren negatif dengan rentetan hasil buruk di laga terakhir.",
+     "Barcelona diuntungkan sebagai tuan rumah dengan catatan kemenangan beruntun yang impresif."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain resmi terbaru belum diketahui.",
+     "Faktor kelelahan pemain akibat jadwal padat kompetisi belum dapat dipastikan.",
+     "Potensi kejutan dari tim tamu yang berjuang memperbaiki posisi di zona Eropa."
+    ],
+    "e": [
+     83.7,
+     11.1,
+     5.2
+    ],
+    "s": [
+     84.5,
+     10.0,
+     5.5
+    ],
+    "x": [
+     85.4,
+     8.8,
+     5.9
+    ],
+    "gb": [
+     78.3,
+     53.4,
+     30.0,
+     57.2
+    ],
+    "goals": {
+     "lam_h": 3.8,
+     "lam_a": 1.1,
+     "o15": 95.6,
+     "o25": 86.6,
+     "o35": 71.9,
+     "btts": 64.0
+    },
+    "top": [
+     [
+      "3-1",
+      7.5
+     ],
+     [
+      "4-1",
+      7.2
+     ],
+     [
+      "3-0",
+      7.0
+     ]
+    ]
+   },
+   "565896": {
+    "home_rank": "#3 (28 poin, selisih gol 13)",
+    "away_rank": "#6 (20 poin, selisih gol -3)",
+    "home_form": [
+     "1. FC Köln 1-2 Leverkusen",
+     "Leverkusen 4-0 SC Paderborn",
+     "Dortmund 1-2 Leverkusen",
+     "Leverkusen 3-1 M'gladbach",
+     "Bremen 0-3 Leverkusen"
+    ],
+    "away_form": [
+     "SC Paderborn 2-2 Frankfurt",
+     "Frankfurt 1-0 Hoffenheim",
+     "Stuttgart 2-2 Frankfurt",
+     "Frankfurt 2-1 Bremen",
+     "M'gladbach 2-2 Frankfurt"
+    ],
+    "p": [
+     65,
+     19,
+     16
+    ],
+    "g": [
+     65,
+     20,
+     15
+    ],
+    "summary": "Bayer 04 Leverkusen sangat diunggulkan dalam pertandingan kandang ini berkat posisi klasemen yang lebih baik dan tren performa yang konsisten. Eintracht Frankfurt harus bekerja ekstra keras untuk menahan gempuran tuan rumah, terutama dengan catatan selisih gol yang kontras.",
+    "factors": [
+     "Leverkusen berada di posisi ke-3 dengan performa impresif dan rentetan kemenangan tandang maupun kandang.",
+     "Frankfurt, yang berada di posisi ke-6, sering kesulitan meraih kemenangan penuh dan kerap bermain imbang dalam laga terakhir.",
+     "Leverkusen memiliki selisih gol yang jauh lebih superior (+13 berbanding -3 milik Frankfurt)."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain resmi terbaru belum diketahui.",
+     "Kebugaran pemain dari kedua tim akibat jadwal padat tidak dapat diverifikasi sepenuhnya.",
+     "Eintracht Frankfurt tetap berpotensi memberikan kejutan meski bertindak sebagai tim tamu."
+    ],
+    "e": [
+     64.4,
+     19.0,
+     16.7
+    ],
+    "s": [
+     65.9,
+     17.9,
+     16.2
+    ],
+    "x": [
+     67.4,
+     16.8,
+     15.7
+    ],
+    "gb": [
+     82.7,
+     66.6,
+     46.7,
+     61.4
+    ],
+    "goals": {
+     "lam_h": 2.6,
+     "lam_a": 1.2,
+     "o15": 89.8,
+     "o25": 74.2,
+     "o35": 54.0,
+     "btts": 65.7
+    },
+    "top": [
+     [
+      "2-1",
+      8.9
+     ],
+     [
+      "3-1",
+      7.9
+     ],
+     [
+      "2-0",
+      7.3
+     ]
+    ]
+   },
+   "564797": {
+    "home_rank": "#5 (26 poin, selisih gol 5)",
+    "away_rank": "#10 (21 poin, selisih gol -11)",
+    "home_form": [
+     "Sevilla FC 0-0 Alavés",
+     "Sevilla FC 1-1 Real Betis",
+     "Real Sociedad 2-4 Sevilla FC",
+     "Sevilla FC 6-1 Málaga",
+     "Elche 0-0 Sevilla FC"
+    ],
+    "away_form": [
+     "Málaga 1-2 Santander",
+     "Santander 3-2 Real Sociedad",
+     "Levante 1-3 Santander",
+     "Santander 1-2 Deportivo",
+     "Real Betis 1-1 Santander"
+    ],
+    "e": [
+     49.9,
+     23.8,
+     26.3
+    ],
+    "s": [
+     53.7,
+     21.7,
+     24.6
+    ],
+    "x": [
+     57.5,
+     19.6,
+     22.9
+    ],
+    "gb": [
+     78.3,
+     53.4,
+     30.0,
+     57.2
+    ],
+    "goals": {
+     "lam_h": 2.3,
+     "lam_a": 1.4,
+     "o15": 88.7,
+     "o25": 72.0,
+     "o35": 51.2,
+     "btts": 68.3
+    },
+    "top": [
+     [
+      "2-1",
+      9.1
+     ],
+     [
+      "1-1",
+      7.9
+     ],
+     [
+      "3-1",
+      7.0
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.761,
+  "tg_msg_id": 989,
+  "outcome": "",
+  "legs_hit": ""
+ },
+ {
+  "id": "2026-12-19-mix",
+  "date": "2026-12-19",
+  "kind": "mix",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 564797,
+    "kickoff_utc": "2026-12-19T13:00:00Z",
+    "competition": "Primera Division",
+    "home": "Sevilla FC",
+    "away": "Real Racing Club de Santander",
+    "home_s": "Sevilla FC",
+    "away_s": "Santander",
+    "market": "over15",
+    "pick": "over15",
+    "p": 88.6524019461379,
+    "ai": true,
+    "base": 78.3
+   },
+   {
+    "match_id": 564791,
+    "kickoff_utc": "2026-12-19T15:15:00Z",
+    "competition": "Primera Division",
+    "home": "Valencia CF",
+    "away": "RCD Espanyol de Barcelona",
+    "home_s": "Valencia",
+    "away_s": "Espanyol",
+    "market": "under35",
+    "pick": "under35",
+    "p": 82.64436968035686,
+    "ai": true,
+    "base": 70.0
+   },
+   {
+    "match_id": 564793,
+    "kickoff_utc": "2026-12-19T20:00:00Z",
+    "competition": "Primera Division",
+    "home": "FC Barcelona",
+    "away": "Real Sociedad de Fútbol",
+    "home_s": "Barça",
+    "away_s": "Real Sociedad",
+    "market": "1x2",
+    "pick": "home",
+    "p": 80.0,
+    "ai": true
+   },
+   {
+    "match_id": 560692,
+    "kickoff_utc": "2026-12-19T15:00:00Z",
+    "competition": "Premier League",
+    "home": "Leeds United FC",
+    "away": "Fulham FC",
+    "home_s": "Leeds United",
+    "away_s": "Fulham",
+    "market": "under35",
+    "pick": "under35",
+    "p": 79.87358058056918,
+    "ai": true,
+    "base": 70.0
+   },
+   {
+    "match_id": 558480,
+    "kickoff_utc": "2026-12-19T14:00:00Z",
+    "competition": "Serie A",
+    "home": "US Sassuolo Calcio",
+    "away": "Parma Calcio 1913",
+    "home_s": "Sassuolo",
+    "away_s": "Parma",
+    "market": "under35",
+    "pick": "under35",
+    "p": 79.36124482622621,
+    "ai": true,
+    "base": 73.5
+   }
+  ],
+  "notes": {
+   "564797": {
+    "home_rank": "#5 (26 poin, selisih gol 5)",
+    "away_rank": "#10 (21 poin, selisih gol -11)",
+    "home_form": [
+     "Sevilla FC 0-0 Alavés",
+     "Sevilla FC 1-1 Real Betis",
+     "Real Sociedad 2-4 Sevilla FC",
+     "Sevilla FC 6-1 Málaga",
+     "Elche 0-0 Sevilla FC"
+    ],
+    "away_form": [
+     "Málaga 1-2 Santander",
+     "Santander 3-2 Real Sociedad",
+     "Levante 1-3 Santander",
+     "Santander 1-2 Deportivo",
+     "Real Betis 1-1 Santander"
+    ],
+    "e": [
+     49.9,
+     23.8,
+     26.3
+    ],
+    "s": [
+     53.7,
+     21.7,
+     24.6
+    ],
+    "x": [
+     57.5,
+     19.6,
+     22.9
+    ],
+    "gb": [
+     78.3,
+     53.4,
+     30.0,
+     57.2
+    ],
+    "goals": {
+     "lam_h": 2.3,
+     "lam_a": 1.4,
+     "o15": 88.7,
+     "o25": 72.0,
+     "o35": 51.2,
+     "btts": 68.3
+    },
+    "top": [
+     [
+      "2-1",
+      9.1
+     ],
+     [
+      "1-1",
+      7.9
+     ],
+     [
+      "3-1",
+      7.0
+     ]
+    ]
+   },
+   "564791": {
+    "home_rank": "#15 (17 poin, selisih gol -8)",
+    "away_rank": "#13 (18 poin, selisih gol 0)",
+    "home_form": [
+     "Valencia 0-3 Real Madrid",
+     "Rayo Vallecano 0-1 Valencia",
+     "Valencia 1-1 Osasuna",
+     "Getafe 0-3 Valencia",
+     "Atleti 2-2 Valencia"
+    ],
+    "away_form": [
+     "Espanyol 0-0 Deportivo",
+     "Athletic 0-1 Espanyol",
+     "Espanyol 0-0 Getafe",
+     "Alavés 2-2 Espanyol",
+     "Espanyol 1-1 Celta"
+    ],
+    "e": [
+     51.5,
+     23.3,
+     25.2
+    ],
+    "s": [
+     45.0,
+     26.3,
+     28.7
+    ],
+    "x": [
+     38.5,
+     29.3,
+     32.2
+    ],
+    "gb": [
+     78.3,
+     53.4,
+     30.0,
+     57.2
+    ],
+    "goals": {
+     "lam_h": 1.1,
+     "lam_a": 1.0,
+     "o15": 63.6,
+     "o25": 36.8,
+     "o35": 17.4,
+     "btts": 43.6
+    },
+    "top": [
+     [
+      "1-1",
+      13.4
+     ],
+     [
+      "1-0",
+      13.1
+     ],
+     [
+      "0-1",
+      11.7
+     ]
+    ]
+   },
+   "564793": {
+    "home_rank": "#1 (48 poin, selisih gol 50)",
+    "away_rank": "#6 (25 poin, selisih gol -6)",
+    "home_form": [
+     "Deportivo 1-5 Barça",
+     "Barça 2-1 Atleti",
+     "Barça 4-1 Celta",
+     "Barça 2-1 Man City",
+     "Málaga 0-6 Barça"
+    ],
+    "away_form": [
+     "Santander 3-2 Real Sociedad",
+     "Real Sociedad 2-4 Sevilla FC",
+     "Real Sociedad 0-4 Real Madrid",
+     "Villarreal 3-1 Real Sociedad",
+     "Real Sociedad 2-0 Getafe"
+    ],
+    "p": [
+     80,
+     12,
+     8
+    ],
+    "g": [
+     75,
+     15,
+     10
+    ],
+    "summary": "FC Barcelona sangat diunggulkan dalam pertandingan ini berkat performa puncak dan dominasi mereka di puncak klasemen La Liga. Real Sociedad harus berjuang ekstra keras untuk mengatasi ketimpangan performa, terutama dengan tren buruk yang sedang mereka hadapi belakangan ini.",
+    "factors": [
+     "Barcelona memimpin klasemen dengan performa sangat dominan dan produktivitas gol yang tinggi.",
+     "Real Sociedad sedang berada dalam tren negatif dengan rentetan hasil buruk di laga terakhir.",
+     "Barcelona diuntungkan sebagai tuan rumah dengan catatan kemenangan beruntun yang impresif."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain resmi terbaru belum diketahui.",
+     "Faktor kelelahan pemain akibat jadwal padat kompetisi belum dapat dipastikan.",
+     "Potensi kejutan dari tim tamu yang berjuang memperbaiki posisi di zona Eropa."
+    ],
+    "e": [
+     83.7,
+     11.1,
+     5.2
+    ],
+    "s": [
+     84.5,
+     10.0,
+     5.5
+    ],
+    "x": [
+     85.4,
+     8.8,
+     5.9
+    ],
+    "gb": [
+     78.3,
+     53.4,
+     30.0,
+     57.2
+    ],
+    "goals": {
+     "lam_h": 3.8,
+     "lam_a": 1.1,
+     "o15": 95.6,
+     "o25": 86.6,
+     "o35": 71.9,
+     "btts": 64.0
+    },
+    "top": [
+     [
+      "3-1",
+      7.5
+     ],
+     [
+      "4-1",
+      7.2
+     ],
+     [
+      "3-0",
+      7.0
+     ]
+    ]
+   },
+   "560692": {
+    "home_rank": "#7 (24 poin, selisih gol 7)",
+    "away_rank": "#16 (13 poin, selisih gol -5)",
+    "home_form": [
+     "Chelsea 1-4 Leeds United",
+     "Leeds United 3-0 Coventry City",
+     "Man City 2-0 Leeds United",
+     "Leeds United 2-1 Ipswich Town",
+     "Liverpool 0-0 Leeds United"
+    ],
+    "away_form": [
+     "Man City 1-1 Fulham",
+     "Fulham 1-2 Bournemouth",
+     "Tottenham 1-1 Fulham",
+     "Everton 2-2 Fulham",
+     "Fulham 0-2 Brentford"
+    ],
+    "e": [
+     58.4,
+     21.1,
+     20.6
+    ],
+    "s": [
+     53.4,
+     24.2,
+     22.5
+    ],
+    "x": [
+     48.4,
+     27.3,
+     24.4
+    ],
+    "gb": [
+     79.1,
+     52.8,
+     30.0,
+     54.0
+    ],
+    "goals": {
+     "lam_h": 1.4,
+     "lam_a": 0.9,
+     "o15": 67.0,
+     "o25": 40.5,
+     "o35": 20.1,
+     "btts": 44.8
+    },
+    "top": [
+     [
+      "1-0",
+      14.0
+     ],
+     [
+      "1-1",
+      12.7
+     ],
+     [
+      "0-0",
+      10.0
+     ]
+    ]
+   },
+   "558480": {
+    "home_rank": "#17 (12 poin, selisih gol -15)",
+    "away_rank": "#18 (11 poin, selisih gol -15)",
+    "home_form": [
+     "Roma 3-0 Sassuolo",
+     "Sassuolo 0-2 Genoa",
+     "Sassuolo 0-0 Napoli",
+     "Venezia FC 2-1 Sassuolo",
+     "Lecce 0-1 Sassuolo"
+    ],
+    "away_form": [
+     "Parma 1-2 Bologna",
+     "Parma 1-5 Roma",
+     "Frosinone 3-0 Parma",
+     "Milan 1-0 Parma",
+     "Parma 1-0 Fiorentina"
+    ],
+    "e": [
+     47.4,
+     24.6,
+     28.0
+    ],
+    "s": [
+     47.6,
+     25.9,
+     26.5
+    ],
+    "x": [
+     47.8,
+     27.2,
+     25.0
+    ],
+    "gb": [
+     75.3,
+     52.1,
+     26.5,
+     49.1
+    ],
+    "goals": {
+     "lam_h": 1.4,
+     "lam_a": 0.9,
+     "o15": 67.6,
+     "o25": 41.1,
+     "o35": 20.6,
+     "btts": 45.6
+    },
+    "top": [
+     [
+      "1-0",
+      13.6
+     ],
+     [
+      "1-1",
+      12.7
+     ],
+     [
+      "0-0",
+      9.7
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.3715,
+  "tg_msg_id": 989,
+  "outcome": "",
+  "legs_hit": ""
  }
 ]
