@@ -15303,5 +15303,633 @@
     "hit": false
    }
   }
+ },
+ {
+  "id": "2026-12-20-aman",
+  "date": "2026-12-20",
+  "kind": "aman",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 564789,
+    "kickoff_utc": "2026-12-20T17:30:00Z",
+    "competition": "Primera Division",
+    "home": "Getafe CF",
+    "away": "Levante UD",
+    "home_s": "Getafe",
+    "away_s": "Levante",
+    "market": "under35",
+    "pick": "under35",
+    "p": 83.89107721966775,
+    "ai": true,
+    "base": 69.8
+   },
+   {
+    "match_id": 560694,
+    "kickoff_utc": "2026-12-20T14:00:00Z",
+    "competition": "Premier League",
+    "home": "Nottingham Forest FC",
+    "away": "Everton FC",
+    "home_s": "Nottingham",
+    "away_s": "Everton",
+    "market": "under35",
+    "pick": "under35",
+    "p": 79.19286935654232,
+    "ai": true,
+    "base": 70.1
+   },
+   {
+    "match_id": 565893,
+    "kickoff_utc": "2026-12-20T18:30:00Z",
+    "competition": "Bundesliga",
+    "home": "FC Schalke 04",
+    "away": "Borussia Mönchengladbach",
+    "home_s": "Schalke",
+    "away_s": "M'gladbach",
+    "market": "under35",
+    "pick": "under35",
+    "p": 77.5614748775881,
+    "ai": true,
+    "base": 53.1
+   }
+  ],
+  "notes": {
+   "564789": {
+    "home_rank": "#18 (13 poin, selisih gol -18)",
+    "away_rank": "#17 (13 poin, selisih gol -8)",
+    "home_form": [
+     "Villarreal 2-0 Getafe",
+     "Getafe 0-3 Atleti",
+     "Espanyol 0-0 Getafe",
+     "Getafe 0-3 Valencia",
+     "Real Sociedad 2-0 Getafe"
+    ],
+    "away_form": [
+     "Celta 0-0 Levante",
+     "Levante 1-1 Elche",
+     "Levante 1-3 Santander",
+     "Rayo Vallecano 2-1 Levante",
+     "Levante 3-3 Alavés"
+    ],
+    "e": [
+     43.8,
+     25.7,
+     30.5
+    ],
+    "s": [
+     39.1,
+     27.8,
+     33.0
+    ],
+    "x": [
+     34.5,
+     30.0,
+     35.6
+    ],
+    "gb": [
+     78.5,
+     53.7,
+     30.2,
+     56.9
+    ],
+    "goals": {
+     "lam_h": 1.0,
+     "lam_a": 1.1,
+     "o15": 62.0,
+     "o25": 35.0,
+     "o35": 16.1,
+     "btts": 42.2
+    },
+    "top": [
+     [
+      "1-1",
+      13.5
+     ],
+     [
+      "0-1",
+      13.0
+     ],
+     [
+      "1-0",
+      12.7
+     ]
+    ]
+   },
+   "560694": {
+    "home_rank": "#15 (15 poin, selisih gol -5)",
+    "away_rank": "#13 (18 poin, selisih gol -4)",
+    "home_form": [
+     "Bournemouth 2-0 Nottingham",
+     "Nottingham 3-2 Chelsea",
+     "Hull City 1-1 Nottingham",
+     "Nottingham 0-0 Brighton Hove",
+     "Sunderland 2-2 Nottingham"
+    ],
+    "away_form": [
+     "Brentford 4-0 Everton",
+     "Everton 1-1 Liverpool",
+     "Aston Villa 2-1 Everton",
+     "Everton 2-2 Fulham",
+     "Brighton Hove 2-1 Everton"
+    ],
+    "e": [
+     47.7,
+     24.5,
+     27.8
+    ],
+    "s": [
+     44.8,
+     26.2,
+     29.1
+    ],
+    "x": [
+     41.8,
+     27.9,
+     30.3
+    ],
+    "gb": [
+     79.4,
+     53.2,
+     29.9,
+     54.3
+    ],
+    "goals": {
+     "lam_h": 1.3,
+     "lam_a": 1.1,
+     "o15": 67.7,
+     "o25": 41.4,
+     "o35": 20.8,
+     "btts": 47.1
+    },
+    "top": [
+     [
+      "1-1",
+      13.1
+     ],
+     [
+      "1-0",
+      12.4
+     ],
+     [
+      "0-1",
+      10.2
+     ]
+    ]
+   },
+   "565893": {
+    "home_rank": "#16 (10 poin, selisih gol -12)",
+    "away_rank": "#18 (6 poin, selisih gol -16)",
+    "home_form": [
+     "Hoffenheim 2-1 Schalke",
+     "Schalke 0-0 Stuttgart",
+     "SC Paderborn 8-1 Schalke",
+     "Schalke 0-1 Dortmund",
+     "HSV 1-3 Schalke"
+    ],
+    "away_form": [
+     "HSV 3-1 M'gladbach",
+     "M'gladbach 0-1 Dortmund",
+     "Bremen 3-3 M'gladbach",
+     "Leverkusen 3-1 M'gladbach",
+     "M'gladbach 2-2 Frankfurt"
+    ],
+    "e": [
+     54.2,
+     22.4,
+     23.4
+    ],
+    "s": [
+     47.3,
+     24.9,
+     27.7
+    ],
+    "x": [
+     40.4,
+     27.4,
+     32.1
+    ],
+    "gb": [
+     83.0,
+     66.5,
+     46.9,
+     61.8
+    ],
+    "goals": {
+     "lam_h": 1.3,
+     "lam_a": 1.1,
+     "o15": 69.5,
+     "o25": 43.4,
+     "o35": 22.4,
+     "btts": 48.9
+    },
+    "top": [
+     [
+      "1-1",
+      13.0
+     ],
+     [
+      "1-0",
+      11.6
+     ],
+     [
+      "0-1",
+      10.0
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.5153,
+  "tg_msg_id": 1033,
+  "outcome": "",
+  "legs_hit": ""
+ },
+ {
+  "id": "2026-12-20-mix",
+  "date": "2026-12-20",
+  "kind": "mix",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 564789,
+    "kickoff_utc": "2026-12-20T17:30:00Z",
+    "competition": "Primera Division",
+    "home": "Getafe CF",
+    "away": "Levante UD",
+    "home_s": "Getafe",
+    "away_s": "Levante",
+    "market": "under35",
+    "pick": "under35",
+    "p": 83.89107721966775,
+    "ai": true,
+    "base": 69.8
+   },
+   {
+    "match_id": 560694,
+    "kickoff_utc": "2026-12-20T14:00:00Z",
+    "competition": "Premier League",
+    "home": "Nottingham Forest FC",
+    "away": "Everton FC",
+    "home_s": "Nottingham",
+    "away_s": "Everton",
+    "market": "under35",
+    "pick": "under35",
+    "p": 79.19286935654232,
+    "ai": true,
+    "base": 70.1
+   },
+   {
+    "match_id": 565893,
+    "kickoff_utc": "2026-12-20T18:30:00Z",
+    "competition": "Bundesliga",
+    "home": "FC Schalke 04",
+    "away": "Borussia Mönchengladbach",
+    "home_s": "Schalke",
+    "away_s": "M'gladbach",
+    "market": "under35",
+    "pick": "under35",
+    "p": 77.5614748775881,
+    "ai": true,
+    "base": 53.1
+   },
+   {
+    "match_id": 564794,
+    "kickoff_utc": "2026-12-20T15:15:00Z",
+    "competition": "Primera Division",
+    "home": "RC Celta de Vigo",
+    "away": "Club Atlético de Madrid",
+    "home_s": "Celta",
+    "away_s": "Atleti",
+    "market": "under35",
+    "pick": "under35",
+    "p": 76.85754839331796,
+    "ai": true,
+    "base": 69.8
+   },
+   {
+    "match_id": 560697,
+    "kickoff_utc": "2026-12-20T14:00:00Z",
+    "competition": "Premier League",
+    "home": "Sunderland AFC",
+    "away": "Crystal Palace FC",
+    "home_s": "Sunderland",
+    "away_s": "Crystal Palace",
+    "market": "under35",
+    "pick": "under35",
+    "p": 75.25392215904243,
+    "ai": true,
+    "base": 70.1
+   }
+  ],
+  "notes": {
+   "564789": {
+    "home_rank": "#18 (13 poin, selisih gol -18)",
+    "away_rank": "#17 (13 poin, selisih gol -8)",
+    "home_form": [
+     "Villarreal 2-0 Getafe",
+     "Getafe 0-3 Atleti",
+     "Espanyol 0-0 Getafe",
+     "Getafe 0-3 Valencia",
+     "Real Sociedad 2-0 Getafe"
+    ],
+    "away_form": [
+     "Celta 0-0 Levante",
+     "Levante 1-1 Elche",
+     "Levante 1-3 Santander",
+     "Rayo Vallecano 2-1 Levante",
+     "Levante 3-3 Alavés"
+    ],
+    "e": [
+     43.8,
+     25.7,
+     30.5
+    ],
+    "s": [
+     39.1,
+     27.8,
+     33.0
+    ],
+    "x": [
+     34.5,
+     30.0,
+     35.6
+    ],
+    "gb": [
+     78.5,
+     53.7,
+     30.2,
+     56.9
+    ],
+    "goals": {
+     "lam_h": 1.0,
+     "lam_a": 1.1,
+     "o15": 62.0,
+     "o25": 35.0,
+     "o35": 16.1,
+     "btts": 42.2
+    },
+    "top": [
+     [
+      "1-1",
+      13.5
+     ],
+     [
+      "0-1",
+      13.0
+     ],
+     [
+      "1-0",
+      12.7
+     ]
+    ]
+   },
+   "560694": {
+    "home_rank": "#15 (15 poin, selisih gol -5)",
+    "away_rank": "#13 (18 poin, selisih gol -4)",
+    "home_form": [
+     "Bournemouth 2-0 Nottingham",
+     "Nottingham 3-2 Chelsea",
+     "Hull City 1-1 Nottingham",
+     "Nottingham 0-0 Brighton Hove",
+     "Sunderland 2-2 Nottingham"
+    ],
+    "away_form": [
+     "Brentford 4-0 Everton",
+     "Everton 1-1 Liverpool",
+     "Aston Villa 2-1 Everton",
+     "Everton 2-2 Fulham",
+     "Brighton Hove 2-1 Everton"
+    ],
+    "e": [
+     47.7,
+     24.5,
+     27.8
+    ],
+    "s": [
+     44.8,
+     26.2,
+     29.1
+    ],
+    "x": [
+     41.8,
+     27.9,
+     30.3
+    ],
+    "gb": [
+     79.4,
+     53.2,
+     29.9,
+     54.3
+    ],
+    "goals": {
+     "lam_h": 1.3,
+     "lam_a": 1.1,
+     "o15": 67.7,
+     "o25": 41.4,
+     "o35": 20.8,
+     "btts": 47.1
+    },
+    "top": [
+     [
+      "1-1",
+      13.1
+     ],
+     [
+      "1-0",
+      12.4
+     ],
+     [
+      "0-1",
+      10.2
+     ]
+    ]
+   },
+   "565893": {
+    "home_rank": "#16 (10 poin, selisih gol -12)",
+    "away_rank": "#18 (6 poin, selisih gol -16)",
+    "home_form": [
+     "Hoffenheim 2-1 Schalke",
+     "Schalke 0-0 Stuttgart",
+     "SC Paderborn 8-1 Schalke",
+     "Schalke 0-1 Dortmund",
+     "HSV 1-3 Schalke"
+    ],
+    "away_form": [
+     "HSV 3-1 M'gladbach",
+     "M'gladbach 0-1 Dortmund",
+     "Bremen 3-3 M'gladbach",
+     "Leverkusen 3-1 M'gladbach",
+     "M'gladbach 2-2 Frankfurt"
+    ],
+    "e": [
+     54.2,
+     22.4,
+     23.4
+    ],
+    "s": [
+     47.3,
+     24.9,
+     27.7
+    ],
+    "x": [
+     40.4,
+     27.4,
+     32.1
+    ],
+    "gb": [
+     83.0,
+     66.5,
+     46.9,
+     61.8
+    ],
+    "goals": {
+     "lam_h": 1.3,
+     "lam_a": 1.1,
+     "o15": 69.5,
+     "o25": 43.4,
+     "o35": 22.4,
+     "btts": 48.9
+    },
+    "top": [
+     [
+      "1-1",
+      13.0
+     ],
+     [
+      "1-0",
+      11.6
+     ],
+     [
+      "0-1",
+      10.0
+     ]
+    ]
+   },
+   "564794": {
+    "home_rank": "#16 (14 poin, selisih gol -5)",
+    "away_rank": "#3 (35 poin, selisih gol 15)",
+    "home_form": [
+     "Celta 0-0 Levante",
+     "Real Madrid 2-1 Celta",
+     "Celta 1-2 Villarreal",
+     "Barça 4-1 Celta",
+     "Espanyol 1-1 Celta"
+    ],
+    "away_form": [
+     "Elche 2-3 Atleti",
+     "Barça 2-1 Atleti",
+     "Atleti 5-6 Real Betis",
+     "PSV 1-1 Atleti",
+     "Atleti 2-2 Valencia"
+    ],
+    "e": [
+     26.7,
+     24.0,
+     49.3
+    ],
+    "s": [
+     29.3,
+     25.6,
+     45.1
+    ],
+    "x": [
+     32.0,
+     27.2,
+     40.8
+    ],
+    "gb": [
+     78.5,
+     53.7,
+     30.2,
+     56.9
+    ],
+    "goals": {
+     "lam_h": 1.1,
+     "lam_a": 1.3,
+     "o15": 70.2,
+     "o25": 44.3,
+     "o35": 23.1,
+     "btts": 49.6
+    },
+    "top": [
+     [
+      "1-1",
+      12.9
+     ],
+     [
+      "0-1",
+      11.4
+     ],
+     [
+      "1-0",
+      9.8
+     ]
+    ]
+   },
+   "560697": {
+    "home_rank": "#17 (13 poin, selisih gol -11)",
+    "away_rank": "#20 (11 poin, selisih gol -16)",
+    "home_form": [
+     "Aston Villa 0-0 Sunderland",
+     "Sunderland 0-2 Tottenham",
+     "Liverpool 2-1 Sunderland",
+     "Newcastle 0-1 Sunderland",
+     "Sunderland 2-2 Nottingham"
+    ],
+    "away_form": [
+     "Coventry City 3-2 Crystal Palace",
+     "Crystal Palace 2-3 Hull City",
+     "Chelsea 2-1 Crystal Palace",
+     "Aston Villa 3-3 Crystal Palace",
+     "Crystal Palace 2-1 Man United"
+    ],
+    "e": [
+     53.5,
+     22.7,
+     23.8
+    ],
+    "s": [
+     49.5,
+     24.5,
+     26.0
+    ],
+    "x": [
+     45.4,
+     26.3,
+     28.3
+    ],
+    "gb": [
+     79.4,
+     53.2,
+     29.9,
+     54.3
+    ],
+    "goals": {
+     "lam_h": 1.4,
+     "lam_a": 1.1,
+     "o15": 71.7,
+     "o25": 46.2,
+     "o35": 24.7,
+     "btts": 50.5
+    },
+    "top": [
+     [
+      "1-1",
+      12.5
+     ],
+     [
+      "1-0",
+      11.6
+     ],
+     [
+      "2-1",
+      9.0
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.298,
+  "tg_msg_id": 1033,
+  "outcome": "",
+  "legs_hit": ""
  }
 ]
