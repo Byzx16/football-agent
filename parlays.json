@@ -15540,8 +15540,22 @@
   },
   "p_comb": 0.5153,
   "tg_msg_id": 1033,
-  "outcome": "",
-  "legs_hit": ""
+  "outcome": "win",
+  "legs_hit": "3/3",
+  "leg_results": {
+   "564789": {
+    "score": "1-0",
+    "hit": true
+   },
+   "560694": {
+    "score": "2-1",
+    "hit": true
+   },
+   "565893": {
+    "score": "2-1",
+    "hit": true
+   }
+  }
  },
  {
   "id": "2026-12-20-mix",
@@ -15929,7 +15943,29 @@
   },
   "p_comb": 0.298,
   "tg_msg_id": 1033,
-  "outcome": "",
-  "legs_hit": ""
+  "outcome": "lose",
+  "legs_hit": "4/5",
+  "leg_results": {
+   "564789": {
+    "score": "1-0",
+    "hit": true
+   },
+   "560694": {
+    "score": "2-1",
+    "hit": true
+   },
+   "565893": {
+    "score": "2-1",
+    "hit": true
+   },
+   "564794": {
+    "score": "0-2",
+    "hit": true
+   },
+   "560697": {
+    "score": "2-2",
+    "hit": false
+   }
+  }
  }
 ]
