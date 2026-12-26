@@ -15967,5 +15967,286 @@
     "hit": false
    }
   }
+ },
+ {
+  "id": "2026-12-26-aman",
+  "date": "2026-12-26",
+  "kind": "aman",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 560705,
+    "kickoff_utc": "2026-12-26T15:00:00Z",
+    "competition": "Premier League",
+    "home": "Everton FC",
+    "away": "Sunderland AFC",
+    "home_s": "Everton",
+    "away_s": "Sunderland",
+    "market": "under35",
+    "pick": "under35",
+    "p": 80.26718061903341,
+    "ai": true,
+    "base": 69.7
+   },
+   {
+    "match_id": 560708,
+    "kickoff_utc": "2026-12-26T15:00:00Z",
+    "competition": "Premier League",
+    "home": "Fulham FC",
+    "away": "Brighton & Hove Albion FC",
+    "home_s": "Fulham",
+    "away_s": "Brighton Hove",
+    "market": "under35",
+    "pick": "under35",
+    "p": 78.56179698099054,
+    "ai": true,
+    "base": 69.7
+   },
+   {
+    "match_id": 560710,
+    "kickoff_utc": "2026-12-26T17:30:00Z",
+    "competition": "Premier League",
+    "home": "Hull City AFC",
+    "away": "Liverpool FC",
+    "home_s": "Hull City",
+    "away_s": "Liverpool",
+    "market": "under35",
+    "pick": "under35",
+    "p": 75.59432254927322,
+    "ai": true,
+    "base": 69.7
+   }
+  ],
+  "notes": {
+   "560705": {
+    "home_rank": "#14 (18 poin, selisih gol -5)",
+    "away_rank": "#16 (14 poin, selisih gol -11)",
+    "home_form": [
+     "Everton 1-1 Liverpool",
+     "Aston Villa 2-1 Everton",
+     "Everton 2-2 Fulham",
+     "Brighton Hove 2-1 Everton",
+     "Nottingham 2-1 Everton"
+    ],
+    "away_form": [
+     "Sunderland 0-2 Tottenham",
+     "Liverpool 2-1 Sunderland",
+     "Newcastle 0-1 Sunderland",
+     "Sunderland 2-2 Nottingham",
+     "Sunderland 2-2 Crystal Palace"
+    ],
+    "p": [
+     47,
+     28,
+     25
+    ],
+    "g": [
+     45,
+     30,
+     25
+    ],
+    "summary": "Everton sedikit diunggulkan untuk meraih kemenangan tipis atas Sunderland berkat keuntungan bermain kandang dan posisi klasemen yang lebih baik. Namun, inkonsistensi performa kedua tim membuat hasil imbang tetap menjadi probabilitas yang cukup besar.",
+    "factors": [
+     "Everton memiliki keunggulan bermain di kandang sendiri di Goodison Park.",
+     "Posisi klasemen dan perolehan poin Everton (18 poin) sedikit lebih baik dibanding Sunderland (14 poin).",
+     "Sunderland memiliki catatan tandang yang kurang stabil dengan selisih gol -11."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain (lineup) terbaru kedua tim belum diketahui.",
+     "Performa kandang Everton belakangan ini kurang konsisten.",
+     "Faktor jadwal Boxing Day yang padat dapat memengaruhi kebugaran fisik pemain."
+    ],
+    "e": [
+     50.9,
+     23.5,
+     25.6
+    ],
+    "s": [
+     49.1,
+     25.5,
+     25.4
+    ],
+    "x": [
+     47.2,
+     27.6,
+     25.2
+    ],
+    "gb": [
+     79.7,
+     53.6,
+     30.3,
+     54.4
+    ],
+    "goals": {
+     "lam_h": 1.4,
+     "lam_a": 0.9,
+     "o15": 66.5,
+     "o25": 40.0,
+     "o35": 19.7,
+     "btts": 44.7
+    },
+    "top": [
+     [
+      "1-0",
+      13.9
+     ],
+     [
+      "1-1",
+      12.8
+     ],
+     [
+      "0-0",
+      10.2
+     ]
+    ]
+   },
+   "560708": {
+    "home_rank": "#17 (13 poin, selisih gol -8)",
+    "away_rank": "#3 (30 poin, selisih gol 21)",
+    "home_form": [
+     "Fulham 1-2 Bournemouth",
+     "Tottenham 1-1 Fulham",
+     "Everton 2-2 Fulham",
+     "Fulham 0-2 Brentford",
+     "Leeds United 3-0 Fulham"
+    ],
+    "away_form": [
+     "Brighton Hove 0-1 Newcastle",
+     "Bournemouth 0-0 Brighton Hove",
+     "Nottingham 0-0 Brighton Hove",
+     "Brighton Hove 2-1 Everton",
+     "Brighton Hove 4-0 Ipswich Town"
+    ],
+    "p": [
+     29,
+     28,
+     43
+    ],
+    "g": [
+     30,
+     30,
+     40
+    ],
+    "summary": "Brighton lebih diunggulkan berkat posisi klasemen yang jauh lebih tinggi dan performa yang lebih stabil musim ini. Namun, Fulham berpotensi memberikan perlawanan ketat, terutama karena bermain di kandang sendiri pada periode Boxing Day.",
+    "factors": [
+     "Brighton berada di posisi ke-3 klasemen dengan performa yang jauh lebih konsisten dibanding Fulham.",
+     "Fulham berada di papan bawah (peringkat ke-17) dan sedang dalam tren negatif tanpa kemenangan di beberapa laga terakhir.",
+     "Faktor kandang memberikan sedikit keuntungan bagi Fulham untuk mencoba bangkit."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain (lineup) terbaru tidak diketahui.",
+     "Kondisi kebugaran pemain selama periode Boxing Day dapat mengubah dinamika pertandingan.",
+     "Brighton mungkin mengalami kesulitan saat bermain tandang meski posisi klasemen lebih baik."
+    ],
+    "e": [
+     29.5,
+     25.3,
+     45.3
+    ],
+    "s": [
+     27.3,
+     26.1,
+     46.7
+    ],
+    "x": [
+     25.0,
+     26.9,
+     48.1
+    ],
+    "gb": [
+     79.7,
+     53.6,
+     30.3,
+     54.4
+    ],
+    "goals": {
+     "lam_h": 0.9,
+     "lam_a": 1.4,
+     "o15": 68.4,
+     "o25": 42.2,
+     "o35": 21.4,
+     "btts": 46.4
+    },
+    "top": [
+     [
+      "0-1",
+      13.3
+     ],
+     [
+      "1-1",
+      12.6
+     ],
+     [
+      "0-2",
+      9.5
+     ]
+    ]
+   },
+   "560710": {
+    "home_rank": "#9 (24 poin, selisih gol 6)",
+    "away_rank": "#4 (29 poin, selisih gol 7)",
+    "home_form": [
+     "Crystal Palace 2-3 Hull City",
+     "Hull City 1-1 Nottingham",
+     "Bournemouth 0-2 Hull City",
+     "Hull City 2-0 Tottenham",
+     "Man City 2-1 Hull City"
+    ],
+    "away_form": [
+     "Liverpool 2-1 Sunderland",
+     "Chelsea 3-0 Liverpool",
+     "Liverpool 1-2 Porto",
+     "Liverpool 0-0 Leeds United",
+     "Liverpool 2-1 Tottenham"
+    ],
+    "e": [
+     38.7,
+     27.2,
+     34.1
+    ],
+    "s": [
+     40.1,
+     27.0,
+     32.9
+    ],
+    "x": [
+     41.5,
+     26.8,
+     31.7
+    ],
+    "gb": [
+     79.7,
+     53.6,
+     30.3,
+     54.4
+    ],
+    "goals": {
+     "lam_h": 1.4,
+     "lam_a": 1.2,
+     "o15": 71.4,
+     "o25": 45.8,
+     "o35": 24.4,
+     "btts": 50.8
+    },
+    "top": [
+     [
+      "1-1",
+      12.7
+     ],
+     [
+      "1-0",
+      11.1
+     ],
+     [
+      "0-1",
+      9.4
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.4767,
+  "tg_msg_id": 1093,
+  "outcome": "",
+  "legs_hit": ""
  }
 ]
