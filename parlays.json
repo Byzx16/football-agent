@@ -16465,7 +16465,17 @@
   },
   "p_comb": 0.5378,
   "tg_msg_id": 1114,
-  "outcome": "",
-  "legs_hit": ""
+  "outcome": "lose",
+  "legs_hit": "1/2",
+  "leg_results": {
+   "560706": {
+    "score": "1-3",
+    "hit": true
+   },
+   "560704": {
+    "score": "1-1",
+    "hit": false
+   }
+  }
  }
 ]
