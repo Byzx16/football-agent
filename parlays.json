@@ -16262,5 +16262,210 @@
     "hit": true
    }
   }
+ },
+ {
+  "id": "2026-12-27-aman",
+  "date": "2026-12-27",
+  "kind": "aman",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 560706,
+    "kickoff_utc": "2026-12-27T14:00:00Z",
+    "competition": "Premier League",
+    "home": "Coventry City FC",
+    "away": "Chelsea FC",
+    "home_s": "Coventry City",
+    "away_s": "Chelsea",
+    "market": "over15",
+    "pick": "over15",
+    "p": 85.3712571031652,
+    "ai": true,
+    "base": 79.6
+   },
+   {
+    "match_id": 560704,
+    "kickoff_utc": "2026-12-27T19:00:00Z",
+    "competition": "Premier League",
+    "home": "Crystal Palace FC",
+    "away": "Arsenal FC",
+    "home_s": "Crystal Palace",
+    "away_s": "Arsenal",
+    "market": "1x2",
+    "pick": "away",
+    "p": 63.0,
+    "ai": true
+   }
+  ],
+  "notes": {
+   "560706": {
+    "home_rank": "#16 (16 poin, selisih gol -17)",
+    "away_rank": "#10 (23 poin, selisih gol 1)",
+    "home_form": [
+     "Leeds United 3-0 Coventry City",
+     "Coventry City 2-0 Ipswich Town",
+     "Man United 3-1 Coventry City",
+     "Coventry City 0-6 Aston Villa",
+     "Bournemouth 1-1 Coventry City"
+    ],
+    "away_form": [
+     "Nottingham 3-2 Chelsea",
+     "Chelsea 2-1 Crystal Palace",
+     "Chelsea 3-0 Liverpool",
+     "Man City 3-3 Chelsea",
+     "Chelsea 0-2 Aston Villa"
+    ],
+    "p": [
+     29,
+     25,
+     46
+    ],
+    "g": [
+     25,
+     25,
+     50
+    ],
+    "summary": "Chelsea diunggulkan berkat posisi klasemen yang lebih baik dan kualitas skuad yang superior, meskipun Coventry City berpotensi memberikan perlawanan di kandang sendiri. Pertandingan diprediksi ketat dengan keunggulan tipis bagi tim tamu.",
+    "factors": [
+     "Chelsea berada di posisi ke-10 dengan 23 poin, unggul 7 poin dari Coventry City yang ada di peringkat ke-16.",
+     "Chelsea menunjukkan performa yang cukup kompetitif dalam 5 laga terakhir, termasuk kemenangan atas Liverpool.",
+     "Coventry City memiliki selisih gol yang buruk (-17) dan inkonsistensi performa dalam 5 pertandingan terakhir."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain (lineup) terbaru kedua tim tidak diketahui.",
+     "Jadwal padat periode Boxing Day di Liga Inggris dapat memengaruhi kebugaran fisik pemain.",
+     "Faktor kandang Coventry City bisa memberikan kejutan meski secara kualitas skuad kalah dari Chelsea."
+    ],
+    "e": [
+     37.7,
+     27.5,
+     34.8
+    ],
+    "s": [
+     32.3,
+     24.6,
+     43.1
+    ],
+    "x": [
+     26.9,
+     21.7,
+     51.4
+    ],
+    "gb": [
+     79.6,
+     53.1,
+     30.0,
+     53.9
+    ],
+    "goals": {
+     "lam_h": 1.4,
+     "lam_a": 2.0,
+     "o15": 85.4,
+     "o25": 66.1,
+     "o35": 44.3,
+     "btts": 65.2
+    },
+    "top": [
+     [
+      "1-2",
+      9.3
+     ],
+     [
+      "1-1",
+      9.3
+     ],
+     [
+      "0-2",
+      6.6
+     ]
+    ]
+   },
+   "560704": {
+    "home_rank": "#19 (12 poin, selisih gol -16)",
+    "away_rank": "#1 (37 poin, selisih gol 14)",
+    "home_form": [
+     "Crystal Palace 2-3 Hull City",
+     "Chelsea 2-1 Crystal Palace",
+     "Aston Villa 3-3 Crystal Palace",
+     "Crystal Palace 2-1 Man United",
+     "Sunderland 2-2 Crystal Palace"
+    ],
+    "away_form": [
+     "Brentford 1-1 Arsenal",
+     "Tottenham 1-1 Arsenal",
+     "Arsenal 2-4 Real Madrid",
+     "Arsenal 4-1 Bournemouth",
+     "Arsenal 3-2 Man United"
+    ],
+    "p": [
+     15,
+     22,
+     63
+    ],
+    "g": [
+     15,
+     25,
+     60
+    ],
+    "summary": "Arsenal diunggulkan untuk meraih kemenangan tandang demi mempertahankan posisi puncak klasemen Premier League. Namun, Crystal Palace berpotensi memberikan perlawanan ketat meski berada di papan bawah.",
+    "factors": [
+     "Arsenal berada di puncak klasemen sementara Crystal Palace berjuang di zona degradasi (#19).",
+     "Perbedaan kualitas skuad dan konsistensi performa musim ini sangat kontras di antara kedua tim.",
+     "Arsenal memiliki catatan positif saat menghadapi tim-tim papan bawah meskipun bermain tandang."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain resmi terbaru belum diketahui.",
+     "Crystal Palace memiliki potensi kejutan seperti saat mengalahkan Manchester United.",
+     "Arsenal baru saja melalui jadwal padat termasuk laga Liga Champions melawan Real Madrid."
+    ],
+    "e": [
+     13.9,
+     17.4,
+     68.8
+    ],
+    "s": [
+     14.8,
+     19.5,
+     65.7
+    ],
+    "x": [
+     15.8,
+     21.6,
+     62.7
+    ],
+    "gb": [
+     79.6,
+     53.1,
+     30.0,
+     53.9
+    ],
+    "goals": {
+     "lam_h": 0.8,
+     "lam_a": 1.9,
+     "o15": 75.9,
+     "o25": 51.7,
+     "o35": 29.6,
+     "btts": 48.2
+    },
+    "top": [
+     [
+      "0-1",
+      12.3
+     ],
+     [
+      "0-2",
+      11.7
+     ],
+     [
+      "1-1",
+      10.3
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.5378,
+  "tg_msg_id": 1114,
+  "outcome": "",
+  "legs_hit": ""
  }
 ]
