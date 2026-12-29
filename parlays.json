@@ -16477,5 +16477,300 @@
     "hit": false
    }
   }
+ },
+ {
+  "id": "2026-12-29-aman",
+  "date": "2026-12-29",
+  "kind": "aman",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 560716,
+    "kickoff_utc": "2026-12-29T19:30:00Z",
+    "competition": "Premier League",
+    "home": "Hull City AFC",
+    "away": "Leeds United FC",
+    "home_s": "Hull City",
+    "away_s": "Leeds United",
+    "market": "under35",
+    "pick": "under35",
+    "p": 81.49681345162418,
+    "ai": true,
+    "base": 70.0
+   },
+   {
+    "match_id": 560719,
+    "kickoff_utc": "2026-12-29T19:30:00Z",
+    "competition": "Premier League",
+    "home": "Tottenham Hotspur FC",
+    "away": "Brighton & Hove Albion FC",
+    "home_s": "Tottenham",
+    "away_s": "Brighton Hove",
+    "market": "under35",
+    "pick": "under35",
+    "p": 78.49102792773624,
+    "ai": true,
+    "base": 70.0
+   },
+   {
+    "match_id": 560720,
+    "kickoff_utc": "2026-12-29T20:15:00Z",
+    "competition": "Premier League",
+    "home": "Everton FC",
+    "away": "Manchester City FC",
+    "home_s": "Everton",
+    "away_s": "Man City",
+    "market": "1x2",
+    "pick": "away",
+    "p": 56.0,
+    "ai": true
+   }
+  ],
+  "notes": {
+   "560716": {
+    "home_rank": "#9 (25 poin, selisih gol 6)",
+    "away_rank": "#6 (27 poin, selisih gol 8)",
+    "home_form": [
+     "Hull City 1-1 Nottingham",
+     "Bournemouth 0-2 Hull City",
+     "Hull City 2-0 Tottenham",
+     "Man City 2-1 Hull City",
+     "Hull City 1-1 Liverpool"
+    ],
+    "away_form": [
+     "Man City 2-0 Leeds United",
+     "Leeds United 2-1 Ipswich Town",
+     "Liverpool 0-0 Leeds United",
+     "Leeds United 3-0 Fulham",
+     "Aston Villa 2-0 Leeds United"
+    ],
+    "p": [
+     42,
+     28,
+     30
+    ],
+    "g": [
+     38,
+     29,
+     33
+    ],
+    "summary": "Pertandingan papan tengah Liga Premier yang sangat ketat antara Hull City dan Leeds United, di mana kedua tim memiliki kualitas yang hampir seimbang berdasarkan posisi klasemen. Hull memiliki momentum kandang yang baik, namun Leeds tetap menjadi ancaman serius dalam perebutan zona Eropa.",
+    "factors": [
+     "Hull City berada di posisi ke-9 dengan 25 poin, sedikit di bawah Leeds yang ada di posisi ke-6 dengan 27 poin.",
+     "Performa kandang Hull cukup solid, termasuk kemenangan mengejutkan atas Tottenham dan hasil imbang kontra Liverpool.",
+     "Leeds United menunjukkan inkonsistensi dalam beberapa laga tandang terakhir mereka."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain resmi terbaru belum diketahui.",
+     "Jadwal padat periode Desember-Januari dapat memengaruhi kebugaran pemain.",
+     "Faktor kelelahan akibat rotasi skuad yang terbatas."
+    ],
+    "e": [
+     46.5,
+     24.9,
+     28.6
+    ],
+    "s": [
+     45.7,
+     26.6,
+     27.7
+    ],
+    "x": [
+     44.9,
+     28.3,
+     26.8
+    ],
+    "gb": [
+     79.7,
+     52.9,
+     30.0,
+     54.0
+    ],
+    "goals": {
+     "lam_h": 1.3,
+     "lam_a": 0.9,
+     "o15": 65.1,
+     "o25": 38.3,
+     "o35": 18.5,
+     "btts": 43.9
+    },
+    "top": [
+     [
+      "1-0",
+      14.0
+     ],
+     [
+      "1-1",
+      13.0
+     ],
+     [
+      "0-0",
+      10.8
+     ]
+    ]
+   },
+   "560719": {
+    "home_rank": "#11 (23 poin, selisih gol 1)",
+    "away_rank": "#3 (33 poin, selisih gol 25)",
+    "home_form": [
+     "Tottenham 1-1 Fulham",
+     "Tottenham 1-1 Arsenal",
+     "Hull City 2-0 Tottenham",
+     "Liverpool 2-1 Tottenham",
+     "Tottenham 1-0 Bournemouth"
+    ],
+    "away_form": [],
+    "p": [
+     35,
+     28,
+     37
+    ],
+    "g": [
+     40,
+     28,
+     32
+    ],
+    "summary": "Tottenham menjamu Brighton dengan posisi klasemen yang terpaut cukup jauh, di mana Brighton duduk di papan atas (#3) sementara Spurs tertahan di papan tengah (#11). Meskipun bertindak sebagai tuan rumah, inkonsistensi performa Tottenham membuat laga ini diprediksi ketat dengan peluang imbang yang cukup besar.",
+    "factors": [
+     "Brighton berada di posisi ke-3 klasemen dengan selisih gol jauh lebih unggul dibanding Tottenham.",
+     "Tottenham bermain di kandang sendiri namun inkonsisten dalam lima laga terakhir.",
+     "Perbedaan performa musim ini menempatkan Brighton sebagai salah satu tim kejutan yang tangguh."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain terbaru tidak diketahui.",
+     "Data form lima laga terakhir Brighton kosong sehingga tren performa tandang mereka tidak dapat dievaluasi secara akurat.",
+     "Faktor kandang Tottenham dapat membalikkan prediksi di atas kertas."
+    ],
+    "e": [
+     32.8,
+     26.7,
+     40.5
+    ],
+    "s": [
+     30.3,
+     27.0,
+     42.7
+    ],
+    "x": [
+     27.8,
+     27.3,
+     44.8
+    ],
+    "gb": [
+     79.7,
+     52.9,
+     30.0,
+     54.0
+    ],
+    "goals": {
+     "lam_h": 1.0,
+     "lam_a": 1.4,
+     "o15": 68.5,
+     "o25": 42.3,
+     "o35": 21.5,
+     "btts": 47.3
+    },
+    "top": [
+     [
+      "1-1",
+      12.8
+     ],
+     [
+      "0-1",
+      12.7
+     ],
+     [
+      "1-0",
+      9.4
+     ]
+    ]
+   },
+   "560720": {
+    "home_rank": "#14 (18 poin, selisih gol -7)",
+    "away_rank": "#2 (34 poin, selisih gol 12)",
+    "home_form": [
+     "Aston Villa 2-1 Everton",
+     "Everton 2-2 Fulham",
+     "Brighton Hove 2-1 Everton",
+     "Nottingham 2-1 Everton",
+     "Everton 0-2 Sunderland"
+    ],
+    "away_form": [
+     "Brentford 1-1 Man City",
+     "Barça 2-1 Man City",
+     "Man City 3-3 Chelsea",
+     "Man City 2-1 Hull City",
+     "Newcastle 1-2 Man City"
+    ],
+    "p": [
+     20,
+     24,
+     56
+    ],
+    "g": [
+     15,
+     25,
+     60
+    ],
+    "summary": "Manchester City diunggulkan untuk meraih kemenangan tandang atas Everton berdasarkan posisi klasemen dan kualitas skuad yang superior. Namun, inkonsistensi Man City akhir-akhir ini serta status kandang Everton tetap menjadi faktor risiko dalam laga ini.",
+    "factors": [
+     "Manchester City berada di posisi ke-2 klasemen dengan performa dan kualitas skuad yang jauh di atas Everton.",
+     "Everton terpuruk di posisi ke-14 dan hanya meraih 1 poin dari 5 pertandingan terakhir mereka.",
+     "Manchester City memiliki keunggulan kualitas individu meski inkonsisten di beberapa laga terakhir."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain resmi terbaru belum diketahui.",
+     "Performa Manchester City dalam 5 laga terakhir cukup fluktuatif.",
+     "Everton bermain di kandang dan berpotensi memberikan perlawanan ketat demi keluar dari zona bawah."
+    ],
+    "e": [
+     22.3,
+     21.9,
+     55.8
+    ],
+    "s": [
+     24.0,
+     23.2,
+     52.8
+    ],
+    "x": [
+     25.7,
+     24.5,
+     49.8
+    ],
+    "gb": [
+     79.7,
+     52.9,
+     30.0,
+     54.0
+    ],
+    "goals": {
+     "lam_h": 1.1,
+     "lam_a": 1.6,
+     "o15": 76.1,
+     "o25": 52.0,
+     "o35": 29.8,
+     "btts": 54.1
+    },
+    "top": [
+     [
+      "1-1",
+      11.6
+     ],
+     [
+      "0-1",
+      10.5
+     ],
+     [
+      "1-2",
+      9.6
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.3582,
+  "tg_msg_id": 1127,
+  "outcome": "",
+  "legs_hit": ""
  }
 ]
