@@ -16786,5 +16786,211 @@
     "hit": false
    }
   }
+ },
+ {
+  "id": "2026-12-30-aman",
+  "date": "2026-12-30",
+  "kind": "aman",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 560718,
+    "kickoff_utc": "2026-12-30T20:15:00Z",
+    "competition": "Premier League",
+    "home": "Ipswich Town FC",
+    "away": "Chelsea FC",
+    "home_s": "Ipswich Town",
+    "away_s": "Chelsea",
+    "market": "over15",
+    "pick": "over15",
+    "p": 85.17072606762872,
+    "ai": true,
+    "base": 79.6
+   },
+   {
+    "match_id": 560712,
+    "kickoff_utc": "2026-12-30T19:30:00Z",
+    "competition": "Premier League",
+    "home": "Fulham FC",
+    "away": "Arsenal FC",
+    "home_s": "Fulham",
+    "away_s": "Arsenal",
+    "market": "under35",
+    "pick": "under35",
+    "p": 79.29849388968195,
+    "ai": true,
+    "base": 70.0
+   }
+  ],
+  "notes": {
+   "560718": {
+    "home_rank": "#20 (13 poin, selisih gol -17)",
+    "away_rank": "#8 (26 poin, selisih gol 3)",
+    "home_form": [
+     "Coventry City 2-0 Ipswich Town",
+     "Leeds United 2-1 Ipswich Town",
+     "Ipswich Town 0-3 Newcastle",
+     "Brighton Hove 4-0 Ipswich Town",
+     "Ipswich Town 0-0 Brentford"
+    ],
+    "away_form": [
+     "Chelsea 2-1 Crystal Palace",
+     "Chelsea 3-0 Liverpool",
+     "Man City 3-3 Chelsea",
+     "Chelsea 0-2 Aston Villa",
+     "Coventry City 1-3 Chelsea"
+    ],
+    "p": [
+     22,
+     25,
+     53
+    ],
+    "g": [
+     15,
+     25,
+     60
+    ],
+    "summary": "Chelsea diunggulkan atas tuan rumah Ipswich Town berdasarkan posisi klasemen dan tren performa yang jauh lebih baik. Namun, kondisi kebugaran dan lineup resmi yang belum diketahui menjadi catatan risiko dalam laga ini.",
+    "factors": [
+     "Ipswich Town berada di dasar klasemen (#20) dengan performa sangat buruk di 5 laga terakhir.",
+     "Chelsea berada di posisi #8 dengan hasil-hasil kompetitif termasuk kemenangan atas Liverpool.",
+     "Perbedaan kualitas skuad dan selisih gol yang signifikan (-17 vs +3) mengunggulkan Chelsea."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain (lineup) terbaru tidak diketahui.",
+     "Faktor kelelahan jadwal padat akhir Desember dapat memengaruhi performa kedua tim.",
+     "Ipswich bermain di kandang yang bisa memberikan motivasi ekstra untuk bangkit."
+    ],
+    "e": [
+     33.0,
+     26.8,
+     40.2
+    ],
+    "s": [
+     29.7,
+     24.2,
+     46.1
+    ],
+    "x": [
+     26.4,
+     21.6,
+     52.0
+    ],
+    "gb": [
+     79.6,
+     52.8,
+     30.0,
+     53.9
+    ],
+    "goals": {
+     "lam_h": 1.4,
+     "lam_a": 2.0,
+     "o15": 85.2,
+     "o25": 65.8,
+     "o35": 43.9,
+     "btts": 64.8
+    },
+    "top": [
+     [
+      "1-2",
+      9.4
+     ],
+     [
+      "1-1",
+      9.4
+     ],
+     [
+      "0-2",
+      6.8
+     ]
+    ]
+   },
+   "560712": {
+    "home_rank": "#18 (13 poin, selisih gol -12)",
+    "away_rank": "#1 (38 poin, selisih gol 14)",
+    "home_form": [
+     "Tottenham 1-1 Fulham",
+     "Everton 2-2 Fulham",
+     "Fulham 0-2 Brentford",
+     "Leeds United 3-0 Fulham",
+     "Fulham 0-4 Brighton Hove"
+    ],
+    "away_form": [
+     "Tottenham 1-1 Arsenal",
+     "Arsenal 2-4 Real Madrid",
+     "Arsenal 4-1 Bournemouth",
+     "Arsenal 3-2 Man United",
+     "Crystal Palace 1-1 Arsenal"
+    ],
+    "p": [
+     16,
+     24,
+     60
+    ],
+    "g": [
+     15,
+     25,
+     60
+    ],
+    "summary": "Arsenal diunggulkan untuk meraih tiga poin atas Fulham yang sedang berjuang di zona degradasi berdasarkan perbedaan kualitas dan posisi klasemen yang mencolok. Namun, faktor kelelahan akibat jadwal padat dan status derbi London tetap menjadi variabel yang harus diwaspadai. Belum ada informasi resmi mengenai kondisi cedera dan susunan pemain terkini.",
+    "factors": [
+     "Arsenal memimpin klasemen Premier League dengan 38 poin, jauh di atas Fulham yang berada di zona degradasi (#{18}).",
+     "Performa Fulham sangat buruk dalam 5 laga terakhir tanpa kemenangan (3 kalah, 2 imbang).",
+     "Arsenal memiliki kualitas skuad dan produktivitas gol yang jauh lebih unggul meskipun inkonsisten di laga tandang terakhir."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain (lineup) terbaru belum diketahui.",
+     "Arsenal baru saja menghadapi jadwal padat termasuk laga Liga Champions melawan Real Madrid.",
+     "Derbi London selalu menyimpan kejutan terlepas dari perbedaan posisi klasemen."
+    ],
+    "e": [
+     17.0,
+     19.2,
+     63.8
+    ],
+    "s": [
+     17.2,
+     22.1,
+     60.6
+    ],
+    "x": [
+     17.5,
+     25.1,
+     57.5
+    ],
+    "gb": [
+     79.6,
+     52.8,
+     30.0,
+     53.9
+    ],
+    "goals": {
+     "lam_h": 0.7,
+     "lam_a": 1.6,
+     "o15": 67.6,
+     "o25": 41.2,
+     "o35": 20.7,
+     "btts": 41.8
+    },
+    "top": [
+     [
+      "0-1",
+      15.4
+     ],
+     [
+      "0-2",
+      12.2
+     ],
+     [
+      "1-1",
+      11.5
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.6754,
+  "tg_msg_id": 1139,
+  "outcome": "",
+  "legs_hit": ""
  }
 ]
