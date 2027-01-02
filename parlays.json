@@ -17002,5 +17002,674 @@
     "hit": true
    }
   }
+ },
+ {
+  "id": "2027-01-02-aman",
+  "date": "2027-01-02",
+  "kind": "aman",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 558471,
+    "kickoff_utc": "2027-01-02T17:00:00Z",
+    "competition": "Serie A",
+    "home": "AS Roma",
+    "away": "Frosinone Calcio",
+    "home_s": "Roma",
+    "away_s": "Frosinone",
+    "market": "over15",
+    "pick": "over15",
+    "p": 91.5721516760472,
+    "ai": true,
+    "base": 75.7
+   },
+   {
+    "match_id": 560727,
+    "kickoff_utc": "2027-01-02T15:00:00Z",
+    "competition": "Premier League",
+    "home": "Liverpool FC",
+    "away": "Coventry City FC",
+    "home_s": "Liverpool",
+    "away_s": "Coventry City",
+    "market": "over15",
+    "pick": "over15",
+    "p": 87.47756328002484,
+    "ai": true,
+    "base": 80.1
+   },
+   {
+    "match_id": 559588,
+    "kickoff_utc": "2027-01-02T20:00:00Z",
+    "competition": "Ligue 1",
+    "home": "ES Troyes AC",
+    "away": "Stade Rennais FC 1901",
+    "home_s": "Troyes",
+    "away_s": "Stade Rennais",
+    "market": "over15",
+    "pick": "over15",
+    "p": 84.81348769770659,
+    "ai": true,
+    "base": 75.8
+   }
+  ],
+  "notes": {
+   "558471": {
+    "home_rank": "#4 (33 poin, selisih gol 24)",
+    "away_rank": "#7 (27 poin, selisih gol 5)",
+    "home_form": [
+     "Roma 4-0 Monza",
+     "Bologna 1-0 Roma",
+     "Roma 0-0 Sporting CP",
+     "Lazio 2-1 Roma",
+     "Roma 0-3 Juventus"
+    ],
+    "away_form": [
+     "Milan 5-1 Frosinone",
+     "Frosinone 3-0 Parma",
+     "Frosinone 4-4 Inter",
+     "Udinese 2-3 Frosinone",
+     "Frosinone 2-6 Lazio"
+    ],
+    "e": [
+     59.7,
+     20.6,
+     19.7
+    ],
+    "s": [
+     61.3,
+     19.1,
+     19.6
+    ],
+    "x": [
+     63.0,
+     17.5,
+     19.5
+    ],
+    "gb": [
+     75.7,
+     52.6,
+     27.1,
+     49.7
+    ],
+    "goals": {
+     "lam_h": 2.6,
+     "lam_a": 1.5,
+     "o15": 91.6,
+     "o25": 77.7,
+     "o35": 58.6,
+     "btts": 71.3
+    },
+    "top": [
+     [
+      "2-1",
+      8.4
+     ],
+     [
+      "3-1",
+      7.4
+     ],
+     [
+      "1-1",
+      6.4
+     ]
+    ]
+   },
+   "560727": {
+    "home_rank": "#5 (33 poin, selisih gol 10)",
+    "away_rank": "#17 (16 poin, selisih gol -21)",
+    "home_form": [
+     "Liverpool 1-2 Porto",
+     "Liverpool 0-0 Leeds United",
+     "Liverpool 2-1 Tottenham",
+     "Hull City 1-1 Liverpool",
+     "Aston Villa 2-5 Liverpool"
+    ],
+    "away_form": [
+     "Man United 3-1 Coventry City",
+     "Coventry City 0-6 Aston Villa",
+     "Bournemouth 1-1 Coventry City",
+     "Coventry City 1-3 Chelsea",
+     "Coventry City 1-3 Brentford"
+    ],
+    "p": [
+     75,
+     15,
+     10
+    ],
+    "g": [
+     75,
+     15,
+     10
+    ],
+    "summary": "Liverpool FC sangat diunggulkan untuk meraih kemenangan saat menjamu Coventry City di Anfield berdasarkan perbedaan kualitas skuad dan posisi klasemen. Meskipun Liverpool sempat menunjukkan inkonsistensi, perbedaan level yang signifikan membuat tuan rumah diprediksi mendominasi jalannya pertandingan.",
+    "factors": [
+     "Liverpool berada di posisi ke-5 klasemen sementara dengan 33 poin, jauh di atas Coventry City yang berada di peringkat ke-17.",
+     "Coventry City memiliki catatan tandang yang buruk dan tren negatif dalam 5 laga terakhir di liga.",
+     "Liverpool bermain di kandang sendiri dengan kualitas skuad yang superior secara keseluruhan."
+    ],
+    "risks": [
+     "Informasi cedera pemain dan susunan pemain resmi (lineup) terbaru belum diketahui.",
+     "Performa inkonsisten Liverpool dalam beberapa laga terakhir (seperti imbang dengan Leeds dan Hull) bisa menjadi celah.",
+     "Faktor kejutan dari tim papan bawah yang berjuang menghindari degradasi."
+    ],
+    "e": [
+     74.7,
+     15.1,
+     10.3
+    ],
+    "s": [
+     74.9,
+     14.9,
+     10.2
+    ],
+    "x": [
+     75.0,
+     14.8,
+     10.2
+    ],
+    "gb": [
+     80.1,
+     53.2,
+     30.7,
+     54.0
+    ],
+    "goals": {
+     "lam_h": 2.7,
+     "lam_a": 0.9,
+     "o15": 87.5,
+     "o25": 69.8,
+     "o35": 48.6,
+     "btts": 55.7
+    },
+    "top": [
+     [
+      "2-0",
+      9.9
+     ],
+     [
+      "2-1",
+      9.0
+     ],
+     [
+      "3-0",
+      8.9
+     ]
+    ]
+   },
+   "559588": {
+    "home_rank": "#14 (14 poin, selisih gol -11)",
+    "away_rank": "#6 (23 poin, selisih gol 2)",
+    "home_form": [
+     "PSG 1-0 Troyes",
+     "Troyes 3-1 Le Havre",
+     "Nice 4-1 Troyes",
+     "Troyes 1-2 Olympique Lyon",
+     "Brest 0-1 Troyes"
+    ],
+    "away_form": [
+     "Stade Rennais 1-2 Lille",
+     "Lorient 1-1 Stade Rennais",
+     "Toulouse 3-2 Stade Rennais",
+     "Stade Rennais 4-3 Brest",
+     "Stade Rennais 4-2 Monaco"
+    ],
+    "e": [
+     32.4,
+     26.5,
+     41.1
+    ],
+    "s": [
+     30.6,
+     24.3,
+     45.1
+    ],
+    "x": [
+     28.7,
+     22.1,
+     49.1
+    ],
+    "gb": [
+     75.8,
+     53.0,
+     32.7,
+     54.0
+    ],
+    "goals": {
+     "lam_h": 1.4,
+     "lam_a": 1.9,
+     "o15": 84.8,
+     "o25": 65.2,
+     "o35": 43.2,
+     "btts": 65.0
+    },
+    "top": [
+     [
+      "1-1",
+      9.6
+     ],
+     [
+      "1-2",
+      9.2
+     ],
+     [
+      "2-1",
+      6.9
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.6794,
+  "tg_msg_id": 1164,
+  "outcome": "",
+  "legs_hit": ""
+ },
+ {
+  "id": "2027-01-02-mix",
+  "date": "2027-01-02",
+  "kind": "mix",
+  "scope": "all",
+  "legs": [
+   {
+    "match_id": 558471,
+    "kickoff_utc": "2027-01-02T17:00:00Z",
+    "competition": "Serie A",
+    "home": "AS Roma",
+    "away": "Frosinone Calcio",
+    "home_s": "Roma",
+    "away_s": "Frosinone",
+    "market": "over15",
+    "pick": "over15",
+    "p": 91.5721516760472,
+    "ai": true,
+    "base": 75.7
+   },
+   {
+    "match_id": 559588,
+    "kickoff_utc": "2027-01-02T20:00:00Z",
+    "competition": "Ligue 1",
+    "home": "ES Troyes AC",
+    "away": "Stade Rennais FC 1901",
+    "home_s": "Troyes",
+    "away_s": "Stade Rennais",
+    "market": "over15",
+    "pick": "over15",
+    "p": 84.81348769770659,
+    "ai": true,
+    "base": 75.8
+   },
+   {
+    "match_id": 558473,
+    "kickoff_utc": "2027-01-02T11:30:00Z",
+    "competition": "Serie A",
+    "home": "Cagliari Calcio",
+    "away": "Genoa CFC",
+    "home_s": "Cagliari",
+    "away_s": "Genoa",
+    "market": "under35",
+    "pick": "under35",
+    "p": 83.7470751571951,
+    "ai": true,
+    "base": 72.9
+   },
+   {
+    "match_id": 558475,
+    "kickoff_utc": "2027-01-02T19:45:00Z",
+    "competition": "Serie A",
+    "home": "AC Monza",
+    "away": "AC Milan",
+    "home_s": "Monza",
+    "away_s": "Milan",
+    "market": "over15",
+    "pick": "over15",
+    "p": 83.0684516638633,
+    "ai": true,
+    "base": 75.7
+   },
+   {
+    "match_id": 560725,
+    "kickoff_utc": "2027-01-02T15:00:00Z",
+    "competition": "Premier League",
+    "home": "Arsenal FC",
+    "away": "Ipswich Town FC",
+    "home_s": "Arsenal",
+    "away_s": "Ipswich Town",
+    "market": "1x2",
+    "pick": "home",
+    "p": 82.0,
+    "ai": true
+   }
+  ],
+  "notes": {
+   "558471": {
+    "home_rank": "#4 (33 poin, selisih gol 24)",
+    "away_rank": "#7 (27 poin, selisih gol 5)",
+    "home_form": [
+     "Roma 4-0 Monza",
+     "Bologna 1-0 Roma",
+     "Roma 0-0 Sporting CP",
+     "Lazio 2-1 Roma",
+     "Roma 0-3 Juventus"
+    ],
+    "away_form": [
+     "Milan 5-1 Frosinone",
+     "Frosinone 3-0 Parma",
+     "Frosinone 4-4 Inter",
+     "Udinese 2-3 Frosinone",
+     "Frosinone 2-6 Lazio"
+    ],
+    "e": [
+     59.7,
+     20.6,
+     19.7
+    ],
+    "s": [
+     61.3,
+     19.1,
+     19.6
+    ],
+    "x": [
+     63.0,
+     17.5,
+     19.5
+    ],
+    "gb": [
+     75.7,
+     52.6,
+     27.1,
+     49.7
+    ],
+    "goals": {
+     "lam_h": 2.6,
+     "lam_a": 1.5,
+     "o15": 91.6,
+     "o25": 77.7,
+     "o35": 58.6,
+     "btts": 71.3
+    },
+    "top": [
+     [
+      "2-1",
+      8.4
+     ],
+     [
+      "3-1",
+      7.4
+     ],
+     [
+      "1-1",
+      6.4
+     ]
+    ]
+   },
+   "559588": {
+    "home_rank": "#14 (14 poin, selisih gol -11)",
+    "away_rank": "#6 (23 poin, selisih gol 2)",
+    "home_form": [
+     "PSG 1-0 Troyes",
+     "Troyes 3-1 Le Havre",
+     "Nice 4-1 Troyes",
+     "Troyes 1-2 Olympique Lyon",
+     "Brest 0-1 Troyes"
+    ],
+    "away_form": [
+     "Stade Rennais 1-2 Lille",
+     "Lorient 1-1 Stade Rennais",
+     "Toulouse 3-2 Stade Rennais",
+     "Stade Rennais 4-3 Brest",
+     "Stade Rennais 4-2 Monaco"
+    ],
+    "e": [
+     32.4,
+     26.5,
+     41.1
+    ],
+    "s": [
+     30.6,
+     24.3,
+     45.1
+    ],
+    "x": [
+     28.7,
+     22.1,
+     49.1
+    ],
+    "gb": [
+     75.8,
+     53.0,
+     32.7,
+     54.0
+    ],
+    "goals": {
+     "lam_h": 1.4,
+     "lam_a": 1.9,
+     "o15": 84.8,
+     "o25": 65.2,
+     "o35": 43.2,
+     "btts": 65.0
+    },
+    "top": [
+     [
+      "1-1",
+      9.6
+     ],
+     [
+      "1-2",
+      9.2
+     ],
+     [
+      "2-1",
+      6.9
+     ]
+    ]
+   },
+   "558473": {
+    "home_rank": "#13 (17 poin, selisih gol -11)",
+    "away_rank": "#14 (17 poin, selisih gol -12)",
+    "home_form": [
+     "Como 1907 2-0 Cagliari",
+     "Cagliari 0-1 Milan",
+     "Fiorentina 3-1 Cagliari",
+     "Cagliari 0-0 Venezia FC",
+     "Torino 1-0 Cagliari"
+    ],
+    "away_form": [
+     "Sassuolo 0-2 Genoa",
+     "Inter 4-0 Genoa",
+     "Genoa 2-2 Torino",
+     "Atalanta 3-0 Genoa",
+     "Genoa 0-2 Udinese"
+    ],
+    "e": [
+     46.0,
+     25.0,
+     29.0
+    ],
+    "s": [
+     41.8,
+     27.5,
+     30.8
+    ],
+    "x": [
+     37.6,
+     29.9,
+     32.6
+    ],
+    "gb": [
+     75.7,
+     52.6,
+     27.1,
+     49.7
+    ],
+    "goals": {
+     "lam_h": 1.1,
+     "lam_a": 1.0,
+     "o15": 62.2,
+     "o25": 35.2,
+     "o35": 16.3,
+     "btts": 42.3
+    },
+    "top": [
+     [
+      "1-1",
+      13.5
+     ],
+     [
+      "1-0",
+      13.4
+     ],
+     [
+      "0-1",
+      12.2
+     ]
+    ]
+   },
+   "558475": {
+    "home_rank": "#12 (19 poin, selisih gol -5)",
+    "away_rank": "#3 (35 poin, selisih gol 16)",
+    "home_form": [
+     "Monza 3-0 Fiorentina",
+     "Roma 4-0 Monza",
+     "Monza 2-0 Como 1907",
+     "Juventus 1-2 Monza",
+     "Venezia FC 1-2 Monza"
+    ],
+    "away_form": [
+     "Milan 5-1 Frosinone",
+     "Cagliari 0-1 Milan",
+     "Milan 1-0 Parma",
+     "Napoli 1-1 Milan",
+     "Milan 1-1 Como 1907"
+    ],
+    "e": [
+     29.7,
+     25.3,
+     45.0
+    ],
+    "s": [
+     26.6,
+     23.5,
+     49.9
+    ],
+    "x": [
+     23.4,
+     21.7,
+     54.8
+    ],
+    "gb": [
+     75.7,
+     52.6,
+     27.1,
+     49.7
+    ],
+    "goals": {
+     "lam_h": 1.2,
+     "lam_a": 2.0,
+     "o15": 83.1,
+     "o25": 62.3,
+     "o35": 40.1,
+     "btts": 61.1
+    },
+    "top": [
+     [
+      "1-1",
+      9.8
+     ],
+     [
+      "1-2",
+      9.7
+     ],
+     [
+      "0-1",
+      8.0
+     ]
+    ]
+   },
+   "560725": {
+    "home_rank": "#1 (41 poin, selisih gol 15)",
+    "away_rank": "#20 (13 poin, selisih gol -21)",
+    "home_form": [
+     "Arsenal 2-4 Real Madrid",
+     "Arsenal 4-1 Bournemouth",
+     "Arsenal 3-2 Man United",
+     "Crystal Palace 1-1 Arsenal",
+     "Fulham 1-2 Arsenal"
+    ],
+    "away_form": [
+     "Leeds United 2-1 Ipswich Town",
+     "Ipswich Town 0-3 Newcastle",
+     "Brighton Hove 4-0 Ipswich Town",
+     "Ipswich Town 0-0 Brentford",
+     "Ipswich Town 0-4 Chelsea"
+    ],
+    "p": [
+     82,
+     12,
+     6
+    ],
+    "g": [
+     82,
+     12,
+     6
+    ],
+    "summary": "Arsenal FC sangat diunggulkan untuk memenangkan pertandingan ini atas Ipswich Town mengingat status mereka sebagai pemuncak klasemen dan perbedaan kualitas yang signifikan. Ipswich Town yang berada di dasar klasemen akan berjuang keras, namun rekor dan performa mereka kurang mendukung untuk mencuri poin di Emirates Stadium.",
+    "factors": [
+     "Arsenal berada di puncak klasemen Premier League sementara Ipswich Town berada di dasar klasemen (#20).",
+     "Perbedaan kualitas dan selisih gol yang sangat kontras (Arsenal +15, Ipswich -21).",
+     "Arsenal bermain di kandang sendiri dengan performa domestik yang relatif stabil."
+    ],
+    "risks": [
+     "Informasi cedera dan susunan pemain (lineup) terbaru tidak diketahui.",
+     "Kebugaran pemain di tengah jadwal padat awal Januari belum dapat dipastikan.",
+     "Potensi kejutan dari tim papan bawah yang berjuang keluar dari zona degradasi."
+    ],
+    "e": [
+     82.7,
+     11.6,
+     5.7
+    ],
+    "s": [
+     81.7,
+     12.4,
+     6.0
+    ],
+    "x": [
+     80.7,
+     13.1,
+     6.2
+    ],
+    "gb": [
+     80.1,
+     53.2,
+     30.7,
+     54.0
+    ],
+    "goals": {
+     "lam_h": 2.6,
+     "lam_a": 0.6,
+     "o15": 83.4,
+     "o25": 62.8,
+     "o35": 40.6,
+     "btts": 42.0
+    },
+    "top": [
+     [
+      "2-0",
+      13.6
+     ],
+     [
+      "3-0",
+      12.0
+     ],
+     [
+      "1-0",
+      10.3
+     ]
+    ]
+   }
+  },
+  "p_comb": 0.443,
+  "tg_msg_id": 1164,
+  "outcome": "",
+  "legs_hit": ""
  }
 ]
